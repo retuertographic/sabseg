@@ -19,7 +19,7 @@ const PLACES: Record<string, [number, number]> = {
 /** Dos primeras cifras del código postal → provincia. */
 const CP: Record<string, string> = { "01": "vitoria", "02": "albacete", "03": "alicante", "04": "almeria", "05": "avila", "06": "badajoz", "07": "palma", "08": "barcelona", "09": "burgos", "10": "caceres", "11": "cadiz", "12": "castellon", "13": "ciudad real", "14": "cordoba", "15": "a coruna", "16": "cuenca", "17": "girona", "18": "granada", "19": "guadalajara", "20": "san sebastian", "21": "huelva", "22": "huesca", "23": "jaen", "24": "leon", "25": "lleida", "26": "logrono", "27": "lugo", "28": "madrid", "29": "malaga", "30": "murcia", "31": "pamplona", "32": "ourense", "33": "oviedo", "34": "palencia", "35": "las palmas", "36": "pontevedra", "37": "salamanca", "38": "tenerife", "39": "santander", "40": "segovia", "41": "sevilla", "42": "soria", "43": "tarragona", "44": "teruel", "45": "toledo", "46": "valencia", "47": "valladolid", "48": "bilbao", "49": "zamora", "50": "zaragoza", "51": "ceuta", "52": "melilla" };
 
-export function km(a: [number, number], b: [number, number]) {
+function km(a: [number, number], b: [number, number]) {
   const r = Math.PI / 180, dLat = (b[0] - a[0]) * r, dLon = (b[1] - a[1]) * r;
   const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) ** 2;
   return 12742 * Math.asin(Math.sqrt(h));
@@ -42,9 +42,18 @@ export function Offices() {
   const [q, setQ] = useState("");
   const [near, setNear] = useState<{ label: string; at: [number, number] } | null>(null);
   const [miss, setMiss] = useState("");
-  const list = useMemo(() => near
-    ? ALL.map((o) => ({ o, d: km(near.at, [o.lat, o.lon]) })).sort((a, b) => a.d - b.d).slice(0, 3).map((x) => x.o)
-    : ALL.filter((o) => o.c === country), [near, country]);
+  const [asking, setAsking] = useState(false);
+  const rows = useMemo(() => near
+    ? ALL.map((o) => ({ o, d: km(near.at, [o.lat, o.lon]) as number | null })).sort((a, b) => (a.d ?? 0) - (b.d ?? 0)).slice(0, 3)
+    : ALL.filter((o) => o.c === country).map((o) => ({ o, d: null })), [near, country]);
+  const list = useMemo(() => rows.map((x) => x.o), [rows]);
+  const locateMe = () => {
+    if (!navigator.geolocation) { setMiss("Tu navegador no permite usar la ubicación. Escribe tu ciudad o código postal."); return; }
+    setAsking(true);
+    navigator.geolocation.getCurrentPosition(
+      (p) => { setAsking(false); setMiss(""); setNear({ label: "tu ubicación", at: [p.coords.latitude, p.coords.longitude] }); },
+      () => { setAsking(false); setMiss("No hemos podido usar tu ubicación. Escribe tu ciudad o código postal."); }, { timeout: 10000, maximumAge: 600000 });
+  };
   const search = (e: FormEvent) => { e.preventDefault(); if (!q.trim()) return; const at = locate(q); setNear(at ? { label: q.trim(), at } : null); setMiss(at ? "" : `No encontramos «${q.trim()}». Prueba con la capital de provincia o el código postal.`); };
   const reset = () => { setNear(null); setQ(""); setMiss(""); };
   return (
@@ -60,6 +69,7 @@ export function Offices() {
             <button type="submit" aria-label="Buscar"><Icon name="go" w={24} h={24} /></button>
           </form>
         )}
+        {!near && <button type="button" className="mi-ubicacion" onClick={locateMe} disabled={asking}><Icon name="pin" w={20} h={20} />{asking ? "Buscando…" : "Usar mi ubicación"}</button>}
         <p role="status" className="busca-aviso">{miss}</p>
       </div></section>
       <section className="mapa-tabs"><div className="container"><ul role="tablist" aria-label="País">
@@ -67,9 +77,10 @@ export function Offices() {
       </ul></div></section>
       <section className="ofi-mid" aria-label="Mapa de oficinas"><div className="map-container"><OfficeMap offices={list} view={country} fit={!!near} />{country === "es" && !near && <div className="floating-map"><OfficeMap offices={ALL} view="canarias" fit={false} small /></div>}</div></section>
       <section className="ofi-inf fondo-beige100"><div className="ofi-group"><div className="container">
-        <div className="ofi-tit"><div className="ico"><svg width="24" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22.500C6.800 18 4 14 4 10a8 8 0 0 1 16 0c0 4-2.800 8-8 12.500Z" fill="#2E5C82" /></svg></div><h2>Oficinas Sabseg</h2></div>
-        <div className="ofi-list">{list.map((o, i) => (
-          <div className="ofi-item" key={`${o.t}-${i}`}><h3>{o.t}</h3><div className="dir"><Address text={o.a} /></div></div>
+        <div className="ofi-tit"><div className="ico"><svg width="24" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22.500C6.800 18 4 14 4 10a8 8 0 0 1 16 0c0 4-2.800 8-8 12.500Z" fill="#2E5C82" /></svg></div><h2>{near ? "Las 3 oficinas más cercanas" : "Oficinas Sabseg"}</h2></div>
+        <div className="ofi-list">{rows.map(({ o, d }, i) => (
+          <div className="ofi-item" key={`${o.t}-${i}`}><h3>{o.t}{d !== null && <span className="distancia">{d < 10 ? d.toFixed(1).replace(".", ",") : Math.round(d)} km</span>}</h3><div className="dir"><Address text={o.a} /></div>
+            <a className="ruta" href={`https://www.google.com/maps/dir/?api=1&destination=${o.lat},${o.lon}`} target="_blank" rel="noopener noreferrer" aria-label={`Cómo llegar a la oficina de ${o.t}`}>Cómo llegar</a></div>
         ))}</div>
         <p className="ofi-ayuda">¿No encuentras tu oficina? <Link href="/es/contacto" prefetch={false}>Escríbenos</Link>.</p>
       </div></div></section>

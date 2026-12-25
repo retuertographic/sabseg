@@ -1,0 +1,285 @@
+{
+ "/es/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "header.move",
+    390
+   ],
+   [
+    "div.container",
+    390
+   ],
+   [
+    "div.row",
+    370
+   ],
+   [
+    "button.cerrar-mobile",
+    370
+   ],
+   [
+    "svg",
+    362
+   ],
+   [
+    "path",
+    362
+   ],
+   [
+    "div.swiper-slide",
+    305
+   ],
+   [
+    "a.prod-carousel-2",
+    305
+   ],
+   [
+    "img.card-bg",
+    305
+   ],
+   [
+    "div",
+    305
+   ]
+  ],
+  "tiny": [],
+  "taps": [
+   [
+    "button.cerrar-mobile",
+    "30×30",
+    "Cerrar menú"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ },
+ "/es/especialidades/ciberseguridad/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "header.noes-fijo.move",
+    390
+   ],
+   [
+    "div.container",
+    390
+   ],
+   [
+    "div.row",
+    370
+   ],
+   [
+    "button.cerrar-mobile",
+    370
+   ],
+   [
+    "svg",
+    362
+   ],
+   [
+    "path",
+    362
+   ],
+   [
+    "li.active",
+    73
+   ],
+   [
+    "a",
+    73
+   ],
+   [
+    "span",
+    73
+   ],
+   [
+    "div.swiper-slide",
+    285
+   ]
+  ],
+  "tiny": [],
+  "taps": [
+   [
+    "button.cerrar-mobile",
+    "30×30",
+    "Cerrar menú"
+   ],
+   [
+    "a",
+    "38×15",
+    "Home"
+   ],
+   [
+    "button.abrir",
+    "32×38",
+    "Ver perfil de Carlos Bereciart"
+   ],
+   [
+    "button.abrir",
+    "32×38",
+    "Ver perfil de Patricia Sáez Bo"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ },
+ "/es/oficinas/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "header.fondo-beige300.se-oculta",
+    390
+   ],
+   [
+    "div.container",
+    390
+   ],
+   [
+    "div.row",
+    370
+   ],
+   [
+    "button.cerrar-mobile",
+    370
+   ],
+   [
+    "svg",
+    362
+   ],
+   [
+    "path",
+    362
+   ],
+   [
+    "img.leaflet-tile.leaflet-tile-loaded",
+    157
+   ],
+   [
+    "img.leaflet-tile.leaflet-tile-loaded",
+    157
+   ],
+   [
+    "img.leaflet-tile.leaflet-tile-loaded",
+    157
+   ]
+  ],
+  "tiny": [
+   [
+    "div.leaflet-control-attribution.leaflet-control",
+    "7.5px",
+    "Leaflet | © OpenStreetMap"
+   ],
+   [
+    "a",
+    "7.5px",
+    "Leaflet"
+   ],
+   [
+    "span",
+    "7.5px",
+    "|"
+   ],
+   [
+    "a",
+    "7.5px",
+    "OpenStreetMap"
+   ]
+  ],
+  "taps": [
+   [
+    "button.cerrar-mobile",
+    "30×30",
+    "Cerrar menú"
+   ],
+   [
+    "a",
+    "38×15",
+    "Home"
+   ],
+   [
+    "button",
+    "30×24",
+    "Buscar"
+   ],
+   [
+    "a.leaflet-control-zoom-in",
+    "30×30",
+    "+"
+   ],
+   [
+    "a.leaflet-control-zoom-out",
+    "30×30",
+    "−"
+   ],
+   [
+    "a",
+    "34×9",
+    "Leaflet"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#",
+   "#"
+  ]
+ },
+ "/es/contacto/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "header.fondo-blanco.noes-fijo",
+    390
+   ],
+   [
+    "div.container",
+    390
+   ],
+   [
+    "div.row",
+    370
+   ],
+   [
+    "button.cerrar-mobile",
+    370
+   ],
+   [
+    "svg",
+    362
+   ],
+   [
+    "path",
+    362
+   ]
+  ],
+  "tiny": [],
+  "taps": [
+   [
+    "button.cerrar-mobile",
+    "30×30",
+    "Cerrar menú"
+   ],
+   [
+    "a",
+    "38×15",
+    "Home"
+   ],
+   [
+    "#_R_9rav5ubtb_-priv",
+    "17×17",
+    ""
+   ],
+   [
+    "#_R_9rav5ubtb_-com",
+    "17×17",
+    ""
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ }
+}

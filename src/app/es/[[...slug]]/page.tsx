@@ -6,6 +6,7 @@ import { Header } from "@/components/sites/sabseg/Header";
 import { Html } from "@/components/sites/sabseg/Html";
 import { JsonLd } from "@/components/sites/sabseg/JsonLd";
 import { Redirect } from "@/components/sites/sabseg/Redirect";
+import { MobileBar } from "@/components/sites/sabseg/MobileBar";
 import { ALIASES, allPages, getPage, isoDate } from "@/lib/pages";
 import { absolute, SITE_URL } from "@/lib/site";
 
@@ -45,6 +46,7 @@ export default async function Page({ params }: Props) {
       <main id="contenido"><Html html={page.html} toc={page.toc} /></main>
       <Footer />
       <LeadModal kind={page.modal.kind} title={page.modal.title} product={product} />
+      <MobileBar product={product} />
     </>
   );
 }

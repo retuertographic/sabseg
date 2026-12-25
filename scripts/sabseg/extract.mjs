@@ -158,6 +158,9 @@ for (const route of routes) {
   body.find(".tags,.tags2").each((_, t) => { if ($(t).find(".titu-tags").length && !$(t).children().not(".titu-tags").text().trim()) $(t).remove(); });
   body.find("p").each((_, p) => { const h = $(p).html(); if (/especialistas en (Blog|Eventos)\b/.test(h)) $(p).html(h.replace(/especialistas en (Blog|Eventos)\b/, "especialistas")); });
   // Zonas que dibuja React.
+  if (route === "/es/seguros") { // El original repetía la lista entera en un carrusel solo para móvil.
+    body.find(".produ-sec-lista").replaceWith("<x-seguros></x-seguros>"); body.find(".distri-sup").removeClass("distri-sup"); body.find("section.distri-inf").remove();
+  }
   body.find(".mod-contacto .col-form form").replaceWith("<x-contact-form></x-contact-form>");
   if (route === "/es/oficinas") { body.find(".ofi-sup,.mapa-tabs,.ofi-mid,.ofi-inf").each((i, e) => { if (i === 0) $(e).replaceWith("<x-offices></x-offices>"); else $(e).remove(); }); }
   body.find("video").each((i, v) => { const s = $(v).attr("src"); const corp = s.includes("byaEq4"); const w = $(v).closest(".video-wrap"); (corp ? w : $(v)).replaceWith(corp ? '<div class="video-wrap"><x-video name="corporativo"></x-video></div>' : '<x-bg-video></x-bg-video>'); });

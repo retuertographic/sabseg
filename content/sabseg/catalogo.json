@@ -1,0 +1,1064 @@
+{
+ "familias": {
+  "arte-y-grandes-patrimonios": "Arte y patrimonio",
+  "construccion-e-ingenieria": "Construcción",
+  "danos-materiales": "Daños materiales",
+  "directivos-y-altos-cargos": "Directivos",
+  "empresas": "Empresas",
+  "entretenimiento": "Entretenimiento",
+  "nautica": "Náutica",
+  "particulares": "Particulares",
+  "responsabilidad-civil": "Responsabilidad civil",
+  "seguro-de-caucion": "Caución y avales",
+  "seguro-de-credito": "Crédito",
+  "seguros-agropecuarios": "Agro",
+  "seguros-alquiler-e-inmobiliarios": "Inmobiliario"
+ },
+ "sectores": {
+  "sector-agropecuario": "Agropecuario",
+  "sector-construccion-e-ingenieria": "Construcción e ingeniería",
+  "sector-deporte": "Deporte",
+  "sector-industrial": "Industrial",
+  "sector-inmobiliario-y-patrimonial": "Inmobiliario",
+  "sector-instituciones-culturales": "Cultura",
+  "sector-ma-fusiones-y-adquisiciones": "Fusiones y adquisiciones",
+  "sector-maritimo": "Marítimo",
+  "sector-pymes-y-autonomos": "Pymes y autónomos",
+  "sector-retail": "Comercio",
+  "sector-servicios-profesionales": "Servicios profesionales",
+  "sector-tecnologia-y-media": "Tecnología y media"
+ },
+ "seguros": [
+  {
+   "r": "/es/seguros/avales-de-desmantelamiento",
+   "t": "Avales de desmantelamiento",
+   "d": "Garantías económicas para la correcta restauración de terrenos en proyectos de energías renovables.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/avales-de-la-direccion-general-de-la-policia-para-empresas-de-seguridad",
+   "t": "Avales de la dirección general de la policía para empresas de seguridad",
+   "d": "Garantiza tu operación en el sector de la seguridad privada",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/avales-para-reindus",
+   "t": "Avales para reindus",
+   "d": "Financia tu reindustrialización con garantías y apoyo del Ministerio de Economía.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/avales-y-seguros-de-caucion-entre-empresas-privadas",
+   "t": "Avales y seguros de caución entre empresas privadas",
+   "d": "Asegura el cumplimiento de tus contratos con nuestras soluciones personalizadas",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/avales-y-seguros-de-caucion-para-productores-y-comercializadores-electricos",
+   "t": "Avales y seguros de caución para productores y comercializadores eléctricos",
+   "d": "Garantiza el cumplimiento legal y operativo en el mercado eléctrico.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/avales-y-seguros-de-caucion-para-subvenciones",
+   "t": "Avales y seguros de caución para subvenciones",
+   "d": "Anticipa tus subvenciones y financia tus proyectos con seguridad",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/avales-y-seguros-de-caucion-para-un-contingente-arancelario",
+   "t": "Avales y seguros de caución para un contingente arancelario",
+   "d": "Facilita la importación sin costes arancelarios mediante avales específicos",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/buques-y-embarcaciones-profesionales",
+   "t": "Buques y embarcaciones profesionales",
+   "d": "Soluciones completas de seguros para la protección de buques y embarcaciones profesionales.",
+   "f": [
+    "nautica"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/contingencias-de-eventos",
+   "t": "Contingencias de eventos",
+   "d": "Protege tu inversión ante imprevistos.",
+   "f": [
+    "entretenimiento"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/fianzas-de-la-conexion-a-la-red-electrica",
+   "t": "Fianzas de la conexión a la red eléctrica",
+   "d": "Asegura el acceso a la red eléctrica con nuestras fianzas especializadas.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/key-man-insurance",
+   "t": "Key man insurance",
+   "d": "Protección esencial para garantizar la continuidad de tu empresa en caso de pérdida de personas clave.",
+   "f": [
+    "directivos-y-altos-cargos"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/ma-fusiones-y-adquisiciones",
+   "t": "M&A (Fusiones y Adquisiciones)",
+   "d": "Protege tu inversión en cada paso de la transacción.",
+   "f": [
+    "empresas"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/operaciones-single-risk",
+   "t": "Operaciones Single Risk",
+   "d": "Protección frente a la cancelación de pedidos y el incumplimiento de pagos en proyectos significativos.",
+   "f": [
+    "empresas"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/pi",
+   "t": "P&I",
+   "d": "Cobertura esencial para proteger la responsabilidad civil de armadores y operadores de embarcaciones.",
+   "f": [
+    "nautica"
+   ],
+   "s": [
+    "sector-maritimo"
+   ]
+  },
+  {
+   "r": "/es/seguros/poliza-compromiso",
+   "t": "Póliza Compromiso",
+   "d": "Protección integral contra cancelaciones injustificadas y riesgos asociados en contratos comerciales.",
+   "f": [
+    "empresas"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/puertos-varaderos-astilleros-y-talleres",
+   "t": "Puertos, varaderos, astilleros y talleres",
+   "d": "Protección integral para instalaciones y operaciones marítimas en puertos, varaderos y astilleros.",
+   "f": [
+    "nautica"
+   ],
+   "s": [
+    "sector-maritimo"
+   ]
+  },
+  {
+   "r": "/es/seguros/rc-agencias-de-viaje",
+   "t": "RC Agencias de viaje",
+   "d": "Protege tu agencia ante reclamaciones y cumple con la normativa.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-agro",
+   "t": "RC Agro",
+   "d": "Protege tu actividad agrícola y ganadera ante reclamaciones",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-drones",
+   "t": "RC Drones",
+   "d": "Protección esencial para operadores de drones ante reclamaciones de terceros.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-empresas-de-trabajo-temporal",
+   "t": "RC Empresas de trabajo temporal",
+   "d": "Protege tu actividad y tus empleados frente a reclamaciones.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-explotacion",
+   "t": "RC Explotación",
+   "d": "Protección ante daños involuntarios en tus actividades comerciales.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-maquinaria-y-equipos-electronicos",
+   "t": "RC Maquinaria y equipos electrónicos",
+   "d": "Protección esencial ante reclamaciones por daños causados por maquinaria y equipos electrónicos.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-maritima",
+   "t": "RC Marítima",
+   "d": "Cobertura esencial de responsabilidad civil para profesionales y empresas del sector marítimo.",
+   "f": [
+    "nautica"
+   ],
+   "s": [
+    "sector-maritimo"
+   ]
+  },
+  {
+   "r": "/es/seguros/rc-patronal",
+   "t": "RC Patronal",
+   "d": "Protección esencial para cumplir con tus obligaciones frente a tus empleados",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-profesional",
+   "t": "RC Profesional",
+   "d": "Protege tu actividad profesional ante reclamaciones y demandas",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": [
+    "sector-construccion-e-ingenieria",
+    "sector-servicios-profesionales",
+    "sector-tecnologia-y-media"
+   ]
+  },
+  {
+   "r": "/es/seguros/rc-profesional-sector-publicidad-comunicacion-y-marketing",
+   "t": "RC Profesional sector publicidad, comunicación y marketing",
+   "d": "Protege tu negocio creativo frente a reclamaciones y errores.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": [
+    "sector-tecnologia-y-media"
+   ]
+  },
+  {
+   "r": "/es/seguros/rc-para-convenciones",
+   "t": "Responsabilidad Civil para convenciones",
+   "d": "Protege tu evento con un seguro de Responsabilidad Civil que cubre daños y reclamaciones",
+   "f": [
+    "entretenimiento"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-organizadores-de-eventos",
+   "t": "Responsabilidad Civil para organizadores de eventos",
+   "d": "Protección integral para tus eventos.",
+   "f": [
+    "entretenimiento"
+   ],
+   "s": [
+    "sector-instituciones-culturales"
+   ]
+  },
+  {
+   "r": "/es/seguros/rc-para-profesionales-inmobiliarios",
+   "t": "Responsabilidad civil para profesionales inmobiliarios",
+   "d": "Protección integral frente a riesgos profesionales en el sector inmobiliario.",
+   "f": [
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": [
+    "sector-inmobiliario-y-patrimonial"
+   ]
+  },
+  {
+   "r": "/es/seguros/responsabilidad-medioambiental",
+   "t": "Responsabilidad Medioambiental",
+   "d": "Protección ante riesgos y obligaciones medioambientales.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/secuestro-y-extorsion",
+   "t": "Secuestro y Extorsión",
+   "d": "Cobertura integral para proteger a individuos y organizaciones frente a amenazas de secuestro y extorsión.",
+   "f": [
+    "directivos-y-altos-cargos",
+    "entretenimiento"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/dyo",
+   "t": "Seguro D&O",
+   "d": "Protege a directivos ante reclamaciones legales por sus decisiones, cubriendo los costes personales.",
+   "f": [
+    "directivos-y-altos-cargos",
+    "empresas"
+   ],
+   "s": [
+    "sector-deporte",
+    "sector-pymes-y-autonomos",
+    "sector-servicios-profesionales",
+    "sector-tecnologia-y-media"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-de-accidente-de-convenio-para-la-construccion",
+   "t": "Seguro de accidente de convenio para la construcción",
+   "d": "Protección para tus trabajadores en el sector de la construcción.",
+   "f": [
+    "construccion-e-ingenieria"
+   ],
+   "s": [
+    "sector-construccion-e-ingenieria"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-de-accidente-de-convenio-para-la-construccion-ii",
+   "t": "Seguro de accidente de convenio para la construcción II",
+   "d": "Protección esencial para los trabajadores del sector de la construcción.",
+   "f": [
+    "construccion-e-ingenieria"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-accidentes-colectivos",
+   "t": "Seguro de accidentes colectivos",
+   "d": "Protege a tus empleados y cumple con las obligaciones legales de tu empresa.",
+   "f": [
+    "empresas"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-accidentes-para-autonomos",
+   "t": "Seguro de accidentes para autónomos",
+   "d": "Protección integral que garantiza tu estabilidad financiera y bienestar ante imprevistos.",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/cantidades-entregadas-a-cuenta-promotor",
+   "t": "Seguro de Cantidades Entregadas a Cuenta",
+   "d": "Protección para los compradores de viviendas en promoción.",
+   "f": [
+    "construccion-e-ingenieria"
+   ],
+   "s": [
+    "sector-construccion-e-ingenieria"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-de-caucion-para-aplazamiento-de-impuestos-iva-irpf-entre-otros",
+   "t": "Seguro de Caución para Aplazamiento de Impuestos (IVA, IRPF, entre otros)",
+   "d": "Flexibilidad en tus obligaciones fiscales con nuestra garantía de aplazamiento.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-caucion-para-empresas-de-seguridad",
+   "t": "Seguro de Caución para empresas de seguridad",
+   "d": "Garantiza el cumplimiento legal y contractual en el ámbito de la seguridad privada.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-caucion-para-impuestos-especiales-y-avales",
+   "t": "Seguro de Caución para Impuestos Especiales y Avales",
+   "d": "Garantiza el cumplimiento de las obligaciones fiscales y mejora la capacidad crediticia",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/caucion-para-cantidades-entregadas-a-cuenta-en-promociones-de-viviendas",
+   "t": "Seguro de Caución y Afianzamiento de Cantidades Entregadas a Cuenta",
+   "d": "Protege los derechos de los compradores y garantiza la seriedad en las promociones de viviendas.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-caucion-y-avales-para-empresas-de-trabajo-temporal",
+   "t": "Seguro de Caución y Avales para Empresas de Trabajo Temporal",
+   "d": "Garantiza el cumplimiento de obligaciones laborales y mejora la capacidad crediticia",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-comunidades-de-propietarios",
+   "t": "Seguro de comunidades de propietarios",
+   "d": "Protección integral para comunidades de vecinos ante imprevistos.",
+   "f": [
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": [
+    "sector-inmobiliario-y-patrimonial"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-de-credito-primera-capa",
+   "t": "Seguro de crédito primera capa",
+   "d": "Protege tus ventas al por mayor sin preocupaciones",
+   "f": [
+    "seguro-de-credito"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-credito-segunda-capa",
+   "t": "Seguro de crédito segunda capa",
+   "d": "Protección adicional para asegurar las transacciones más complejas y mitigar riesgos.",
+   "f": [
+    "seguro-de-credito"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/averia-de-maquinaria",
+   "t": "Seguro de daños y avería para maquinaria",
+   "d": "Protección integral para tus activos más valiosos.",
+   "f": [
+    "construccion-e-ingenieria"
+   ],
+   "s": [
+    "sector-industrial"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-de-defensa-juridica",
+   "t": "Seguro de defensa jurídica",
+   "d": "Protección y asesoramiento legal para propietarios ante conflictos de alquiler.",
+   "f": [
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": [
+    "sector-inmobiliario-y-patrimonial"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-de-defensa-juridica-ante-ocupacion",
+   "t": "Seguro de defensa jurídica ante ocupación",
+   "d": "Protege tu propiedad frente a la ocupación ilegal.",
+   "f": [
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-defensa-juridica-arrendador",
+   "t": "Seguro de defensa jurídica arrendador",
+   "d": "Protege tus derechos como propietario frente a conflictos legales.",
+   "f": [
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/exceso-de-perdidas",
+   "t": "Seguro de Exceso de Pérdidas",
+   "d": "Protección financiera ante deudas impagas, diseñada para grandes empresas con riesgo de siniestros significativos.",
+   "f": [
+    "seguro-de-credito"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/hogares-premium",
+   "t": "Seguro de hogar premium",
+   "d": "Protección exclusiva para residencias de alto valor",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-impago-de-local-nave-u-oficina",
+   "t": "Seguro de impago de local, nave u oficina",
+   "d": "Protege tus ingresos como propietario de espacios comerciales o industriales.",
+   "f": [
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-impago-de-vivienda",
+   "t": "Seguro de impago de vivienda",
+   "d": "Protege tus ingresos como propietario con la garantía más segura del mercado.",
+   "f": [
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/multiriesgo-industrial",
+   "t": "Seguro de multirriesgo industrial",
+   "d": "Protección integral para instalaciones industriales.",
+   "f": [
+    "danos-materiales"
+   ],
+   "s": [
+    "sector-industrial"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-de-proteccion-de-pagos-alquiler-e-inmobiliario",
+   "t": "Seguro de protección de pagos (Alquiler e inmobiliario)",
+   "d": "Protección financiera para mantener tu hipoteca al día en situaciones imprevistas.",
+   "f": [
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": [
+    "sector-construccion-e-ingenieria",
+    "sector-inmobiliario-y-patrimonial"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-de-proteccion-de-pagos-construccion-e-ingenieria",
+   "t": "Seguro de protección de pagos (Construcción e ingeniería)",
+   "d": "La solución integral para promotoras inmobiliarias.",
+   "f": [
+    "construccion-e-ingenieria"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-profesional-sector-tic",
+   "t": "Seguro de RC Profesional sector TIC",
+   "d": "Protege tu negocio tecnológico frente a reclamaciones por errores y omisiones.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": [
+    "sector-tecnologia-y-media"
+   ]
+  },
+  {
+   "r": "/es/seguros/rc-profesional-sector-juridico-y-economico",
+   "t": "Seguro de responsabilidad civil para el sector jurídico-económico",
+   "d": "Protección especializada para abogados, economistas y asesores financieros.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/rc-inquilino",
+   "t": "Seguro de Responsabilidad Civil para inquilino",
+   "d": "Protección para inquilinos frente a reclamaciones por daños durante el alquiler.",
+   "f": [
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": [
+    "sector-inmobiliario-y-patrimonial"
+   ]
+  },
+  {
+   "r": "/es/seguros/rc-construccion",
+   "t": "Seguro de Responsabilidad Civil para la Construcción",
+   "d": "Protección integral para el sector de la construcción.",
+   "f": [
+    "construccion-e-ingenieria",
+    "responsabilidad-civil"
+   ],
+   "s": [
+    "sector-construccion-e-ingenieria"
+   ]
+  },
+  {
+   "r": "/es/seguros/rc-profesional-sanitaria",
+   "t": "Seguro de responsabilidad civil profesional sanitario",
+   "d": "Protección esencial para profesionales de la salud ante reclamaciones y responsabilidades.",
+   "f": [
+    "responsabilidad-civil"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/todo-riesgo",
+   "t": "Seguro de Todo Riesgo de Daños Materiales",
+   "d": "Cobertura completa para los bienes de tu empresa.",
+   "f": [
+    "danos-materiales"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-todo-riesgo-construccion",
+   "t": "Seguro de todo riesgo para construcción",
+   "d": "Protección integral para tus proyectos de construcción.",
+   "f": [
+    "construccion-e-ingenieria"
+   ],
+   "s": [
+    "sector-construccion-e-ingenieria"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-todo-riesgo-montaje",
+   "t": "Seguro de todo riesgo para montaje",
+   "d": "Protección integral para tus proyectos de montaje.",
+   "f": [
+    "construccion-e-ingenieria"
+   ],
+   "s": [
+    "sector-construccion-e-ingenieria"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-fiscal-tax-insurance",
+   "t": "Seguro fiscal (tax insurance)",
+   "d": "Protección financiera contra riesgos fiscales, impuestos adicionales y sanciones.",
+   "f": [
+    "empresas"
+   ],
+   "s": [
+    "sector-ma-fusiones-y-adquisiciones"
+   ]
+  },
+  {
+   "r": "/es/seguros/colecciones-permanentes",
+   "t": "Seguro para colecciones de arte permanentes",
+   "d": "Protección integral para el patrimonio de los museos",
+   "f": [
+    "arte-y-grandes-patrimonios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/colecciones-privadas",
+   "t": "Seguro para colecciones de arte privadas",
+   "d": "Protección especializada para tu patrimonio artístico.",
+   "f": [
+    "arte-y-grandes-patrimonios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/empresas-de-transporte-de-arte",
+   "t": "Seguro para empresas de transporte de arte",
+   "d": "Soluciones de seguros específicas para el transporte de obras de arte",
+   "f": [
+    "arte-y-grandes-patrimonios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/exposiciones-temporales",
+   "t": "Seguro para exposiciones de arte temporales",
+   "d": "Protección especializada para tus exposiciones de arte",
+   "f": [
+    "arte-y-grandes-patrimonios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/galerias",
+   "t": "Seguro para galerías de arte",
+   "d": "Protección integral para su negocio de arte",
+   "f": [
+    "arte-y-grandes-patrimonios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-para-riesgos-contingentes",
+   "t": "Seguro para riesgos contingentes",
+   "d": "Protección ante riesgos conocidos pero inciertos.",
+   "f": [
+    "empresas"
+   ],
+   "s": [
+    "sector-ma-fusiones-y-adquisiciones"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguro-de-manifestaciones-y-garantias-wi",
+   "t": "Seguro W&I de manifestaciones y garantías",
+   "d": "Protege tus intereses en cada transacción de M&A.",
+   "f": [
+    "empresas"
+   ],
+   "s": [
+    "sector-ma-fusiones-y-adquisiciones"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguros-acuicolas",
+   "t": "Seguros acuícolas",
+   "d": "Protección especializada para la acuicultura",
+   "f": [
+    "seguros-agropecuarios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguros-agricolas",
+   "t": "Seguros agrícolas",
+   "d": "Protección integral para tus cultivos.",
+   "f": [
+    "seguros-agropecuarios"
+   ],
+   "s": [
+    "sector-agropecuario"
+   ]
+  },
+  {
+   "r": "/es/seguros/accidentes",
+   "t": "Seguros de accidentes para empresas y autónomos",
+   "d": "Cobertura integral para proteger a personas, empresas y autónomos ante imprevistos.",
+   "f": [
+    "empresas"
+   ],
+   "s": [
+    "sector-pymes-y-autonomos",
+    "sector-retail",
+    "sector-servicios-profesionales",
+    "sector-tecnologia-y-media"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguros-de-ahorro-e-inversion",
+   "t": "Seguros de ahorro e inversión",
+   "d": "Planifica tu futuro financiero con Sabseg.",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/actividades-ludico-deportivas",
+   "t": "Seguros de campamentos y actividades de ocio juvenil",
+   "d": "Protección integral para experiencias enriquecedoras de los más pequeños.",
+   "f": [
+    "entretenimiento"
+   ],
+   "s": [
+    "sector-deporte"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguros-de-caucion-judiciales-y-avales",
+   "t": "Seguros de caución judiciales y avales",
+   "d": "Asegura tu operación en el sector de la seguridad privada",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguros-de-caucion-para-aduanas-e-importaciones",
+   "t": "Seguros de Caución para Aduanas e Importaciones",
+   "d": "Asegura tus operaciones aduaneras con nuestras soluciones de caución.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/caucion-para-agencias-de-viajes-avales-y-seguros",
+   "t": "Seguros de Caución para Agencias de Viajes y Turismo",
+   "d": "Garantiza las obligaciones contractuales y protege a los consumidores.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguros-de-caucion-para-el-sector-del-juego",
+   "t": "Seguros de Caución para el Sector del Juego",
+   "d": "Garantiza tus obligaciones legales y asegura la correcta explotación de juegos de suerte y azar.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/caucion-para-obra-publica",
+   "t": "Seguros de caución para obra pública",
+   "d": "Garantiza el cumplimiento de tus contratos con las Administraciones Públicas.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguros-de-caucion-para-providencia-de-apremio",
+   "t": "Seguros de Caución para Providencia de Apremio",
+   "d": "Garantiza el pago de deudas tributarias en procesos de liquidación ante Hacienda.",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguros-de-caucion-para-reposicion-medioambiental",
+   "t": "Seguros de caución para reposición medioambiental",
+   "d": "Protección y garantía para empresas ante posibles contingencias medioambientales",
+   "f": [
+    "seguro-de-caucion"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguros-de-auto-moto-y-otros-vehiculos",
+   "t": "Seguros de coche, moto, y otros vehículos",
+   "d": "Protección adaptada para cada tipo de vehículo y conductor",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-credito-especiales",
+   "t": "Seguros de crédito especiales",
+   "d": "Cobertura flexible y adaptada para empresas que buscan protegerse de deudas impagas significativas.",
+   "f": [
+    "seguro-de-credito"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/accidentes-y-dependencia",
+   "t": "Seguros de dependencia",
+   "d": "Protege tu futuro y el de los tuyos ante lo inesperado.",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/hogar",
+   "t": "Seguros de hogar",
+   "d": "Protección integral para tu hogar y todo lo que más valoras.",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-impago-de-alquiler",
+   "t": "Seguros de impago de alquiler",
+   "d": "Protección financiera integral para propietarios ante el impago de rentas.",
+   "f": [
+    "particulares",
+    "seguros-alquiler-e-inmobiliarios"
+   ],
+   "s": [
+    "sector-inmobiliario-y-patrimonial"
+   ]
+  },
+  {
+   "r": "/es/seguros/salud",
+   "t": "Seguros de salud",
+   "d": "Cuida de ti y de los tuyos con la mejor cobertura médica",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-viajes",
+   "t": "Seguros de viajes",
+   "d": "Viaja con confianza y tranquilidad.",
+   "f": [
+    "particulares"
+   ],
+   "s": [
+    "sector-deporte"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguros-de-viajes-para-giras",
+   "t": "Seguros de viajes para artistas en giras",
+   "d": "Protección especializada para artistas en giras internacionales.",
+   "f": [
+    "entretenimiento"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-de-vida-riesgo",
+   "t": "Seguros de vida riesgo",
+   "d": "Protege el futuro de tus seres queridos.",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguros-forestales",
+   "t": "Seguros forestales",
+   "d": "Protección integral para tu patrimonio forestal.",
+   "f": [
+    "seguros-agropecuarios"
+   ],
+   "s": [
+    "sector-agropecuario"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguros-garantia-decenal-promotor",
+   "t": "Seguros garantía decenal promotor",
+   "d": "Protección esencial para tus proyectos de construcción.",
+   "f": [
+    "construccion-e-ingenieria"
+   ],
+   "s": [
+    "sector-construccion-e-ingenieria"
+   ]
+  },
+  {
+   "r": "/es/seguros/multiriesgo-comercio-y-oficina",
+   "t": "Seguros Multiriesgo Comercio y Oficina",
+   "d": "Protección integral para tu negocio.",
+   "f": [
+    "danos-materiales",
+    "empresas"
+   ],
+   "s": [
+    "sector-pymes-y-autonomos",
+    "sector-retail"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguros-para-embarcaciones-yates-y-megayates",
+   "t": "Seguros para embarcaciones, yates y megayates",
+   "d": "Cobertura especializada para proteger tu embarcación, yate o megayate con las mejores condiciones del mercado.",
+   "f": [
+    "nautica"
+   ],
+   "s": [
+    "sector-maritimo"
+   ]
+  },
+  {
+   "r": "/es/seguros/grandes-patrimonios",
+   "t": "Seguros para grandes patrimonios",
+   "d": "Protección integral para su patrimonio.",
+   "f": [
+    "arte-y-grandes-patrimonios",
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguro-para-mascotas",
+   "t": "Seguros para mascotas",
+   "d": "Cuida de tu mejor amigo con total tranquilidad.",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguros-para-obras-de-arte-y-colecciones",
+   "t": "Seguros para obras de arte y colecciones",
+   "d": "Protección integral para lo que más valoras",
+   "f": [
+    "arte-y-grandes-patrimonios"
+   ],
+   "s": [
+    "sector-instituciones-culturales"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguros-producciones",
+   "t": "Seguros para producciones audiovisuales",
+   "d": "Protección integral para tus producciones audiovisuales ante riesgos específicos del sector",
+   "f": [
+    "entretenimiento"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/seguros-para-tripulaciones",
+   "t": "Seguros para tripulaciones",
+   "d": "Coberturas especializadas para la protección integral de tripulaciones a bordo de yates y megayates.",
+   "f": [
+    "nautica"
+   ],
+   "s": [
+    "sector-maritimo"
+   ]
+  },
+  {
+   "r": "/es/seguros/seguros-pecuarios",
+   "t": "Seguros pecuarios",
+   "d": "Protección integral para tu ganado.",
+   "f": [
+    "seguros-agropecuarios"
+   ],
+   "s": [
+    "sector-agropecuario"
+   ]
+  },
+  {
+   "r": "/es/seguros/prestamos",
+   "t": "Seguros préstamos de obras de arte",
+   "d": "Soluciones eficientes para la gestión de préstamos de obras de arte",
+   "f": [
+    "arte-y-grandes-patrimonios"
+   ],
+   "s": []
+  },
+  {
+   "r": "/es/seguros/vehiculos-de-alto-valor",
+   "t": "Vehículos de alto valor",
+   "d": "Cobertura exclusiva para vehículos contemporáneos y clásicos",
+   "f": [
+    "particulares"
+   ],
+   "s": []
+  }
+ ]
+}

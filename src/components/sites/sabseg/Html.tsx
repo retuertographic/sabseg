@@ -3,6 +3,7 @@ import parse, { attributesToProps, domToReact, Element, type DOMNode, type HTMLR
 import { Pic } from "./Pic";
 import { BgVideo, CorporateVideo } from "./Videos";
 import { ContactForm } from "./Forms";
+import { InsuranceFinder } from "./InsuranceFinder";
 import { Offices } from "./Offices";
 import { Toc, TocMobile, type TocEntry } from "./Toc";
 import { withBase } from "@/lib/site";
@@ -27,6 +28,7 @@ const build = (toc: TocEntry[]): HTMLReactParserOptions => { const options: HTML
       case "x-bg-video": return <BgVideo />;
       case "x-video": return <CorporateVideo />;
       case "x-contact-form": return <ContactForm />;
+      case "x-seguros": return <InsuranceFinder />;
       case "x-offices": return <Offices />;
       case "main": return <div className={a.class}>{domToReact(kids(node), options)}</div>;
       case "div":

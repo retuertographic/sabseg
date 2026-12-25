@@ -14,7 +14,7 @@ interface SearchItem { t: string; h: string; k: string }
 const PANELS: { id: Exclude<Panel, "Busc">; label: string; all: Item; cols: Item[][] }[] = [
   { id: "Espe", label: "Especialidades", all: { text: "Ver todas las especialidades", href: "/es/especialidades" }, cols: site.especialidades },
   { id: "Sect", label: "Sectores", all: { text: "Ver todos los sectores", href: "/es/sectores" }, cols: site.sectores },
-  { id: "News", label: "Actualidad", all: { text: "Ver más sobre actualidad", href: "/es/actualidad" }, cols: site.actualidad },
+  { id: "News", label: "Actualidad", all: { text: "Ver más sobre actualidad", href: "/es/actualidad" }, cols: site.actualidad.map((c) => [...c, { text: "Diccionario de seguros", href: "/es/diccionario-de-seguros" }]) },
   { id: "Nosotros", label: "Sobre nosotros", all: { text: "Ver más sobre nosotros", href: "/es/nosotros" }, cols: site.nosotros },
 ];
 const DIRECT: Item[] = [{ text: "Especialidades", href: "/es/especialidades" }, { text: "Sectores", href: "/es/sectores" }, { text: "Seguros", href: "/es/seguros" }, { text: "Sobre nosotros", href: "/es/nosotros" }];

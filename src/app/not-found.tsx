@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Footer } from "@/components/sites/sabseg/Footer";
 import { Header } from "@/components/sites/sabseg/Header";
+import { MobileBar } from "@/components/sites/sabseg/MobileBar";
 
 export const metadata: Metadata = { title: "Página no encontrada", robots: { index: false } };
 
@@ -19,6 +20,7 @@ export default function NotFound() {
         </ul>
       </div></main>
       <Footer />
+      <MobileBar />
     </>
   );
 }

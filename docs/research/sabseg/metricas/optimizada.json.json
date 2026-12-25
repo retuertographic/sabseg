@@ -1,0 +1,156 @@
+{
+ "/es/ · desktop": {
+  "kb": 2726,
+  "requests": 24,
+  "ttfb": 37,
+  "lcp": 164,
+  "cls": 0,
+  "types": {
+   "Document": 23,
+   "Stylesheet": 20,
+   "Image": 614,
+   "Font": 77,
+   "Script": 162,
+   "Media": 1830
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/especialidades/ciberseguridad/ · desktop": {
+  "kb": 525,
+  "requests": 23,
+  "ttfb": 35,
+  "lcp": 160,
+  "cls": 0,
+  "types": {
+   "Document": 21,
+   "Stylesheet": 20,
+   "Font": 77,
+   "Image": 245,
+   "Script": 162
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/oficinas/ · desktop": {
+  "kb": 795,
+  "requests": 45,
+  "ttfb": 83,
+  "lcp": 580,
+  "cls": 0,
+  "types": {
+   "Document": 14,
+   "Stylesheet": 24,
+   "Font": 77,
+   "Script": 207,
+   "Image": 473
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   "tile.openstreetmap.org"
+  ],
+  "cookies": []
+ },
+ "/es/contacto/ · desktop": {
+  "kb": 352,
+  "requests": 19,
+  "ttfb": 38,
+  "lcp": 208,
+  "cls": 0,
+  "types": {
+   "Document": 14,
+   "Stylesheet": 20,
+   "Font": 77,
+   "Image": 80,
+   "Script": 162
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/ · mobile": {
+  "kb": 1732,
+  "requests": 20,
+  "ttfb": 167,
+  "lcp": 688,
+  "cls": 0,
+  "types": {
+   "Document": 23,
+   "Stylesheet": 20,
+   "Image": 163,
+   "Font": 77,
+   "Script": 162,
+   "Media": 1286
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/especialidades/ciberseguridad/ · mobile": {
+  "kb": 386,
+  "requests": 18,
+  "ttfb": 170,
+  "lcp": 584,
+  "cls": 0,
+  "types": {
+   "Document": 21,
+   "Stylesheet": 20,
+   "Image": 106,
+   "Font": 77,
+   "Script": 162
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/oficinas/ · mobile": {
+  "kb": 494,
+  "requests": 27,
+  "ttfb": 165,
+  "lcp": 1860,
+  "cls": 0,
+  "types": {
+   "Document": 14,
+   "Stylesheet": 24,
+   "Font": 77,
+   "Script": 207,
+   "Image": 173
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   "tile.openstreetmap.org"
+  ],
+  "cookies": []
+ },
+ "/es/contacto/ · mobile": {
+  "kb": 274,
+  "requests": 17,
+  "ttfb": 167,
+  "lcp": 652,
+  "cls": 0,
+  "types": {
+   "Document": 14,
+   "Stylesheet": 20,
+   "Script": 162,
+   "Image": 1,
+   "Font": 77
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ }
+}

@@ -19,7 +19,7 @@ const Group = () => (
   <ul><L href="/es/especialidades">Especialidades</L><L href="/es/sectores">Sectores</L><L href="/es/seguros">Seguros</L><L href="/es/nosotros">Sobre nosotros</L><L href="/es/actualidad/blog">Blog</L></ul>
 );
 const Media = () => (
-  <ul><li><a href="https://www.linkedin.com/company/sabseg-group/" rel="noopener noreferrer" target="_blank">Linkedin</a></li><L href="/es/actualidad/noticias">Noticias</L><L href="/es/actualidad/eventos">Eventos</L></ul>
+  <ul><li><a href="https://www.linkedin.com/company/sabseg-group/" rel="noopener noreferrer" target="_blank">Linkedin</a></li><L href="/es/actualidad/noticias">Noticias</L><L href="/es/actualidad/eventos">Eventos</L><L href="/es/diccionario-de-seguros">Diccionario</L></ul>
 );
 const Acc = ({ title, open, children }: { title: string; open?: boolean; children: ReactNode }) => (
   <details className="accordion-item" open={open}><summary className="accordion-header"><span>{title}</span><span className="arrow"><Icon name="up" w={12} h={8} /></span></summary><div className="accordion-content accordion-open">{children}</div></details>
