@@ -1,0 +1,116 @@
+/* Ajustes sobre la hoja original: accesibilidad, carruseles sin librería y elementos nuevos. */
+body{font-family:var(--font-jokker),Arial,sans-serif;background-color:var(--c-blanco)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #e8980a;outline-offset:3px;border-radius:3px}
+button:not(:disabled),summary{cursor:pointer}
+summary::-webkit-details-marker{display:none}
+.saltar{position:fixed;left:1rem;top:-10rem;z-index:200;background:#fff;color:var(--c-azul600);padding:1.2rem 2rem;font-weight:700}
+.saltar:focus{top:1rem}
+[id]{scroll-margin-top:16rem}
+.hp-field{height:1px;left:-9999px;overflow:hidden;position:absolute;width:1px}
+/* Los atributos width/height reservan el hueco; el tamaño final lo manda el CSS. */
+:where(img){height:auto;max-width:100%}
+html,body{overflow-x:clip}
+
+/* Carruseles: desplazamiento nativo con enganche, de borde a borde. */
+section .cards .swiper,section .cards-wrapper .swiper,.swiper.swiper{overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none;margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50%)}
+.swiper::-webkit-scrollbar{display:none}
+.swiper-wrapper{display:flex}
+.swiper-slide{flex-shrink:0;position:relative;scroll-snap-align:start;margin-right:35px}
+.web-carousel .swiper-slide,.web-carousel2 .swiper-slide{margin-right:15px}
+.swiper-slide:last-child{margin-right:0}
+section.timeline .cards .swiper.swiper{padding-top:1.7rem;margin-top:-1.7rem}
+.card-prev,.card-next{border:0}
+.sin-flechas{visibility:hidden}
+.producto-cards .sin-flechas,.web-carousel2 .sin-flechas{display:none!important}
+section.timeline .cards .swiper .swiper-slide>h2+div{background-color:var(--c-blanco);color:var(--c-azul600);display:flex;flex-direction:column;height:56rem;justify-content:space-between;padding:3.2rem}
+section.timeline .cards .cards-slides .swiper .swiper-slide{height:auto}
+section.timeline .cards .swiper .swiper-slide .marquee-content img,section.timeline .cards .swiper .swiper-slide .cards-decripcion{display:inline-block}
+.marquee-content{animation-duration:20s!important}
+.marquee-content img{object-fit:contain;max-width:none}
+
+/* Migas en móvil: Inicio / … / página actual. */
+ul.breadcrumbs li.sep{overflow:visible}
+@media not (min-width:768px){
+  ul.breadcrumbs li.sep:nth-child(2),ul.breadcrumbs li.sep:nth-last-child(2){display:flex}
+  ul.breadcrumbs li.sep svg.sep,ul.breadcrumbs li.sep svg{display:block}
+  ul.breadcrumbs.breadcrumbs:after{display:none}
+  ul.breadcrumbs li.sep:nth-last-child(2):not(:nth-child(2)):before{content:"…";color:inherit;margin-left:.2rem}
+  section.hero:not(.more-hero-about,.hero-azul) ul.breadcrumbs li.sep{color:var(--c-blanco)}
+}
+
+/* Vídeos */
+.poster{height:100%;inset:0;object-fit:cover;position:absolute;width:100%}
+.poster~video,picture~video{position:relative;z-index:1}
+.mod-video{padding:50px 0}
+.mod-video .container{margin:0 auto;max-width:1200px;padding:0 20px}
+.video-wrap{border-radius:4px;isolation:isolate;overflow:hidden;position:relative}
+.video-wrap video{aspect-ratio:16/9;display:block;object-fit:cover;width:100%}
+.play-corp{align-items:center;background:#0003;border:0;display:flex;inset:0;justify-content:center;position:absolute;width:100%}
+
+/* Índice de los artículos en móvil */
+.toc-mobile .toc-mobile-container[open] .toc-lista{margin-top:2rem;max-height:none;opacity:1}
+.toc-mobile .titu-toc .mas{color:var(--c-gris800);font-size:2.4rem;font-weight:400;line-height:1}
+.toc-mobile [open] .mas{transform:rotate(45deg)}
+.toc-mobile .toc-lista{list-style:none;padding:0}
+.tabla-scroll{overflow-x:auto}
+.contico .formato p img{height:22px;margin-top:.2rem;width:22px}
+section.timeline .cards .swiper .swiper-slide .cards-image{margin:auto 0}
+section.timeline{padding-bottom:4rem}
+.play-corp svg{height:100px;width:100px}
+@media not (min-width:768px){.play-corp svg{height:70px;width:70px}}
+
+/* Mapa */
+.mapa-osm{background:#aadaff;height:100%;width:100%}
+.map-container{isolation:isolate;overflow:hidden;position:relative}
+.floating-map{bottom:0;height:250px;left:0;position:absolute;width:500px;z-index:500}
+@media not (min-width:1200px){.floating-map{height:200px;width:380px}}
+@media not (min-width:992px){.floating-map{height:180px;width:300px}}
+@media not (min-width:768px){.floating-map{display:none}}
+.pin-ofi{filter:drop-shadow(0 1px 2px #0006)}
+.leaflet-container{font-family:inherit;font-size:1.3rem}
+.leaflet-popup-content strong{color:var(--c-azul600);font-size:1.5rem}
+.leaflet-popup-content p{margin:.6rem 0 0;white-space:pre-line}
+.busca-aviso{color:var(--c-azul600);font-size:1.4rem;min-height:2rem}
+.ofi-ayuda{font-size:1.5rem;margin-top:3rem}
+.ofi-ayuda a{text-decoration:underline}
+
+/* Formularios */
+.legales-texto a,.txt-legal a,.check-item a,.chekitem a{color:inherit;text-decoration:underline}
+.envio{align-items:center;display:flex;flex-wrap:wrap;gap:2rem 3rem;margin-top:3rem}
+.btn-email{background:none;border:1px solid currentColor;border-radius:4px;color:inherit;font-family:inherit;font-size:1.5rem;font-weight:500;padding:1rem 1.8rem}
+.envio-ok:empty{display:none}
+.envio-ok{font-size:1.5rem;font-weight:500;margin-top:2rem}
+.modal .envio-ok{color:var(--c-azul600)}
+.modal-inf{display:flex;flex-wrap:wrap;gap:1.2rem}
+.modal-inf .secundario{background:none!important;border:1px solid var(--c-azul600)!important;color:var(--c-azul600)!important}
+.modal input,.modal select,.modal textarea{font-size:1.6rem}
+
+/* Página 404 y redirecciones */
+.no-encontrada{min-height:60vh;padding:18rem 0 8rem}
+.no-encontrada h1{color:var(--c-azul600);font-size:4.8rem;margin-bottom:2rem}
+.no-encontrada p,.no-encontrada li{font-size:1.8rem;margin-bottom:1.6rem}
+.redireccion{padding:4rem;font-size:1.6rem}
+.menu-content-buscar-input input:focus-visible{outline:none}
+.menu-content-buscar-input:focus-within{outline:3px solid #e8980a;outline-offset:2px}
+.swiper.con-enganche{scroll-snap-type:x mandatory}
+
+/* Contraste mínimo 4,5:1 en textos que en el original casi no se leían. */
+.carru-text .itemc:not(.active) :is(.num,h3,p,li){color:#6f695f!important}
+.carru-home .itemc:not(.active),.carru-home .itemc:not(.active) :is(.num,h3,p){color:#bccddb!important}
+section.timeline .cards .swiper .swiper-slide h2{color:#8c8271}
+.fecha,.bloque-fecha .izq>div:first-child,.bloque-tags>div,.titu-tags,.social-link>span{color:#6b675f!important}
+.arti-izq .link>a{color:var(--c-azul500)}
+#menuNav li:not(.active) a,#menuNav li:not(.active) span{color:#56728a}
+.tag-new.secu{background-color:#466884}
+.tags .tag:not(.activo){opacity:.8!important}
+.footer-bottom,.footer-bottom a,.footer-bottom .active{color:#a9b4bd!important;opacity:1!important}
+.noti-item .link>a,.link>a[href]{color:var(--c-azul500)}
+.noti-inf .titu,.lado1 .titu,.titu{color:#6b675f!important}
+section.timeline.timeline2 .cards .swiper .swiper-slide>h2,section.timeline .cards .swiper .swiper-slide.swiper-slide h2{color:#8c8271}
+section.timeline .subtitu-gen-2{color:#a96a00!important}
+:is(.formato,.descri,.formato-noti) p a:not([class]),:is(.formato,.descri) li a:not([class]){text-decoration:underline}
+:root{--c-celeste:#1f62d6}
+.footer-bottom *{opacity:1!important}
+.mapa-tabs li:not(.active){color:#56728a!important}
+main .container-sm a[href^="mailto:"],.formato a[href^="mailto:"],.page-content a[href^="mailto:"]{text-decoration:underline}

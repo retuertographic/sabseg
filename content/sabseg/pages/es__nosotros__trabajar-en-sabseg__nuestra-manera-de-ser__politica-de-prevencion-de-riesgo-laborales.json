@@ -1,0 +1,39 @@
+{
+ "route": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser/politica-de-prevencion-de-riesgo-laborales",
+ "kind": "pagina",
+ "title": "Política de prevención de riesgo laborales",
+ "h1": "Política de prevención de riesgo laborales",
+ "description": "value=schema=dast, document=type=root, children=0=type=paragraph, children=0=type=span, value=Es política fundamental de SABSEG GROUP (BROKERS ALLIANCE SL, Banasegur, SAU, ASESORIA INTEGRAL DE SEGURO AGROPECUARIOS SLU, Ores & Bryan, S.L., BROKERS CONSULTORES DE SEGUROS CORREDURIA DE SEGUROS SA, POOL",
+ "headerClass": "fondo-blanco se-oculta",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/es"
+  },
+  {
+   "name": "Sobre nosotros",
+   "href": "/es/nosotros"
+  },
+  {
+   "name": "Trabajar en Sabseg",
+   "href": "/es/nosotros/trabajar-en-sabseg"
+  },
+  {
+   "name": "Nuestra manera de SER",
+   "href": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser"
+  },
+  {
+   "name": "Política de prevención de riesgo laborales",
+   "href": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser/politica-de-prevencion-de-riesgo-laborales"
+  }
+ ],
+ "toc": [],
+ "faqs": [],
+ "og": null,
+ "date": null,
+ "modal": {
+  "kind": "lead",
+  "title": "Contacta con nuestros especialistas"
+ },
+ "html": "<section class=\"migas\"><div class=\"container\"><ul class=\"breadcrumbs\"><li><a href=\"/es\">Home</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/nosotros\">Sobre nosotros</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/nosotros/trabajar-en-sabseg\">Trabajar en Sabseg</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser\">Nuestra manera de SER</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser/politica-de-prevencion-de-riesgo-laborales\" data-current=\"1\">Política de prevención de riesgo laborales</a></li></ul></div></section><main><div class=\"page-content content-noti\"><div class=\"container-sm\"><h1 class=\"titu-gen-0\">Política de prevención de riesgo laborales</h1><div class=\"descri\"><div class=\"formato formato-noti\"><p>Es política fundamental de SABSEG GROUP (BROKERS ALLIANCE SL, Banasegur, SAU, ASESORIA INTEGRAL DE SEGURO AGROPECUARIOS SLU, Ores &amp; Bryan, S.L., BROKERS CONSULTORES DE SEGUROS CORREDURIA DE SEGUROS SA, POOLSEGUR, S.L., GUILLERMO ADELL CORREDURIA DE SEGUROS SL , CARANTIA TRES SL CORREDURIA DE SEGUROS, ICBA IBERICA, CORREDURIA DE SEGUROS S.L.) que todas sus personas trabajadoras desarrollen sus actividades en un ambiente que garantice su seguridad, garantizando que esta política sea apropiada al propósito, tamaño y contexto de la organización y a la naturaleza específica de sus riesgos y sus oportunidades para la Seguridad y Salud en el trabajo.</p><p>La Dirección de<strong> SABSEG,</strong> comprometida con la Prevención de Riesgos Laborales, así como con la minimización de los años, la promoción de la salud de las personas trabajadoras, con la mejora continua de la gestión de la Seguridad y Salud en el Trabajo y considerando que el capital más importante de la empresa es su personal, manifiesta que los principios fundamentales de su política de Seguridad y Salud son:</p><p>• Cumplir con las normativas legales vigentes en lo que se refiere a Seguridad y Salud en el Trabajo, implementando técnicas de seguridad y salud, así como, los requerimientos de nuestros clientes, como un imperativo ético y moral.</p><p>• Desarrollar, aplicar y mantener un modelo de gestión de la Prevención de Riesgos Laborales destinado a la mejora continua de las condiciones de trabajo, proporcionando esta política, el marco de referencia para el establecimiento de los objetivos de seguridad y salud en el trabajo.</p><p>• Eliminar los peligros y reducir los riesgos detectados para la Seguridad y Salud en el Trabajo.</p><p>• Interacción de dicho sistema en la gestión de nuestra empresa, de manera que la prevención se incorpore a todas las actividades que se desarrollan incidiendo en la seguridad, salud o bienestar de nuestras personas trabajadoras.</p><p>• Garantizar la consulta, participación e información de las personas trabajadoras.</p><p>• Desarrollar las actividades formativas necesarias para el desarrollo de la política preventiva.</p><p>• Integrar en nuestra política a todas nuestras empresas proveedoras y empresas subcontratas que trabajen para nosotros o en nuestra empresa.</p><p>• Realizar revisiones periódicas de los sistemas marcados para la consecución del objetivo principal.</p><p>• Promoción de la salud, incorporando programa específico para ello.</p><p>Todo ello, con el objetivo de mejorar la seguridad y salud de todas las personas trabajadoras de SABSEG, de cumplir y hacer cumplir los principios establecidos en esta política, así como a hacer partícipes a todas las personas trabajadoras.</p><p>En Barcelona a 1 de enero de 2024.</p><p>Fdo. Blanca Piédrola Báez</p><p>Directora de Personas &amp; ESG</p></div></div></div></div></main>"
+}

@@ -1,0 +1,278 @@
+{
+ "/es · desktop": {
+  "kb": 6110,
+  "requests": 73,
+  "ttfb": 499,
+  "lcp": 1272,
+  "cls": 0.03,
+  "types": {
+   "Document": 101,
+   "Script": 1084,
+   "Image": 4540,
+   "XHR": 1,
+   "Other": 88,
+   "Media": 0,
+   "Stylesheet": 165,
+   "Fetch": 1,
+   "Font": 130
+  },
+  "hosts": [
+   "sabseg.com",
+   "consent.cookiebot.com",
+   "",
+   "consentcdn.cookiebot.com",
+   "www.datocms-assets.com",
+   "stream.mux.com",
+   "www.googletagmanager.com",
+   "www.google-analytics.com"
+  ],
+  "cookies": [
+   "@sabseg.com",
+   "x-bni-ja@sabseg.com",
+   "BNIS_x-bni-jas@sabseg.com",
+   "_ga_FRY05NP51F@.sabseg.com",
+   "_ga@.sabseg.com"
+  ]
+ },
+ "/es/especialidades/ciberseguridad · desktop": {
+  "kb": 7074,
+  "requests": 83,
+  "ttfb": 357,
+  "lcp": 784,
+  "cls": 0.05,
+  "types": {
+   "Document": 112,
+   "Script": 1331,
+   "Image": 5166,
+   "XHR": 1,
+   "Other": 169,
+   "Stylesheet": 165,
+   "Fetch": 1,
+   "Font": 130
+  },
+  "hosts": [
+   "sabseg.com",
+   "consent.cookiebot.com",
+   "",
+   "www.datocms-assets.com",
+   "consentcdn.cookiebot.com",
+   "www.googletagmanager.com",
+   "www.google-analytics.com"
+  ],
+  "cookies": [
+   "@sabseg.com",
+   "@sabseg.com",
+   "x-bni-ja@sabseg.com",
+   "BNIS_x-bni-jas@sabseg.com",
+   "_ga_FRY05NP51F@.sabseg.com",
+   "_ga@.sabseg.com"
+  ]
+ },
+ "/es/oficinas · desktop": {
+  "kb": 2856,
+  "requests": 109,
+  "ttfb": 359,
+  "lcp": 1424,
+  "cls": 0.078,
+  "types": {
+   "Document": 78,
+   "Script": 1521,
+   "Image": 366,
+   "XHR": 1,
+   "Other": 81,
+   "Stylesheet": 170,
+   "Fetch": 509,
+   "Font": 130
+  },
+  "hosts": [
+   "sabseg.com",
+   "consent.cookiebot.com",
+   "",
+   "consentcdn.cookiebot.com",
+   "www.datocms-assets.com",
+   "api.mapbox.com",
+   "www.googletagmanager.com",
+   "www.google-analytics.com",
+   "events.mapbox.com"
+  ],
+  "cookies": [
+   "@sabseg.com",
+   "@sabseg.com",
+   "@sabseg.com",
+   "x-bni-ja@sabseg.com",
+   "BNIS_x-bni-jas@sabseg.com",
+   "_ga_FRY05NP51F@.sabseg.com",
+   "_ga@.sabseg.com"
+  ]
+ },
+ "/es/contacto · desktop": {
+  "kb": 2107,
+  "requests": 78,
+  "ttfb": 375,
+  "lcp": 4336,
+  "cls": 0.049,
+  "types": {
+   "Document": 77,
+   "Script": 1159,
+   "Image": 435,
+   "XHR": 1,
+   "Other": 266,
+   "Stylesheet": 165,
+   "Fetch": 1,
+   "Font": 0
+  },
+  "hosts": [
+   "sabseg.com",
+   "consent.cookiebot.com",
+   "",
+   "consentcdn.cookiebot.com",
+   "www.datocms-assets.com",
+   "www.googletagmanager.com",
+   "www.google-analytics.com"
+  ],
+  "cookies": [
+   "@sabseg.com",
+   "@sabseg.com",
+   "@sabseg.com",
+   "x-bni-ja@sabseg.com",
+   "BNIS_x-bni-jas@sabseg.com",
+   "_ga_FRY05NP51F@.sabseg.com",
+   "_ga@.sabseg.com"
+  ]
+ },
+ "/es · mobile": {
+  "kb": 2149,
+  "requests": 36,
+  "ttfb": 522,
+  "lcp": 3080,
+  "cls": 0.033,
+  "types": {
+   "Document": 101,
+   "Script": 855,
+   "Image": 720,
+   "Other": 88,
+   "XHR": 1,
+   "Media": 0,
+   "Stylesheet": 165,
+   "Fetch": 90,
+   "Font": 130
+  },
+  "hosts": [
+   "sabseg.com",
+   "consent.cookiebot.com",
+   "",
+   "consentcdn.cookiebot.com",
+   "www.datocms-assets.com",
+   "stream.mux.com",
+   "www.googletagmanager.com",
+   "www.google-analytics.com"
+  ],
+  "cookies": [
+   "@sabseg.com",
+   "x-bni-ja@sabseg.com",
+   "BNIS_x-bni-jas@sabseg.com",
+   "_ga_FRY05NP51F@.sabseg.com",
+   "_ga@.sabseg.com"
+  ]
+ },
+ "/es/especialidades/ciberseguridad · mobile": {
+  "kb": 5222,
+  "requests": 56,
+  "ttfb": 363,
+  "lcp": 1020,
+  "cls": 0.069,
+  "types": {
+   "Document": 112,
+   "Script": 1218,
+   "Image": 3175,
+   "XHR": 1,
+   "Other": 169,
+   "Stylesheet": 165,
+   "Fetch": 253,
+   "Font": 130
+  },
+  "hosts": [
+   "sabseg.com",
+   "consent.cookiebot.com",
+   "www.datocms-assets.com",
+   "",
+   "consentcdn.cookiebot.com",
+   "www.googletagmanager.com",
+   "www.google-analytics.com"
+  ],
+  "cookies": [
+   "@sabseg.com",
+   "@sabseg.com",
+   "x-bni-ja@sabseg.com",
+   "@sabseg.com",
+   "BNIS_x-bni-jas@sabseg.com",
+   "_ga_FRY05NP51F@.sabseg.com",
+   "_ga@.sabseg.com"
+  ]
+ },
+ "/es/oficinas · mobile": {
+  "kb": 2164,
+  "requests": 52,
+  "ttfb": 400,
+  "lcp": 1684,
+  "cls": 0.091,
+  "types": {
+   "Document": 78,
+   "Script": 1214,
+   "Image": 1,
+   "Other": 81,
+   "XHR": 1,
+   "Stylesheet": 170,
+   "Fetch": 488,
+   "Font": 130
+  },
+  "hosts": [
+   "sabseg.com",
+   "consent.cookiebot.com",
+   "",
+   "consentcdn.cookiebot.com",
+   "api.mapbox.com",
+   "www.googletagmanager.com",
+   "www.google-analytics.com"
+  ],
+  "cookies": [
+   "@sabseg.com",
+   "@sabseg.com",
+   "x-bni-ja@sabseg.com",
+   "BNIS_x-bni-jas@sabseg.com",
+   "_ga_FRY05NP51F@.sabseg.com",
+   "_ga@.sabseg.com"
+  ]
+ },
+ "/es/contacto · mobile": {
+  "kb": 1995,
+  "requests": 79,
+  "ttfb": 357,
+  "lcp": 1472,
+  "cls": 0.074,
+  "types": {
+   "Document": 77,
+   "Image": 387,
+   "Script": 980,
+   "Other": 266,
+   "XHR": 1,
+   "Stylesheet": 165,
+   "Fetch": 1,
+   "Font": 130
+  },
+  "hosts": [
+   "sabseg.com",
+   "www.datocms-assets.com",
+   "consent.cookiebot.com",
+   "",
+   "consentcdn.cookiebot.com"
+  ],
+  "cookies": [
+   "@sabseg.com",
+   "@sabseg.com",
+   "@sabseg.com",
+   "x-bni-ja@sabseg.com",
+   "BNIS_x-bni-jas@sabseg.com"
+  ]
+ }
+}

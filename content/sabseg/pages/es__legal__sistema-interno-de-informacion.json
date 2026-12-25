@@ -1,0 +1,27 @@
+{
+ "route": "/es/legal/sistema-interno-de-informacion",
+ "kind": "pagina",
+ "title": "Sistema Interno de Información",
+ "h1": "Sistema Interno de Información",
+ "description": "NEXT INSURANCE S.L. dispone de un Sistema Interno de Información para cumplir con la Ley 2/2023, de 20 de febrero, reguladora de la protección de las personas que informen sobre infracciones normativas y de lucha contra la corrupción, con la finalidad de detectar de forma temprana posibles irregular",
+ "headerClass": "fondo-blanco se-oculta",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/es"
+  },
+  {
+   "name": "Sistema Interno de Información",
+   "href": "/es/legal/sistema-interno-de-informacion"
+  }
+ ],
+ "toc": [],
+ "faqs": [],
+ "og": null,
+ "date": null,
+ "modal": {
+  "kind": "lead",
+  "title": "Contacta con nuestros especialistas"
+ },
+ "html": "<section class=\"hero more-hero-about fondo-blanco\"><div class=\"block\"><div class=\"container\"><nav aria-label=\"breadcrumb\"><ul class=\"breadcrumbs solo2\"><li><a href=\"/es\">Home</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/legal/sistema-interno-de-informacion\" data-current=\"1\">Sistema Interno de Información</a></li></ul></nav></div></div></section><main><div class=\"page-content content-noti\"><div class=\"container-sm\"><h1 class=\"titu-gen-0\">Sistema Interno de Información</h1><div class=\"descri\"><div class=\"formato formato-noti\"><p><span style=\"font-size: 10.0pt; line-height: 115%; font-family: 'Aptos',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Aptos; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-bidi-theme-font: minor-bidi; mso-ansi-language: ES; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">NEXT INSURANCE S.L.&nbsp;</span>dispone de un Sistema Interno de Información para cumplir con la Ley 2/2023, de 20 de febrero, reguladora de la protección de las personas que informen sobre infracciones normativas y de lucha contra la corrupción, con la finalidad de detectar de forma temprana posibles irregularidades en el seno de la organización y adoptar medidas preventivas que impidan su futura comisión, contribuyendo a la mejora continua de los procesos internos de control.</p>\n<p>El Sistema Interno de Información garantiza la confidencialidad de la persona que informe de infracciones cometidas en la entidad, protegiéndole frente a represalias, discriminaciones y cualquier otro tipo de trato injusto.</p>\n<p>La empresa garantiza también la accesibilidad al Sistema Interno de Información y protección del informante a través de la plataforma tecnológica integrada en el propio Sistema interno de información, cuya finalidad es la llevanza, registro y conservación de las actuaciones que tengan lugar como consecuencia de la presentación de información a la que sea aplicable la Ley 2/2023.</p>\n<p>También podría comunicarse con el gestor del Sistema en el teléfono 986 485 228 o a través del correo electrónico canaldedenuncias@inade.org&nbsp;</p>\n<p><a href=\"https://sabseg-group.canalinade.org/home\" target=\"_blank\" rel=\"noopener noreferrer\">ACCESO A LA PLATAFORMA DEL GESTOR DEL SISTEMA INTERNO DE INFORMACIÓN</a></p></div></div></div></div></main>"
+}

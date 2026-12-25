@@ -1,0 +1,282 @@
+{
+ "/es": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "li.CybotCookiebotDialogNavItem",
+    40
+   ],
+   [
+    "#CybotCookiebotDialogNavAbout",
+    40
+   ],
+   [
+    "header.move",
+    390
+   ],
+   [
+    "div.container",
+    390
+   ],
+   [
+    "div.row",
+    370
+   ],
+   [
+    "div.cerrar-mobile",
+    370
+   ],
+   [
+    "svg",
+    362
+   ],
+   [
+    "path",
+    362
+   ],
+   [
+    "div.swiper-slide.swiper-slide-next",
+    285
+   ],
+   [
+    "a.prod-carousel-2",
+    285
+   ]
+  ],
+  "tiny": [],
+  "taps": [],
+  "noAlt": [
+   "1734627523-graph-clientes-variation-140.svg",
+   "1734627541-graph-primas-variation-140.svg"
+  ],
+  "badLinks": [
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#"
+  ]
+ },
+ "/es/especialidades/ciberseguridad": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "li.CybotCookiebotDialogNavItem",
+    40
+   ],
+   [
+    "#CybotCookiebotDialogNavAbout",
+    40
+   ],
+   [
+    "header.noes-fijo.move",
+    390
+   ],
+   [
+    "div.container",
+    390
+   ],
+   [
+    "div.row",
+    370
+   ],
+   [
+    "div.cerrar-mobile",
+    370
+   ],
+   [
+    "svg",
+    362
+   ],
+   [
+    "path",
+    362
+   ],
+   [
+    "div.swiper-slide.swiper-slide-next",
+    285
+   ],
+   [
+    "div",
+    285
+   ]
+  ],
+  "tiny": [],
+  "taps": [
+   [
+    "a",
+    "38×15",
+    "Home"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#"
+  ]
+ },
+ "/es/oficinas": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "li.CybotCookiebotDialogNavItem",
+    40
+   ],
+   [
+    "#CybotCookiebotDialogNavAbout",
+    40
+   ],
+   [
+    "header.fondo-beige300.se-oculta",
+    390
+   ],
+   [
+    "div.container",
+    390
+   ],
+   [
+    "div.row",
+    370
+   ],
+   [
+    "div.cerrar-mobile",
+    370
+   ],
+   [
+    "svg",
+    362
+   ],
+   [
+    "path",
+    362
+   ],
+   [
+    "div.custom-marker.mapboxgl-marker",
+    32
+   ],
+   [
+    "svg",
+    43
+   ]
+  ],
+  "tiny": [],
+  "taps": [
+   [
+    "a",
+    "38×15",
+    "Home"
+   ],
+   [
+    "button",
+    "30×24",
+    ""
+   ],
+   [
+    "button.mapboxgl-ctrl-zoom-in",
+    "29×29",
+    "Zoom in"
+   ],
+   [
+    "button.mapboxgl-ctrl-zoom-out",
+    "29×29",
+    "Zoom out"
+   ],
+   [
+    "button.mapboxgl-ctrl-compass",
+    "29×29",
+    "Reset bearing to north"
+   ],
+   [
+    "button.mapboxgl-ctrl-attrib-button",
+    "24×24",
+    "Toggle attribution"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#"
+  ]
+ },
+ "/es/contacto": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "li.CybotCookiebotDialogNavItem",
+    40
+   ],
+   [
+    "#CybotCookiebotDialogNavAbout",
+    40
+   ],
+   [
+    "header.fondo-blanco.noes-fijo",
+    390
+   ],
+   [
+    "div.container",
+    390
+   ],
+   [
+    "div.row",
+    370
+   ],
+   [
+    "div.cerrar-mobile",
+    370
+   ],
+   [
+    "svg",
+    362
+   ],
+   [
+    "path",
+    362
+   ]
+  ],
+  "tiny": [],
+  "taps": [
+   [
+    "a",
+    "38×15",
+    "Home"
+   ],
+   [
+    "#check1",
+    "17×17",
+    ""
+   ],
+   [
+    "#check2",
+    "17×17",
+    ""
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#",
+   "#"
+  ]
+ }
+}

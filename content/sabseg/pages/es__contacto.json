@@ -1,0 +1,27 @@
+{
+ "route": "/es/contacto",
+ "kind": "pagina",
+ "title": "Contacto",
+ "h1": "Contacto",
+ "description": "Contacto. SABSEG, correduría de seguros.",
+ "headerClass": "fondo-blanco noes-fijo se-oculta",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/es"
+  },
+  {
+   "name": "Contacto",
+   "href": "/es/contacto"
+  }
+ ],
+ "toc": [],
+ "faqs": [],
+ "og": "8623e6bf4935c7a2c745f49aa5c7344a20156974-412ab.webp",
+ "date": null,
+ "modal": {
+  "kind": "lead",
+  "title": "Contacta con nuestros especialistas"
+ },
+ "html": "<section class=\"migas limpias\"><div class=\"container\"><ul class=\"breadcrumbs\"><li><a href=\"/es\">Home</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/contacto\" data-current=\"1\">Contacto</a></li></ul></div></section><section class=\"pagina-header\"><div class=\"container\"><h1 class=\"titu-gen-0\">Contacto</h1></div></section><main><section class=\"mod-contacto fondo-azul-oscuro\"><div class=\"container\"><div class=\"row\"><div class=\"col-info\"><h2 class=\"titu-gen-0\">Si quieres más información, rellena el formulario y te contactaremos pronto.</h2><div class=\"descri\"><p><span></span><span></span><span>Si quieres más información, rellena el formulario y te contactaremos pronto.<br></span><span>Los campos con asterisco (*) son obligatorios.</span></p></div><div class=\"img-container\"><img data-img=\"8623e6bf4935c7a2c745f49aa5c7344a20156974-412ab.webp\" alt=\"\" sizes=\"(max-width:992px) 92vw, 680px\" width=\"1024\" height=\"1024\"></div></div><div class=\"col-form\"><x-contact-form></x-contact-form></div></div></div></section><section class=\"producto-cta\"><div class=\"container\"><a href=\"/es/oficinas\" class=\"link\"><figure><img data-img=\"massobrennostros-middle-optimizada-3f8eb.webp\" alt=\"\" sizes=\"95vw\" width=\"1600\" height=\"1067\"></figure><div class=\"txt\"><div class=\"sup\"><h2 class=\"subtitu-gen-3\">Nuestras oficinas</h2></div><p class=\"inf inf-new fuerte\">Encuentra nuestra oficina más cercana. Nuestro equipo te recibirá encantado.</p></div><span class=\"flecha\"><svg width=\"40\" height=\"40\" viewBox=\"0 0 40 40\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"38\" height=\"38\" rx=\"19\" stroke=\"white\" stroke-width=\"2\"></rect><path d=\"M25.3982 20.875H11.25V19.125H25.3982L18.7525 12.4794L20 11.25L28.75 20L20 28.75L18.7525 27.5206L25.3982 20.875Z\" fill=\"white\"></path></svg></span></a></div></section><section class=\"producto-img noParallax\"><figure><img data-img=\"imi2-8f229.webp\" alt=\"\" sizes=\"100vw\" width=\"1512\" height=\"600\"></figure></section></main>"
+}

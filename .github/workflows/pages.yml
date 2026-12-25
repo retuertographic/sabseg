@@ -1,0 +1,72 @@
+name: Deploy to GitHub Pages
+
+# Publica la exportación estática en GitHub Pages en cada push a main o a una rama de trabajo claude/….
+on:
+  push:
+    branches:
+      - main
+      - "claude/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate WebP image variants
+        run: if [ -f scripts/build-static-images.mjs ]; then node scripts/build-static-images.mjs; fi
+
+      # GitHub Pages solo sirve ficheros estáticos: las rutas de API no se publican
+      # (los formularios envían por WhatsApp o abren el correo).
+      - name: Remove server-only routes
+        run: rm -rf src/app/api
+
+      - name: Build static site
+        run: npm run build
+        env:
+          STATIC_EXPORT: "1"
+          # Vacía con dominio propio; "/<repo>" en <usuario>.github.io/<repo>/.
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          # URL pública completa (canonical, sitemap, Open Graph, enlaces para compartir).
+          NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

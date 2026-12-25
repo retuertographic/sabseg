@@ -1,0 +1,541 @@
+[
+ {
+  "t": "Madrid",
+  "a": "Calle Hermosilla 28, 1ª planta\n28001 Madrid (Spain)",
+  "lat": 40.42630070000001,
+  "lon": -3.6847751,
+  "c": "es"
+ },
+ {
+  "t": "Barcelona",
+  "a": "Travesera de Gràcia nº11, planta 7\n08021 Barcelona (Spain) \n\nAraytor\nGran Via de les Corts Catalanes 565, Principal 1\n08011 Barcelona (Spain)",
+  "lat": 41.3939798,
+  "lon": 2.146172,
+  "c": "es"
+ },
+ {
+  "t": "Lleida",
+  "a": "Carrer Lluís Companys, 1, 3º \n25003 Lleida (Spain)",
+  "lat": 41.61185,
+  "lon": 0.6192862,
+  "c": "es"
+ },
+ {
+  "t": "A Coruña",
+  "a": "Calle Betanzos 2, 1º \n15004 A Coruña (Spain)",
+  "lat": 43.3664716,
+  "lon": -8.407658699999999,
+  "c": "es"
+ },
+ {
+  "t": "Valladolid",
+  "a": "Calle Santiago nº 20 1ª izquierdo \n47001 Valladolid (Spain)\n\nSánchez-Valencia\nAvenida del Euro 7, Edificio C\n47009 Valladolid (Spain)",
+  "lat": 41.6497758,
+  "lon": -4.7291877,
+  "c": "es"
+ },
+ {
+  "t": "Burgos",
+  "a": "Calle Vitoria nº4, planta 3, oficina 310 \nBurgos (Spain)",
+  "lat": 42.3418217,
+  "lon": -3.6970733,
+  "c": "es"
+ },
+ {
+  "t": "San Sebastián",
+  "a": "Catalina de Erauso 19 Bajo Trasera\n20010 Donostia San Sebastián",
+  "lat": 43.3042708,
+  "lon": -1.9817689,
+  "c": "es"
+ },
+ {
+  "t": "Irún",
+  "a": "Peñas de Aya Kalea, 5 \n20301 Irún, Gipuzkoa (Spain)",
+  "lat": 43.3417269,
+  "lon": -1.8081962,
+  "c": "es"
+ },
+ {
+  "t": "Vitoria",
+  "a": "Calle Abendaño, 37 – Bajo\n01008 Vitoria-Gasteiz (Spain)",
+  "lat": 42.8468048,
+  "lon": -2.6837975,
+  "c": "es"
+ },
+ {
+  "t": "Zaragoza",
+  "a": "Paseo de la Independencia, 5 – 3º derecha \n50001 Zaragoza (Spain)",
+  "lat": 41.651422,
+  "lon": -0.8812327,
+  "c": "es"
+ },
+ {
+  "t": "Murcia",
+  "a": "Carretera Estación S/N, Paraje Barranco Molax\n30550 Abarán, Murcia (Spain)",
+  "lat": 38.21748160000001,
+  "lon": -1.3496924,
+  "c": "es"
+ },
+ {
+  "t": "Málaga",
+  "a": "Calle Jaén, 9 – Parque Empresarial Málaga Nostrum – \nEdificio Galia Center, 3º planta\n29004 Málaga (Spain)",
+  "lat": 36.6870107,
+  "lon": -4.4702552,
+  "c": "es"
+ },
+ {
+  "t": "Sevilla",
+  "a": "Avenida de Diego Martínez Barrio, 4 \n41013 Sevilla (Spain)",
+  "lat": 37.3765068,
+  "lon": -5.976788099999999,
+  "c": "es"
+ },
+ {
+  "t": "Canarias",
+  "a": "Calle León y Castillo 248, 3º planta \n35005 Las Palmas de Gran Canaria (Spain)",
+  "lat": 28.1247754,
+  "lon": -15.4283318,
+  "c": "es"
+ },
+ {
+  "t": "Sabseg Portugal",
+  "a": "Av. Alm. Gago Coutinho 164,\n1700-033 Lisboa\nwww.sabseg.com/pt",
+  "lat": 38.7609924,
+  "lon": -9.1294019,
+  "c": "pt"
+ },
+ {
+  "t": "Milano",
+  "a": "Via Gustavo Fara, 39\n20124 Milán \nTel.+39 0158484760",
+  "lat": 45.4858273,
+  "lon": 9.198949599999999,
+  "c": "it"
+ },
+ {
+  "t": "Viseu",
+  "a": "Rua 21 de Agosto, 132 - Loja A | 3510-119\nwww.sabseg.com/pt",
+  "lat": 40.65922279999999,
+  "lon": -7.916932999999999,
+  "c": "pt"
+ },
+ {
+  "t": "Vila Real",
+  "a": "Rua Miguel Torga, 12 H - R/c. | 5000-524\nwww.sabseg.com/pt",
+  "lat": 41.29677119999999,
+  "lon": -7.748473799999999,
+  "c": "pt"
+ },
+ {
+  "t": "Vila Nova de Farmalicão",
+  "a": "R. Ernesto Carvalho 150 | 4760-143\nwww.sabseg.com/pt",
+  "lat": 41.4091734,
+  "lon": -8.522594,
+  "c": "pt"
+ },
+ {
+  "t": "Vila Franca de Xira",
+  "a": "Praça Afonso de Albuquerque, 25 | 2600-095\nwww.sabseg.com/pt",
+  "lat": 38.9540707,
+  "lon": -8.9895079,
+  "c": "pt"
+ },
+ {
+  "t": "Viana do Castelo",
+  "a": "Av. Campo do Castelo, 35/36 | 4900-359\nwww.sabseg.com/pt",
+  "lat": 41.6905791,
+  "lon": -8.8360533,
+  "c": "pt"
+ },
+ {
+  "t": "Valença",
+  "a": "Avenida Miguel Dantas, loja 28, 1º andar | 4930-678\nwww.sabseg.com/pt",
+  "lat": 42.021087,
+  "lon": -8.639885,
+  "c": "pt"
+ },
+ {
+  "t": "Torres Vedras",
+  "a": "Rua Fernando Pessoa 8A | 2560-241\nwww.sabseg.com/pt",
+  "lat": 39.07652059999999,
+  "lon": -9.2561735,
+  "c": "pt"
+ },
+ {
+  "t": "Torres Novas",
+  "a": "Rua Dr. José Marques, 4 - Loja B | 2350-569\nwww.sabseg.com/pt",
+  "lat": 39.4765916,
+  "lon": -8.549826399999999,
+  "c": "pt"
+ },
+ {
+  "t": "Sintra",
+  "a": "Rua do Carrascal, 2 R/c. B | 2725-256\nwww.sabseg.com/pt",
+  "lat": 38.7949631,
+  "lon": -9.338128099999999,
+  "c": "pt"
+ },
+ {
+  "t": "Setúbal",
+  "a": "Praça Do Bocage, 117 R/c. | 2900-276\nwww.sabseg.com/pt",
+  "lat": 38.5244826,
+  "lon": -8.892321299999999,
+  "c": "pt"
+ },
+ {
+  "t": "Santarém",
+  "a": "Rua Serpa Pinto, 99 | 2000-046\nwww.sabseg.com/pt",
+  "lat": 39.2362647,
+  "lon": -8.6837793,
+  "c": "pt"
+ },
+ {
+  "t": "Rio Maior",
+  "a": "Avenida Paulo VI, 62A | 2040-325\nwww.sabseg.com/pt",
+  "lat": 39.33799279999999,
+  "lon": -8.9354993,
+  "c": "pt"
+ },
+ {
+  "t": "Reguengos de Monsaraz",
+  "a": "Rua de Évora, 72 A - 1° Apartado 199 | 7200-909\nwww.sabseg.com/pt",
+  "lat": 38.4256219,
+  "lon": -7.5398771,
+  "c": "pt"
+ },
+ {
+  "t": "Porto",
+  "a": "Praça da Galiza, 116 | 4150-344\nwww.sabseg.com/pt",
+  "lat": 41.1520999,
+  "lon": -8.627492400000001,
+  "c": "pt"
+ },
+ {
+  "t": "Pombal",
+  "a": "Rua dos Lusíadas, 3 | 3100-559\nwww.sabseg.com/pt",
+  "lat": 39.91801359999999,
+  "lon": -8.6213521,
+  "c": "pt"
+ },
+ {
+  "t": "Paredes",
+  "a": "Rua Serpa Pinto, 129 - Loja 25 | 4580-204\nwww.sabseg.com",
+  "lat": 41.2062831,
+  "lon": -8.337040499999999,
+  "c": "pt"
+ },
+ {
+  "t": "Monção",
+  "a": "Avenida Portas do Sol, 926 | 4950-500\nwww.sabseg.com",
+  "lat": 42.07520419999999,
+  "lon": -8.481615399999999,
+  "c": "pt"
+ },
+ {
+  "t": "Mem Martins",
+  "a": "Rua do Carrascal, 2 R/c. B | 2725-256\nwww.sabseg.com/pt",
+  "lat": 38.7949631,
+  "lon": -9.338128099999999,
+  "c": "pt"
+ },
+ {
+  "t": "Melgaço",
+  "a": "Rua Dr. Augusto César Esteves, 76, 1º norte | 4960-562\nwww.sabseg.com/pt",
+  "lat": 42.1142834,
+  "lon": -8.2560659,
+  "c": "pt"
+ },
+ {
+  "t": "Loures",
+  "a": "Rua António Francisco Silva Porto, loja 12B | 2670-407\nwww.sabseg.com/pt",
+  "lat": 38.830826,
+  "lon": -9.170053099999999,
+  "c": "pt"
+ },
+ {
+  "t": "Leiria",
+  "a": "Rua Anzebino Cruz Saraiva, 266, Lote 3 | 2415-371\nwww.sabseg.com/pt",
+  "lat": 39.7491454,
+  "lon": -8.801357,
+  "c": "pt"
+ },
+ {
+  "t": "Joane",
+  "a": "Edifício Rotunda I, Rua da Felizarda, 75 - Loja 5 | 4770-260\nwww.sabseg.com/pt",
+  "lat": 41.4336957,
+  "lon": -8.4179278,
+  "c": "pt"
+ },
+ {
+  "t": "Guimarães",
+  "a": "Av. São Gonçalo, 1422 | 4810-527\nwww.sabseg.com/pt",
+  "lat": 41.4444481,
+  "lon": -8.305424799999999,
+  "c": "pt"
+ },
+ {
+  "t": "Guarda",
+  "a": "Rua Dr. Francisco dos Prazeres, 44 D | 6300-690\nwww.sabseg.com/pt",
+  "lat": 40.5353328,
+  "lon": -7.265833099999999,
+  "c": "pt"
+ },
+ {
+  "t": "Fundão",
+  "a": "Av. da Liberdade, 48 R/c. Dto. | 6230-398\nwww.sabseg.com/pt",
+  "lat": 38.7243562,
+  "lon": -9.1485389,
+  "c": "pt"
+ },
+ {
+  "t": "Fátima",
+  "a": "Ed. Nossa Senhora da Encarnação Rotunda Norte, 243 - loja 7 | 2495-412\nwww.sabseg.com/pt",
+  "lat": 39.6350181,
+  "lon": -8.6834416,
+  "c": "pt"
+ },
+ {
+  "t": "Faro",
+  "a": "Rua Dr. Justino Cumano, 48 | 8000-333\nwww.sabseg.com/pt",
+  "lat": 37.0191847,
+  "lon": -7.9299971,
+  "c": "pt"
+ },
+ {
+  "t": "Fafe",
+  "a": "Rua Cidade Guimarães, 568 | 4820-178\nwww.sabseg.com/pt",
+  "lat": 41.4530928,
+  "lon": -8.1913979,
+  "c": "pt"
+ },
+ {
+  "t": "Évora",
+  "a": "Rua Fernanda Seno, 29 R/c. Esq. | 7005-485\nwww.sabseg.com/pt",
+  "lat": 38.5624385,
+  "lon": -7.9122798,
+  "c": "pt"
+ },
+ {
+  "t": "Estarreja",
+  "a": "Rua Dr. Souto Alves, 41 | 3860-376\nwww.sabseg.com/pt",
+  "lat": 40.7536186,
+  "lon": -8.5702187,
+  "c": "pt"
+ },
+ {
+  "t": "Covilhã",
+  "a": "Avenida da Anil, 11 | 6200-502\nwww.sabseg.com/pt",
+  "lat": 40.2727013,
+  "lon": -7.498004700000001,
+  "c": "pt"
+ },
+ {
+  "t": "Coimbra",
+  "a": "Av. Fernão Magalhães, 469 | 3000-177\nwww.sabseg.com/pt",
+  "lat": 40.214261,
+  "lon": -8.435273100000002,
+  "c": "pt"
+ },
+ {
+  "t": "Castelo Branco",
+  "a": "Av. de Espanha, 11 - Loja Esq. | 6000-078\nwww.sabseg.com/pt",
+  "lat": 39.8284558,
+  "lon": -7.482661900000001,
+  "c": "pt"
+ },
+ {
+  "t": "Braga",
+  "a": "Praça Conde de Agrolongo, 15 | 4700-312\nwww.sabseg.com/pt",
+  "lat": 41.552094,
+  "lon": -8.4259754,
+  "c": "pt"
+ },
+ {
+  "t": "Borba",
+  "a": "Rua Florbela Espanca - 15 B | 7150-150\nwww.sabseg.com/pt",
+  "lat": 38.8036915,
+  "lon": -7.451119399999999,
+  "c": "pt"
+ },
+ {
+  "t": "Barcelos",
+  "a": "Rua Dr. Santos Júnior, 17 | 4750-332\nwww.sabseg.com/pt",
+  "lat": 41.5297898,
+  "lon": -8.6238839,
+  "c": "pt"
+ },
+ {
+  "t": "Aveiro",
+  "a": "Rua Mário Sacramento, 116 a 118 | 3810-104\nwww.sabseg.com/pt",
+  "lat": 40.6278892,
+  "lon": -8.6481543,
+  "c": "pt"
+ },
+ {
+  "t": "Arruda dos Vinhos",
+  "a": "Rua Heróis do Ultramar n. 6 | 2630-243\nwww.sabseg.com/pt",
+  "lat": 38.9831146,
+  "lon": -9.077857900000001,
+  "c": "pt"
+ },
+ {
+  "t": "Ansião",
+  "a": "Rua Principal, 1166 Apartado 76 - Lagoas | 3240-220\nwww.sabseg.com/pt",
+  "lat": 40.3861983,
+  "lon": -8.6196259,
+  "c": "pt"
+ },
+ {
+  "t": "Amadora",
+  "a": "Rua Manuel Ribeiro de Pavia 5A | 2700-547\nwww.sabseg.com/pt",
+  "lat": 38.7565238,
+  "lon": -9.218466800000002,
+  "c": "pt"
+ },
+ {
+  "t": "Açores",
+  "a": "Avenida Fernão Jorge, 12C | 9500-787\nwww.sabseg.com/pt",
+  "lat": 37.7439641,
+  "lon": -25.6828358,
+  "c": "pt"
+ },
+ {
+  "t": "Lisboa",
+  "a": "Avenida da Igreja, 37A | 1700-233\nwww.sabseg.com/pt",
+  "lat": 38.752664,
+  "lon": -9.144528,
+  "c": "pt"
+ },
+ {
+  "t": "Brescia",
+  "a": "Via Armando Diaz, 9, 25121 Brescia (BS), Italia\nwww.sabseg.com",
+  "lat": 45.5307569,
+  "lon": 10.2274337,
+  "c": "it"
+ },
+ {
+  "t": "Roma",
+  "a": "Via Giovanni Paisiello 27, 00198 Roma (RM), Italia\nwww.sabseg.com",
+  "lat": 41.9176942,
+  "lon": 12.4934218,
+  "c": "it"
+ },
+ {
+  "t": "Verona",
+  "a": "Via Augusto Righi, 6 37135 Verona (VR)\nwww.sabseg.com",
+  "lat": 45.4086035,
+  "lon": 10.9730136,
+  "c": "it"
+ },
+ {
+  "t": "Bilbao",
+  "a": "Alameda Mazarredo, nº 7, 3ª izquierda CP-48001",
+  "lat": 43.2630719,
+  "lon": -2.9293106,
+  "c": "es"
+ },
+ {
+  "t": "Vigo",
+  "a": "Calle Doctor Cadaval 5 planta 4 CP:36202",
+  "lat": 42.2373106,
+  "lon": -8.724845499999999,
+  "c": "es"
+ },
+ {
+  "t": "Gijón",
+  "a": "Calle Marqués de San Esteban 2 – 33206 Gijón",
+  "lat": 43.5436492,
+  "lon": -5.6652599,
+  "c": "es"
+ },
+ {
+  "t": "Zaragoza – PG Corredores",
+  "a": "Paseo de la Independencia, 5 – 3º derecha – 50001 Zaragoza (Spain)",
+  "lat": 41.6515076,
+  "lon": -0.8812551999999999,
+  "c": "es"
+ },
+ {
+  "t": "Ivrea",
+  "a": "Via Di Vittorio, n.4\n10015 Ivrea (TO)\nTel. +39 0125424698",
+  "lat": 45.4615507,
+  "lon": 7.8742535,
+  "c": "it"
+ },
+ {
+  "t": "Novara",
+  "a": "Via Papa Giovanni XXIII, n.78 28100 Novara (NO)\nTel. +39 0321499927",
+  "lat": 45.4370293,
+  "lon": 8.5998206,
+  "c": "it"
+ },
+ {
+  "t": "Biella",
+  "a": "Corso Europa n.5/7\n13900 Biella (BI)\nTel. +39 015848471",
+  "lat": 45.5540887,
+  "lon": 8.0686618,
+  "c": "it"
+ },
+ {
+  "t": "Madeira (Funchal)",
+  "a": "Edifício Green Park, Rua Vale da Ajuda, BL F - loja 76 | 9000-116\nwww.sabseg.com/pt",
+  "lat": 32.6415039,
+  "lon": -16.9446994,
+  "c": "pt"
+ },
+ {
+  "t": "Madeira (São Vicente)",
+  "a": "Rua Fonte da Hortelã, 21, Pé do Passo | 9240-039\nwww.sabseg.com/pt",
+  "lat": 32.6521902,
+  "lon": -16.9469927,
+  "c": "pt"
+ },
+ {
+  "t": "Marbella",
+  "a": "Centro Comercial Guadalmina IV, Locales 97-98;\n29670 Guadalmina Alta\nSan Pedro de Alcántara - Málaga",
+  "lat": 36.4741933,
+  "lon": -5.0037802,
+  "c": "es"
+ },
+ {
+  "t": "Navarra",
+  "a": "laza de la Libertad, 3 - Entreplanta izquierda - 31004 Pamplona (Navarra)",
+  "lat": 42.8104675,
+  "lon": -1.6355031,
+  "c": "es"
+ },
+ {
+  "t": "Zaragoza",
+  "a": "Calle del Arzobispo Morcillo 21, \n50006, Zaragoza (España)",
+  "lat": 41.6365445,
+  "lon": -0.8913932,
+  "c": "es"
+ },
+ {
+  "t": "Kalibo - Zaragoza",
+  "a": "Calle de José Anselmo Clavé 55, \n50004, Zaragoza (España)",
+  "lat": 41.6482592,
+  "lon": -0.8934257999999999,
+  "c": "es"
+ },
+ {
+  "t": "Sabseg Angola",
+  "a": "Sungo´s Aventuras, Av. Pedro de Castro Van-Dúnem Loy 54, Talatona, Angola\nwww.sabseg.com/pt",
+  "lat": -8.904729,
+  "lon": 13.188759,
+  "c": "pt"
+ },
+ {
+  "t": "Sabseg Brasil",
+  "a": "Av. do Contorno, 6656 Loja 16 Lourdes,Galeria do Edifício Britânia | 30110-044\nwww.sabseg.com/pt",
+  "lat": 38.7609923,
+  "lon": -9.129413099999999,
+  "c": "pt"
+ },
+ {
+  "t": "Sabseg Mozambique",
+  "a": "475 R. da Argélia, Maputo, Mozambique\nwww.sabseg.com/pt",
+  "lat": -25.9770948,
+  "lon": 32.5879507,
+  "c": "pt"
+ }
+]

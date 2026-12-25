@@ -1,0 +1,120 @@
+{
+ "route": "/es/actualidad/blog/seguros-de-alquiler-e-inmobiliarios/que-es-un-seguro-de-impago-de-alquiler-y-como-funciona",
+ "kind": "articulo",
+ "title": "¿Qué es un seguro de impago de alquiler y cómo funciona?",
+ "h1": "¿Qué es un seguro de impago de alquiler y cómo funciona?",
+ "description": "Si el inquilino deja de pagar, el seguro de impago de alquiler cubre las rentas pendientes hasta el límite contratado y ofrece al propietario defensa jurídica para reclamar la deuda y recuperar su inm...",
+ "headerClass": "fondo-blanco se-oculta",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/es"
+  },
+  {
+   "name": "Actualidad",
+   "href": "/es/actualidad"
+  },
+  {
+   "name": "Blog",
+   "href": "/es/actualidad/blog"
+  },
+  {
+   "name": "Seguros de alquiler e inmobiliarios",
+   "href": "/es/actualidad/blog/seguros-de-alquiler-e-inmobiliarios"
+  },
+  {
+   "name": "¿Qué es un seguro de impago de alquiler y cómo funciona?",
+   "href": "/es/actualidad/blog/seguros-de-alquiler-e-inmobiliarios/que-es-un-seguro-de-impago-de-alquiler-y-como-funciona"
+  }
+ ],
+ "toc": [
+  {
+   "id": "que-es-un-seguro-de-alquiler",
+   "text": "Qué es un seguro de alquiler",
+   "level": 2
+  },
+  {
+   "id": "como-funciona-un-seguro-de-alquiler",
+   "text": "Cómo funciona un seguro de alquiler",
+   "level": 2
+  },
+  {
+   "id": "estudio-de-solvencia-del-inquilino",
+   "text": "Estudio de solvencia del inquilino",
+   "level": 3
+  },
+  {
+   "id": "pago-de-la-prima-asegurada",
+   "text": "Pago de la prima asegurada",
+   "level": 3
+  },
+  {
+   "id": "que-hacer-en-caso-de-impago",
+   "text": "Qué hacer en caso de impago",
+   "level": 3
+  },
+  {
+   "id": "coberturas-de-un-seguro-de-alquiler",
+   "text": "Coberturas de un seguro de alquiler",
+   "level": 2
+  },
+  {
+   "id": "cobertura-de-impago",
+   "text": "Cobertura de impago",
+   "level": 3
+  },
+  {
+   "id": "defensa-juridica",
+   "text": "Defensa jurídica",
+   "level": 3
+  },
+  {
+   "id": "cobertura-por-actos-vandalicos",
+   "text": "Cobertura por actos vandálicos",
+   "level": 3
+  },
+  {
+   "id": "otras-coberturas",
+   "text": "Otras coberturas",
+   "level": 3
+  },
+  {
+   "id": "preguntas-frecuentes-sobre-el-seguro-de-impago-de-alquiler",
+   "text": "Preguntas frecuentes sobre el seguro de impago de alquiler",
+   "level": 2
+  },
+  {
+   "id": "quien-paga-el-seguro-de-impago",
+   "text": "¿Quién paga el seguro de impago?",
+   "level": 3
+  },
+  {
+   "id": "cuando-debo-avisar-de-un-impago-de-alquiler",
+   "text": "¿Cuándo debo avisar de un impago de alquiler?",
+   "level": 3
+  },
+  {
+   "id": "el-seguro-de-impago-de-alquiler-cubre-desperfectos-en-el-inm",
+   "text": "¿El seguro de impago de alquiler cubre desperfectos en el inmueble?",
+   "level": 3
+  },
+  {
+   "id": "que-pasa-si-el-inquilino-ha-realquilado-el-inmueble",
+   "text": "¿Qué pasa si el inquilino ha realquilado el inmueble?",
+   "level": 3
+  },
+  {
+   "id": "que-duracion-tiene-el-seguro-de-impago",
+   "text": "¿Qué duración tiene el seguro de impago?",
+   "level": 3
+  }
+ ],
+ "faqs": [],
+ "og": "istock-2188950033-a4b12.webp",
+ "date": "1 Diciembre 2026",
+ "modal": {
+  "kind": "lead",
+  "title": "Contacta con nuestros especialistas"
+ },
+ "html": "<section class=\"migas\"><div class=\"container\"><ul class=\"breadcrumbs\"><li><a href=\"/es\">Home</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/actualidad\">Actualidad</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/actualidad/blog\"> Blog </a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/actualidad/blog/seguros-de-alquiler-e-inmobiliarios\">Seguros de alquiler e inmobiliarios</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/actualidad/blog/seguros-de-alquiler-e-inmobiliarios/que-es-un-seguro-de-impago-de-alquiler-y-como-funciona\" data-current=\"1\">¿Qué es un seguro de impago de alquiler y cómo funciona?</a></li></ul></div></section><main><div class=\"page-content content-noti content-arti\"><div class=\"blog\"><div class=\"row\"><div></div><div class=\"blog-inf\"><div class=\"container-sm\"><h1 class=\"titu-gen-0\">¿Qué es un seguro de impago de alquiler y cómo funciona?</h1><div class=\"desta\"><p>Si el inquilino deja de pagar, el seguro de impago de alquiler cubre las rentas pendientes hasta el límite contratado y ofrece al propietario defensa jurídica para reclamar la deuda y recuperar su inmueble.</p></div></div></div></div><div class=\"row\"><div class=\"blog-sup\"></div><div class=\"blog-inf\"><div class=\"container-sm\"><div class=\"bloque-fecha\"><div class=\"izq\"><div>Fecha</div><div>1 Diciembre 2026</div></div><div class=\"der\"><div class=\"compartir compacto\"><button class=\"texto\" type=\"button\"><span>Compartir</span><svg width=\"20\" height=\"20\" viewBox=\"0 -960 960 960\"><path d=\"M648-96q-50 0-85-35t-35-85q0-9 4-29L295-390q-16 14-36.05 22-20.04 8-42.95 8-50 0-85-35t-35-85q0-50 35-85t85-35q23 0 43 8t36 22l237-145q-2-7-3-13.81-1-6.81-1-15.19 0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-23 0-43-8t-36-22L332-509q2 7 3 13.81 1 6.81 1 15.19 0 8.38-1 15.19-1 6.81-3 13.81l237 145q16-14 36.05-22 20.04-8 42.95-8 50 0 85 35t35 85q0 50-35 85t-85 35Z\"></path></svg></button></div></div></div><div class=\"descri\"><div class=\"descri-imagen\"><img data-img=\"istock-2188950033-a4b12.webp\" alt=\"\" sizes=\"(max-width:992px) 92vw, 680px\" width=\"1600\" height=\"1038\"></div><div class=\"formato formato-noti\"><p>Alquilar un inmueble es una decisión patrimonial de peso que exige respaldo jurídico y financiero. Frente a otras garantías financieras tradicionales —como avales bancarios o depósitos adicionales, a menudo más rígidos y con un alcance limitado—, el seguro de impago de alquiler se ha consolidado como la garantía más segura del mercado para proteger la rentabilidad del arrendador.</p><h2 id=\"que-es-un-seguro-de-alquiler\"><strong>Qué es un seguro de alquiler</strong></h2><p>Un seguro de impago de alquiler es una póliza específica diseñada para resguardar los ingresos y el patrimonio del propietario ante el incumplimiento del inquilino. Su función principal consiste en garantizar el cobro de las rentas mensuales pactadas si el arrendatario deja de pagar, pero su alcance va mucho más allá: asume la defensa legal necesaria para recuperar el inmueble y cubre posibles daños materiales derivados de un desahucio.</p><p>En cuanto a los tipos de alquiler que se pueden asegurar, estas pólizas no se limitan únicamente a la vivienda habitual. También existen soluciones aseguradoras para contratos de alquiler de temporada —sujetos a requisitos concretos según la aseguradora— y para locales comerciales, adaptando las coberturas y condiciones al uso real de cada inmueble.</p><h2 id=\"como-funciona-un-seguro-de-alquiler\"><strong>Cómo funciona un seguro de alquiler</strong></h2><p>El funcionamiento de este seguro combina el análisis preventivo con una respuesta estructurada si surge el conflicto. Su eficacia reside en actuar con orden desde el principio, con una ventaja práctica que muchos propietarios desconocen: no solo son asegurables los nuevos alquileres, sino que también pueden asegurarse contratos ya firmados y en vigor, siempre que se cumplan los criterios establecidos por cada compañía.</p><h3 id=\"estudio-de-solvencia-del-inquilino\"><strong>Estudio de solvencia del inquilino</strong></h3><p>Antes de emitir la póliza se realiza un filtro previo de viabilidad para comprobar la capacidad de pago del arrendatario. La regla general es precisa: el importe del alquiler no debe superar el 40 % de los ingresos mensuales netos de los inquilinos.</p><p>Hoy en día se contemplan perfiles muy diversos, incluidos trabajadores indefinidos y temporales, funcionarios, autónomos, pensionistas e incluso empresas. Si los ingresos del arrendatario no alcanzan ese umbral, existe la opción de sumar un avalista para completar la solvencia exigida. Además, según la compañía aseguradora, se admiten ingresos procedentes del extranjero, y el mercado ofrece incluso modalidades que permiten valorar la viabilidad sin necesidad de aportar documentación económica tradicional.</p><h3 id=\"pago-de-la-prima-asegurada\"><strong> Pago de la prima asegurada</strong></h3><p>Una vez aprobado el estudio y formalizado el contrato de arrendamiento, la póliza se activa mediante el abono de la prima, habitualmente de carácter anual. Su coste se calcula como un porcentaje sobre la renta anual del alquiler y suele situarse entre el 3,5 % y el 6 %, en función de las mensualidades contratadas y de si se incluye o no franquicia.&nbsp;</p><p>Un aspecto fundamental que conviene tener claro: el pagador de la prima debe ser siempre el propietario, ya que figura como tomador y beneficiario directo de la cobertura sobre su inmueble y sus ingresos.</p><h3 id=\"que-hacer-en-caso-de-impago\"><strong>Qué hacer en caso de impago</strong></h3><p>Cuando se produce el impago, el propietario debe comunicar el siniestro dentro de los plazos estipulados por su compañía aseguradora. Este trámite puede realizarse directamente con la aseguradora o a través de una correduría especialista, que asesora al arrendador y coordina la apertura del expediente.</p><p>Una vez abierto el siniestro, el procedimiento sigue un orden definido:</p><p>1. Mediación previa: Antes de acudir a los juzgados, se activa la vía extrajudicial. Algunas corredurías especializadas ofrecen un servicio de mediación propio capaz de resolver la mayoría de los impagos antes de judicializar el conflicto. Esta vía no solo es altamente recomendable para reducir tiempos y evitar un proceso contencioso, sino que actualmente es obligatoria por ley antes de presentar la demanda.</p><p>2. Reclamación judicial y cobro de rentas: Si la mediación no logra el abono de la deuda ni la entrega voluntaria de las llaves, el equipo legal interpone la demanda de desahucio. En paralelo, la aseguradora activa el pago de las rentas impagadas conforme a las condiciones de la póliza.</p><h2 id=\"coberturas-de-un-seguro-de-alquiler\"><strong>Coberturas de un seguro de alquiler</strong></h2><p>Aunque las condiciones particulares varían según la compañía, una póliza sólida no se limita a cubrir mensualidades pendientes. Su verdadero valor consiste en ofrecer una protección integral del alquiler cuando el inquilino no responde al pago de la renta, cubriendo el plano económico, legal y material.</p><h3 id=\"cobertura-de-impago\"><strong>Cobertura de impago</strong></h3><p>Constituye el eje de la póliza. La aseguradora adelanta las mensualidades impagadas sin obligar al propietario a esperar una sentencia firme de desahucio, hasta el límite elegido al contratar: 6, 12, 18 o hasta 24 meses de renta.</p><p>Conviene prestar atención a la franquicia. En muchas pólizas se aplica un mes de franquicia, lo que significa que el primer mes impagado lo asume el propietario y la aseguradora indemniza a partir del segundo, aunque también existen modalidades sin franquicia que cubren desde la primera mensualidad. En cualquier caso, los pagos se mantienen únicamente mientras el inquilino permanezca en el inmueble; si lo abandona antes, las indemnizaciones se detienen para evitar un cobro duplicado.</p><h3 id=\"defensa-juridica\"><strong>Defensa jurídica</strong></h3><p>Afrontar un desahucio implica un procedimiento técnico que exige respaldo legal especializado. Esta garantía gestiona íntegramente el proceso y la demanda de desahucio, asumiendo los honorarios de abogados y procuradores con límites que suelen alcanzar los 10.000 €. Incluye además el coste del poder notarial para pleitos y, si el propietario es una empresa, las tasas judiciales necesarias para iniciar la demanda.</p><p>El arrendador puede confiar el caso a los profesionales asignados por la compañía o seleccionar abogado y procurador particulares dentro de los límites económicos previstos en su póliza. Asimismo, esta defensa respalda al propietario ante otras controversias derivadas del arrendamiento, como el impago de suministros o los subarriendos ilegales.</p><h3 id=\"cobertura-por-actos-vandalicos\"><strong>Cobertura por actos vandálicos</strong></h3><p>Protege el inmueble frente a los destrozos que el inquilino ocasione con dolo o mala fe antes de dejar la propiedad. No se trata de una póliza para reformar el inmueble ni para cubrir el desgaste propio del uso ordinario, sino para reparar daños intencionados en la estructura o el contenido asegurado.</p><p>Para activar esta cobertura es imprescindible que exista una demanda de desahucio por impago de rentas.</p><h3 id=\"otras-coberturas\"><strong>Otras coberturas</strong></h3><p>Las pólizas más completas incorporan garantías adicionales pensadas para reducir el impacto operativo tras un conflicto. Suelen incluir consultas jurídicas, indemnización hasta una cantidad máxima por impago de recibos de luz y agua, y los gastos de cambio de cerradura una vez ejecutado el desahucio y recuperadas las llaves.</p><h2 id=\"preguntas-frecuentes-sobre-el-seguro-de-impago-de-alquiler\"><strong>Preguntas frecuentes sobre el seguro de impago de alquiler</strong></h2><p>Incluso con las garantías definidas, antes de firmar suelen surgir dudas prácticas sobre plazos, obligaciones y alcance de la póliza. Estas son las respuestas a las preguntas más habituales.</p><h3 id=\"quien-paga-el-seguro-de-impago\"><strong>¿Quién paga el seguro de impago?</strong></h3><p>Lo paga el propietario. Al ser quien protege su patrimonio y garantiza el cobro de sus rentas, actúa como tomador y beneficiario de la póliza.</p><h3 id=\"cuando-debo-avisar-de-un-impago-de-alquiler\"><strong>¿Cuándo debo avisar de un impago de alquiler?</strong></h3><p>El plazo exacto depende de cada aseguradora. Por regla general, las compañías exigen notificar el impago con rapidez —en muchos casos entre 5 y 7 días hábiles desde el primer recibo devuelto, mientras que otras pólizas fijan el aviso al acumular una o dos mensualidades—. Comunicar el siniestro fuera de plazo puede comprometer el derecho a recibir el adelanto de las rentas o retrasar el inicio de las indemnizaciones.</p><h3 id=\"el-seguro-de-impago-de-alquiler-cubre-desperfectos-en-el-inm\"><strong>¿El seguro de impago de alquiler cubre desperfectos en el inmueble?</strong></h3><p>Sí, pero con un matiz decisivo: cubre exclusivamente actos vandálicos cometidos con mala fe y siempre que exista una demanda de desahucio por impago. Los daños ocasionados por el desgaste natural del día a día o el paso del tiempo forman parte del mantenimiento ordinario del inmueble y no están cubiertos.</p><h3 id=\"que-pasa-si-el-inquilino-ha-realquilado-el-inmueble\"><strong>¿Qué pasa si el inquilino ha realquilado el inmueble?</strong></h3><p>Subarrendar el inmueble sin el consentimiento expreso del propietario constituye una infracción legal y contractual. Si ocurre, la cobertura de defensa jurídica permite interponer la demanda correspondiente para resolver el contrato y recuperar la posesión de la propiedad frente a cualquier ocupante.</p><h3 id=\"que-duracion-tiene-el-seguro-de-impago\"><strong>¿Qué duración tiene el seguro de impago?</strong></h3><p>Estos seguros tienen una vigencia anual y se renuevan de forma automática si el propietario no comunica lo contrario antes del vencimiento.</p><p>No obstante, es esencial diferenciar entre la vigencia de la póliza (un año) y los meses de cobertura contratados (por ejemplo, 12 meses de impago). Si un seguro vence en enero, pero el inquilino deja de pagar en octubre del año anterior, la aseguradora cubrirá hasta esas 12 mensualidades contratadas —hasta el octubre siguiente— independientemente de que la póliza se renueve o no en enero. Al haberse producido el siniestro dentro del periodo de vigencia, las rentas garantizadas quedan cubiertas.</p></div></div></div></div></div><section class=\"art-cta art-cta-blog\"><div class=\"container\"><div></div><div class=\"cta abrir-widget\" role=\"button\" tabindex=\"0\"><figure><img data-img=\"istock-2188950033-a4b12.webp\" alt=\"\" sizes=\"(max-width:992px) 95vw, 1000px\" width=\"1600\" height=\"1038\"></figure><div class=\"txt\"><div class=\"inf\"><p><strong>¿Cómo te podemos ayudar?</strong><br> Contacta con nuestros especialistas </p></div></div><div class=\"flecha\"><svg width=\"40\" height=\"40\" viewBox=\"0 0 40 40\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"38\" height=\"38\" rx=\"19\" stroke=\"white\" stroke-width=\"2\"></rect><path d=\"M25.3982 20.875H11.25V19.125H25.3982L18.7525 12.4794L20 11.25L28.75 20L20 28.75L18.7525 27.5206L25.3982 20.875Z\" fill=\"white\"></path></svg></div></div></div></section></div></div></main>"
+}

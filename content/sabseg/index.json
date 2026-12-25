@@ -1,0 +1,1507 @@
+[
+ {
+  "route": "/es",
+  "kind": "pagina",
+  "title": "Correduría de seguros especializada líder en Iberia",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad",
+  "kind": "pagina",
+  "title": "Actualidad",
+  "description": "Todo sobre seguros a medida para PYMES y autónomos.",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/blog",
+  "kind": "pagina",
+  "title": "Blog",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/blog/ciberseguridad",
+  "kind": "pagina",
+  "title": "Ciberseguridad",
+  "description": "Todo sobre seguros a medida de la categoría Ciberseguridad.",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/blog/ciberseguridad/ciberataques-estas-preparado-para-afrontarlos",
+  "kind": "articulo",
+  "title": "Ciberataques: ¿Estás preparado para afrontarlos?",
+  "description": "Hoy en día, los ciberdelincuentes han perfeccionado sus técnicas gracias a la Inteligencia Artificial Generativa, que les permite crear correos de phishing muy ",
+  "date": "10 Octubre 2025"
+ },
+ {
+  "route": "/es/actualidad/blog/multirriesgo",
+  "kind": "pagina",
+  "title": "Multirriesgo",
+  "description": "Todo sobre seguros a medida de la categoría Multirriesgo.",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/blog/multirriesgo/seguro-multirriesgo-empresarial-coberturas-y-ventajas-principales",
+  "kind": "articulo",
+  "title": "Seguro multirriesgo empresarial: coberturas y ventajas principales",
+  "description": "Un seguro multirriesgo empresarial permite proteger a la empresa frente a diferentes riesgos en una única póliza, combinando coberturas esenciales como daños ma",
+  "date": "24 Junio 2026"
+ },
+ {
+  "route": "/es/actualidad/blog/nautica",
+  "kind": "pagina",
+  "title": "Náutica",
+  "description": "Todo sobre seguros a medida de la categoría Náutica.",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/blog/nautica/responsabilidad-civil-en-seguros-nauticos",
+  "kind": "articulo",
+  "title": "Responsabilidad civil en seguros náuticos",
+  "description": "La responsabilidad civil en los seguros náuticos es una protección esencial para navegar con seguridad y cumplir con la normativa vigente. Tanto en embarcacione",
+  "date": "10 Febrero 2026"
+ },
+ {
+  "route": "/es/actualidad/blog/nautica/seguro-embarcacion-de-recreo-coberturas-obligatorias-en-espana",
+  "kind": "articulo",
+  "title": "Seguro embarcación de recreo: coberturas obligatorias en España",
+  "description": "En España, determinadas embarcaciones de recreo deben contar con un seguro obligatorio de responsabilidad civil. Sin embargo, esta cobertura tiene límites concr",
+  "date": "4 Agosto 2026"
+ },
+ {
+  "route": "/es/actualidad/blog/salud",
+  "kind": "pagina",
+  "title": "Salud",
+  "description": "Todo sobre seguros a medida de la categoría Salud.",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/blog/salud/renovacion-del-seguro-de-salud-de-empresas-guia-estrategica",
+  "kind": "articulo",
+  "title": "Renovación del seguro de salud de empresas: guía estratégica",
+  "description": "El ramo de salud corporativo en España exige a los actores en la actualidad, un enfoque estratégico y analítico y centrado en la creación de valor para clientes",
+  "date": "10 Septiembre 2026"
+ },
+ {
+  "route": "/es/actualidad/blog/seguro-caucion",
+  "kind": "pagina",
+  "title": "Seguro Caución",
+  "description": "Todo sobre seguros a medida de la categoría Seguro Caución.",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/blog/seguro-caucion/guia-completa-sobre-el-seguro-de-caucion-para-empresas-de-seguridad-privada",
+  "kind": "articulo",
+  "title": "Guía completa sobre el seguro de caución para empresas de seguridad privada",
+  "description": "Descubre cómo funciona el seguro de caución para empresas de seguridad privada. Requisitos, ventajas frente al aval y cómo cumplir con la normativa legal.",
+  "date": "24 Abril 2026"
+ },
+ {
+  "route": "/es/actualidad/blog/seguros-de-alquiler-e-inmobiliarios",
+  "kind": "pagina",
+  "title": "Seguros de alquiler e inmobiliarios",
+  "description": "Todo sobre seguros a medida de la categoría Seguros de alquiler e inmobiliarios.",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/blog/seguros-de-alquiler-e-inmobiliarios/que-es-un-seguro-de-impago-de-alquiler-y-como-funciona",
+  "kind": "articulo",
+  "title": "¿Qué es un seguro de impago de alquiler y cómo funciona?",
+  "description": "Si el inquilino deja de pagar, el seguro de impago de alquiler cubre las rentas pendientes hasta el límite contratado y ofrece al propietario defensa jurídica p",
+  "date": "1 Diciembre 2026"
+ },
+ {
+  "route": "/es/actualidad/blog/seguros-de-credito-internacional",
+  "kind": "pagina",
+  "title": "Seguros de Crédito Internacional",
+  "description": "Todo sobre seguros a medida de la categoría Seguros de Crédito Internacional.",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/blog/seguros-de-credito-internacional/seguro-credito-empresas-exportadoras",
+  "kind": "articulo",
+  "title": "Seguro de crédito para empresas exportadoras: cómo proteger operaciones internacionales",
+  "description": "Crecer en mercados internacionales implica gestionar nuevos riesgos. El seguro de crédito para empresas exportadoras ayuda a proteger tus ventas frente al impag",
+  "date": "24 Septiembre 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos",
+  "kind": "pagina",
+  "title": "Eventos",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/eventos/desayuno-para-la-competitividad",
+  "kind": "articulo",
+  "title": "Desayuno para la competitividad",
+  "description": "Compliance y otras ventajas competitivas: lo que todo CEO debería saber",
+  "date": "21 Mayo 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos/i-sabseg-group-meeting",
+  "kind": "articulo",
+  "title": "I Sabseg Group Meeting",
+  "description": "SABSEG Group anuncia su objetivo de alcanzar los 600 M€ en primas en 2024 en su I Convención Anual - El grupo ha celebrado este 31 de mayo en Málaga su Convenci",
+  "date": "5 Diciembre 2024"
+ },
+ {
+  "route": "/es/actualidad/eventos/ii-semana-de-la-diversidad",
+  "kind": "articulo",
+  "title": "II Semana de la Diversidad",
+  "description": "II SEMANA DE LA DIVERSIDAD I SABSEG¡Querido equipo!, Hoy os invitamos a reflexionar, aprender y celebrar las distintas formas de vivir y entender el mundo. Para",
+  "date": "24 Diciembre 2024"
+ },
+ {
+  "route": "/es/actualidad/eventos/ii-semana-del-medioambiente",
+  "kind": "articulo",
+  "title": "II Semana del medioambiente",
+  "description": "Programa II Semana del Medioambiente Sabseg Group 💙🌍🌱Mañana, 5 junio, Día Mundial del Medioambiente, arranca nuestra II Semana del Medioambiente 💙🌍.Como ya",
+  "date": "5 Diciembre 2024"
+ },
+ {
+  "route": "/es/actualidad/eventos/iii-evento-comercial",
+  "kind": "articulo",
+  "title": "III Evento Comercial",
+  "description": "SABSEG CONFIRMA SU LIDERAZGO EN PYMES, CON UN CRECIMIENTO PREVISTO POR ENCIMA DEL 20% A CIERRE DE AÑO - Este incremento permitirá a Sabseg consolidarse como el ",
+  "date": "5 Diciembre 2024"
+ },
+ {
+  "route": "/es/actualidad/eventos/inauguracion-oficina-de-madrid",
+  "kind": "articulo",
+  "title": "Inauguración oficina de Madrid",
+  "description": "SABSEG Group inaugura oficina corporativa en Madrid para reforzar sus servicios y liderazgo en Iberia.",
+  "date": "5 Diciembre 2024"
+ },
+ {
+  "route": "/es/actualidad/eventos/sabseg-acompana-a-afe-en-su-asamblea-general-ordinaria-2026",
+  "kind": "articulo",
+  "title": "SABSEG acompaña a AFE en su Asamblea General Ordinaria 2026",
+  "description": "Una colaboración orientada a reforzar la protección aseguradora de los futbolistas, aportando soluciones adaptadas a las necesidades de cada etapa de su carrera",
+  "date": "18 Mayo 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos/sabseg-acompana-una-nueva-edicion-del-open-de-arbitraje-punto-de-encuentro-intern",
+  "kind": "articulo",
+  "title": "SABSEG acompaña una nueva edición del Open de Arbitraje, punto de encuentro internacional del sector",
+  "description": "SABSEG ha participado en el Open de Arbitraje 2026, una cita de referencia para profesionales del arbitraje comercial y de inversión, reforzando su compromiso c",
+  "date": "25 Mayo 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos/sabseg-celebra-quinto-aniversario-madrid",
+  "kind": "articulo",
+  "title": "SABSEG celebra su quinto aniversario reuniendo a más de 500 profesionales en Madrid",
+  "description": "Más de 500 representantes del grupo en España, Portugal e Italia, aseguradoras e inversores se reunieron en Madrid para conmemorar el quinto aniversario de la c",
+  "date": "18 Junio 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos/sabseg-district-2026",
+  "kind": "articulo",
+  "title": "SABSEG estará presente en The District 2026, el gran encuentro europeo del Real Estate",
+  "description": "SABSEG participará en The District 2026, que reunirá en Madrid a los principales actores del sector inmobiliario y del capital internacional. Del 22 al 24 de se",
+  "date": "11 Septiembre 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos/sabseg-en-canagua-y-energia",
+  "kind": "articulo",
+  "title": "SABSEG en Canagua y Energía 2026: acompañamos a las empresas que impulsan el futuro del agua y la energía",
+  "description": "Los días 21 y 22 de octubre estaremos en Canagua y Energía, en Gran Canaria, para compartir con las empresas del sector cómo proteger su actividad y acompañar s",
+  "date": "14 Octubre 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos/sabseg-estara-presente-en-simed-2026",
+  "kind": "articulo",
+  "title": "SABSEG estará presente en SIMED 2026",
+  "description": "Proteger cada proyecto y explorar nuevas vías de financiación serán los ejes de la participación de SABSEG en SIMED 2026. Un espacio de encuentro donde promotor",
+  "date": "3 Noviembre 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos/sabseg-lleva-su-vision-glocal-a-fruit-attraction-2026",
+  "kind": "articulo",
+  "title": "SABSEG estará presente en Fruit Attraction 2026",
+  "description": "Del 6 al 8 de octubre, SABSEG estará presente en Fruit Attraction 2026 con una propuesta que une el Sector Agropecuario y en el Seguro de Crédito bajo nuestra v",
+  "date": "18 Septiembre 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos/sabseg-participa-en-el-summer-meetup-de-ajps-un-encuentro-para-impulsar-el-talent",
+  "kind": "articulo",
+  "title": "SABSEG participa en el SUMMER MEETUP de AJPS, un encuentro para impulsar el talento joven del sector asegurador",
+  "description": "Una jornada que reunió a jóvenes profesionales del sector en un entorno dinámico y colaborativo para compartir experiencias, fortalecer relaciones y seguir cons",
+  "date": "3 Julio 2026"
+ },
+ {
+  "route": "/es/actualidad/eventos/sabseg-participa-junto-a-concovi-en-una-jornada-sobre-financiacion-y-gestion-resp",
+  "kind": "articulo",
+  "title": "SABSEG participa junto a CONCOVI en una jornada sobre financiación y gestión responsable en cooperativas de viviendas",
+  "description": "SABSEG y CONCOVI analizan las claves para impulsar cooperativas de viviendas más seguras, transparentes y eficientes, a través de una correcta gestión de la fin",
+  "date": "25 Mayo 2026"
+ },
+ {
+  "route": "/es/actualidad/noticias",
+  "kind": "pagina",
+  "title": "Noticias",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/actualidad/noticias/felipe-cobian-director-general-de-negocio-y-red",
+  "kind": "articulo",
+  "title": "SABSEG nombra a Felipe Cobián director general de Negocio y Red",
+  "description": "SABSEG, bróker de seguros especializado en la gestión de riesgos para empresas, ha anunciado el nombramiento del coruñés Felipe Cobián Fernández de la Puente co",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/juan-martinez-bouzo-sabseg",
+  "kind": "articulo",
+  "title": "SABSEG impulsa su estrategia de crecimiento con la incorporación de Juan Martínez Bouzo como Chief Growth Officer",
+  "description": "SABSEG continúa avanzando en su plan de crecimiento en el sur de Europa con el refuerzo del rol de Juan Martínez Bouzo como Chief Growth Officer —CGO—, ampliand",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/la-fbcyl-y-sabseg-se-unen-para-reforzar-la-proteccion-aseguradora-de-los-jugadore",
+  "kind": "articulo",
+  "title": "La FBCyL y SABSEG se unen para reforzar la protección aseguradora de los jugadores de baloncesto de Castilla y León",
+  "description": "SABSEG y la Federación de Baloncesto de Castilla y León (FBCyL) han alcanzado un acuerdo de colaboración por el que el bróker independiente de seguros líder en ",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/reconocimiento-sector-hortofruticola",
+  "kind": "articulo",
+  "title": "Reconocemos a Citri&Co, Premium Fruits y Grupo Catalá en la primera edición de los Reconocimientos SABSEG al Sector Hortofrutícola",
+  "description": "En SABSEG, acompañar a las empresas del sector hortofrutícola significa conocer de cerca su actividad, escuchar sus necesidades y compartir sus retos. También s",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-acelera-en-aragon-con-la-integracion-de-baigorri",
+  "kind": "articulo",
+  "title": "SABSEG acelera en Aragón con la integración de Baigorri",
+  "description": "SABSEG continúa avanzando en su estrategia de crecimiento y consolidación en la Península Ibérica con la incorporación de Correduría de Seguros Baigorri, firma ",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-acelera-en-italia-y-adquiere-insurance-solutions",
+  "kind": "articulo",
+  "title": "SABSEG acelera en Italia y adquiere Insurance Solutions",
+  "description": "Insurance Solutions es una correduría especializada en soluciones aseguradoras vinculadas al ámbito del real estate y de la rehabilitación energética de edifici",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-acelera-su-expansion-europea-e-inicia-operaciones-en-italia-con-la-compra",
+  "kind": "articulo",
+  "title": "SABSEG acelera su expansión europea e inicia operaciones en Italia con la compra de Asigest Broker",
+  "description": "Asigest Broker, fundada en 1992 y con sede en Biella, aporta una trayectoria destacada en riesgos industriales, energía, construcción, salud y transporte. Bajo ",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-acelera-su-expansion-internacional-con-la-adquisicion-de-today-group-en-it",
+  "kind": "articulo",
+  "title": "SABSEG acelera su expansión internacional con la adquisición de Today Group en Italia",
+  "description": "SABSEG continúa avanzando en su estrategia de crecimiento internacional con la adquisición de Today Group, uno de los grupos aseguradores independientes con may",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-adquisicion-de-la-correduria-als",
+  "kind": "articulo",
+  "title": "SABSEG entra en Navarra con la adquisición de la correduría ALS",
+  "description": "SABSEG, bróker de seguros especializado en la gestión de riesgos para empresas, ha adquirido ALS, correduría con sede en Pamplona y una amplia trayectoria en la",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-amplia-su-presencia-territorial-con-la-apertura-de-una-nueva-sede-en-canar",
+  "kind": "articulo",
+  "title": "SABSEG amplía su presencia territorial con la apertura de una nueva sede en Canarias.",
+  "description": "La inauguración de este nuevo espacio reafirma la apuesta decidida de SABSEG por Canarias y por el impulso de su progreso económico y social, contribuyendo a la",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-apoya-al-sector-porcino-como-patrocinador-premium-de-los-premios-porc-dor",
+  "kind": "articulo",
+  "title": "SABSEG apoya al sector porcino como Patrocinador Premium de los Premios Porc d’Or 2026",
+  "description": "SABSEG participó, como Patrocinador Premium de los Premios Porc d’Or de Capa Blanca. La gala, organizada por el IRTA junto con INTERPORC y Ceva Salud Animal, se",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-avanza-en-su-plan-de-movilidad-eficiente",
+  "kind": "articulo",
+  "title": "SABSEG avanza en su plan de movilidad eficiente con la renovación de su flota corporativa",
+  "description": "SABSEG ha alcanzado un acuerdo con EBRO para la renovación integral de su flota corporativa en España. La operación contempla la incorporación de vehículos híbr",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-celebra-quinto-aniversario-madrid",
+  "kind": "articulo",
+  "title": "SABSEG celebra su quinto aniversario reuniendo a más de 500 profesionales en Madrid",
+  "description": "SABSEG, bróker internacional de seguros especializado en la gestión de riesgos para empresas del segmento pyme y middle market, ha celebrado su quinto aniversar",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-cierra-la-adquisicon-de-sanchez-valencia",
+  "kind": "articulo",
+  "title": "Sabseg Cierra la Adquisicón de Sanchez-Valencia",
+  "description": "Especializada en seguros de flotas, que representan aproximadamente el 60% de las primas gestionadas, Sánchez-Valencia aporta un profundo conocimiento técnico a",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-inauguracion-de-una-oficina-en-valladolid",
+  "kind": "articulo",
+  "title": "SABSEG apuesta por Castilla y León con la inauguración de una oficina en Valladolid",
+  "description": "SABSEG, bróker de seguros especializado en la gestión de riesgos para empresas, ha inaugurado una nueva oficina en Valladolid, ubicada en la calle Santiago 20. ",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-integra-a-benefit-brokers",
+  "kind": "articulo",
+  "title": "SABSEG integra a Benefit Brokers y refuerza su apuesta por la salud corporativa y los employee benefits.",
+  "description": "La salud y el bienestar de los empleados se han convertido en una palanca estratégica clave para la atracción y retención del talento en la mayoría de las organ",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-integra-op-de-beeck-worth",
+  "kind": "articulo",
+  "title": "SABSEG integra Op de Beeck & Worth, referente en el segmento de expatriados y grandes patrimonios",
+  "description": "Madrid / Marbella, 27 enero de 2026 – SABSEG da un nuevo paso en su estrategia de crecimiento y especialización en la Península Ibérica con la incorporación de ",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-lider-aragon-seguros-mascotas-adquisicion-kalibo",
+  "kind": "articulo",
+  "title": "SABSEG se convierte en el bróker líder en Aragón y referente en seguros para mascotas en España con la adquisición de Kalibo",
+  "description": "SABSEG, bróker internacional de seguros especializado en pymes y middle market, ha alcanzado un acuerdo para la adquisición de Kalibo Correduría de Seguros. Con",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-moviliza-350-millones-crecimiento-sur-europa",
+  "kind": "articulo",
+  "title": "SABSEG moviliza más de 350 millones para acelerar su plan de crecimiento",
+  "description": "Estos recursos proceden tanto de los accionistas actuales del grupo como de nuevos inversores que se han interesado por un proyecto con una clara visión a largo",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-redobla-su-apuesta-por-galicia",
+  "kind": "articulo",
+  "title": "SABSEG redobla su apuesta por Galicia y llegará a las cuatro provincias con oficinas locales en 2027",
+  "description": "Un equipo que conoce GaliciaEste año hemos reforzado nuestro equipo en Galicia con la incorporación, en febrero, de Pedro de Torres como director regional. Pedr",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-refuerza-su-oficina-de-aceleracion",
+  "kind": "articulo",
+  "title": "SABSEG refuerza su Oficina de Aceleración con talento procedente de firmas líderes de consultoría estratégica",
+  "description": "En un momento de fuerte crecimiento y expansión internacional, SABSEG refuerza su capacidad de transformación con la consolidación de su Oficina de Aceleración ",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-refuerza-su-presencia-en-castilla-y-leon-con-la-inauguracion-de-su-primera",
+  "kind": "articulo",
+  "title": "SABSEG refuerza su presencia en Castilla y León con la inauguración de su primera oficina en Burgos",
+  "description": "SABSEG, bróker de seguros especializado en la gestión de riesgos para empresas, ha inaugurado su primera oficina en Burgos, en la calle Vitoria número 4, consol",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-refuerza-su-presencia-en-galicia-con-oficina-en-vigo",
+  "kind": "articulo",
+  "title": "SABSEG refuerza su presencia en Galicia con oficina en Vigo",
+  "description": "SABSEG inaugura su primera oficina en Vigo, reforzando su presencia en Galicia y su apuesta por un servicio de proximidad al tejido empresarial gallego.La nueva",
+  "date": ""
+ },
+ {
+  "route": "/es/actualidad/noticias/sabseg-se-refuerza-en-madrid-con-la-compra-de-pqi",
+  "kind": "articulo",
+  "title": "SABSEG se refuerza en Madrid con la compra de PQI",
+  "description": "SABSEG, bróker de seguros en plena fase de expansión en la península ibérica, anuncia la adquisición de la correduría PQI, con sede en Madrid, con más de 20 año",
+  "date": ""
+ },
+ {
+  "route": "/es/contacto",
+  "kind": "pagina",
+  "title": "Contacto",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades",
+  "kind": "pagina",
+  "title": "Coberturas completas que respaldan todas tus decisiones.",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/arte-y-grandes-patrimonios",
+  "kind": "producto",
+  "title": "Seguros para obras de arte",
+  "description": "Protección especializada para lo que más valoras.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/ciberseguridad",
+  "kind": "producto",
+  "title": "Seguros de ciberriesgos",
+  "description": "Protección avanzada contra ciberataques para minimizar riesgos y salvaguardar tu negocio.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/construccion-e-ingenieria",
+  "kind": "producto",
+  "title": "Seguros de construcción e ingeniería",
+  "description": "Soluciones de seguros a medida para proteger tus proyectos de construcción.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/danos-materiales",
+  "kind": "producto",
+  "title": "Seguros de daños materiales",
+  "description": "Protección integral para los activos físicos de tu empresa.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/directivos-y-altos-cargos",
+  "kind": "producto",
+  "title": "Seguros para altos cargos y directivos",
+  "description": "Protección integral para directivos y altos cargos ante riesgos legales, amenazas y la pérdida de personas clave.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/empresas",
+  "kind": "producto",
+  "title": "Seguros para empresas",
+  "description": "Soluciones de seguros a medida para PYMES y autónomos.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/entretenimiento",
+  "kind": "producto",
+  "title": "Seguros para el sector del entretenimiento",
+  "description": "Soluciones de seguros especializadas para la industria del entretenimiento.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/nautica",
+  "kind": "producto",
+  "title": "Seguros náuticos",
+  "description": "Soluciones integrales de seguros para embarcaciones, astilleros y tripulaciones en un entorno náutico en crecimiento.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/particulares",
+  "kind": "producto",
+  "title": "Seguros para particulares",
+  "description": "Protección personalizada para lo que más valoras en tu vida diaria.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/responsabilidad-civil",
+  "kind": "producto",
+  "title": "Seguros de responsabilidad civil",
+  "description": "Protección integral contra reclamaciones legales y daños a terceros",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/retribucion-flexible-y-prevision-social",
+  "kind": "producto",
+  "title": "Seguro de previsión social empresarial",
+  "description": "Soluciones innovadoras para empleados y empresas",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/seguro-de-caucion",
+  "kind": "producto",
+  "title": "Seguros de caución para empresas",
+  "description": "Garantiza el cumplimiento de tus obligaciones sin inmovilizar tu capital.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/seguro-de-credito",
+  "kind": "producto",
+  "title": "Seguro de crédito",
+  "description": "Protección frente a la insolvencia e impago de clientes, asegurando la estabilidad y el crecimiento de tu negocio.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/seguros-agropecuarios",
+  "kind": "producto",
+  "title": "Seguros agropecuarios",
+  "description": "Protección integral para el campo y la ganadería.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/seguros-alquiler-e-inmobiliarios",
+  "kind": "producto",
+  "title": "Seguros de alquiler e inmobiliarios",
+  "description": "Protección integral para propietarios, inquilinos y profesionales del sector inmobiliario.",
+  "date": null
+ },
+ {
+  "route": "/es/especialidades/seguros-de-flotas-y-transporte",
+  "kind": "producto",
+  "title": "Seguros de flotas",
+  "description": "Cobertura integral para tu flota de vehículos y transporte de mercancías.",
+  "date": null
+ },
+ {
+  "route": "/es/legal/aviso-legal",
+  "kind": "pagina",
+  "title": "Aviso Legal",
+  "description": "NEXT INSURANCE S.L. facilita a los usuarios (el \"Usuario\" o los \"Usuarios\") del presente sitio web www.sabseggroup.com (el \"Sitio Web) los siguientes datos de i",
+  "date": null
+ },
+ {
+  "route": "/es/legal/politica-de-cookies",
+  "kind": "pagina",
+  "title": "Política de Cookies",
+  "description": "La presente página web cuya propiedad y titularidad es de NEXT INSURANCE S.L. (en adelante “la web” o el “sitio web”) tiene como objetivo informar al usuario de",
+  "date": null
+ },
+ {
+  "route": "/es/legal/politica-de-privacidad",
+  "kind": "pagina",
+  "title": "Política de Privacidad",
+  "description": "De conformidad con lo establecido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p",
+  "date": null
+ },
+ {
+  "route": "/es/legal/sistema-interno-de-informacion",
+  "kind": "pagina",
+  "title": "Sistema Interno de Información",
+  "description": "NEXT INSURANCE S.L. dispone de un Sistema Interno de Información para cumplir con la Ley 2/2023, de 20 de febrero, reguladora de la protección de las personas q",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros",
+  "kind": "pagina",
+  "title": "Somos la correduría líder en el sur de Europa",
+  "description": "Nuestro objetivo es ser la correduría de elección tanto para nuestros socios como para nuestros clientes, proporcionando siempre un servicio de excelencia y sol",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/nuestro-enfoque-de-consolidacion",
+  "kind": "pagina",
+  "title": "Nuestro enfoque de consolidación",
+  "description": "Nuestro enfoque combina la integración de funciones transversales esenciales, como sistemas, legal y recursos humanos, con una coordinación comercial eficaz ent",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/nuestro-proposito-y-valores",
+  "kind": "pagina",
+  "title": "Nuestro propósito y valores",
+  "description": "En SABSEG, consideramos que la reputación y las personas son los pilares fundamentales de nuestro negocio. Por eso, hemos construido un grupo sólido y de confia",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/trabajar-en-sabseg",
+  "kind": "pagina",
+  "title": "Trabajar en Sabseg",
+  "description": "Decididos a aunar bajo una misma enseña, las corredurías de seguros para empresas lideres en su especialidad y geografía, hoy en día, sumamos cientos de profesi",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser",
+  "kind": "pagina",
+  "title": "Nuestra manera de SER",
+  "description": "Para sentar las bases de este compromiso que SABSEG mantiene voluntariamente con sus grupos de interés, ha formalizado su Política de Sostenibilidad, Política y",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser/canal-de-informacion-interna",
+  "kind": "pagina",
+  "title": "Canal de Información Interna",
+  "description": "Como parte de nuestro compromiso con el Cumplimiento Normativo, contamos con el Sistema Interno de Información (SII), accesible a través de esta Web, en el telé",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser/codigo-etico",
+  "kind": "pagina",
+  "title": "Política de desconexión digital",
+  "description": "Marco normativoEn SABSEG estamos comprometidos con del derecho a la desconexión digital de todasnuestras personas trabajadoras, así como con las medidas de flex",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser/politica-de-prevencion-de-riesgo-laborales",
+  "kind": "pagina",
+  "title": "Política de prevención de riesgo laborales",
+  "description": "Es política fundamental de SABSEG GROUP (BROKERS ALLIANCE SL, Banasegur, SAU, ASESORIA INTEGRAL DE SEGURO AGROPECUARIOS SLU, Ores & Bryan, S.L., BROKERS CONSULT",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/trabajar-en-sabseg/proposito-y-valores",
+  "kind": "pagina",
+  "title": "Propósito y valores",
+  "description": "Todas las personas que formamos Sabseg trabajamos con el decidido propósito de ser la correduría de seguros independiente líder, impactando de manera positiva e",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/trabajar-en-sabseg/trabaja-en-sabseg",
+  "kind": "pagina",
+  "title": "Trabaja en Sabseg",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/nosotros/trabajar-en-sabseg/wearesabseg",
+  "kind": "pagina",
+  "title": "#WeareSabseg",
+  "description": "En Sabseg estamos decididos a hacer de nuestra empresa el mejor lugar en el que trabajar para ello promovemos un ambiente de trabajo sano, respetuoso, inclusivo",
+  "date": null
+ },
+ {
+  "route": "/es/oficinas",
+  "kind": "pagina",
+  "title": "",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/sectores",
+  "kind": "pagina",
+  "title": "Aseguramos los sectores que impulsan nuestro mundo.",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-agropecuario",
+  "kind": "producto",
+  "title": "Seguros para el sector agropecuario",
+  "description": "Diseñamos soluciones a medida para garantizar la seguridad de tu negocio rural.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-construccion-e-ingenieria",
+  "kind": "producto",
+  "title": "Seguros para el sector construcción e ingeniería",
+  "description": "Seguros especializados que impulsan proyectos únicos con más de 30 años de experiencia.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-deporte",
+  "kind": "producto",
+  "title": "Sector Deporte",
+  "description": "Soluciones aseguradoras personalizadas para el mundo del deporte.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-energias-renovables",
+  "kind": "producto",
+  "title": "Seguros para el sector de energías renovables",
+  "description": "En Sabseg, respaldamos el desarrollo sostenible del sector de energías renovables con soluciones de caución diseñadas a medida para cada proyecto. Nuestra sólid",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-industrial",
+  "kind": "producto",
+  "title": "Seguros para el sector Industrial",
+  "description": "Cubrimos instalaciones, maquinaria y más para garantizar tu continuidad operativa.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-inmobiliario-y-patrimonial",
+  "kind": "producto",
+  "title": "Seguros para el sector inmobiliario y patrimonial",
+  "description": "Protección integral para su patrimonio inmobiliario.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-instituciones-culturales",
+  "kind": "producto",
+  "title": "Seguros de patrimonio cultural",
+  "description": "Garantizamos la seguridad de museos, galerías y centros culturales frente a cualquier riesgo",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-logistica-y-transporte",
+  "kind": "producto",
+  "title": "Seguros para el sector de transporte y logística",
+  "description": "Protección integral para la cadena de suministro.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-ma-fusiones-y-adquisiciones",
+  "kind": "producto",
+  "title": "Seguro M&A (Fusiones y Adquisiciones)",
+  "description": "Protege tus transacciones de fusión y adquisición con seguros adaptados a cada fase del proceso.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-maritimo",
+  "kind": "producto",
+  "title": "Seguros para el sector marítimo",
+  "description": "Protección a medida para todas las actividades náuticas, con respaldo de los expertos en el sector.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-pymes-y-autonomos",
+  "kind": "producto",
+  "title": "Seguros para PYMES y autónomos",
+  "description": "Soluciones aseguradoras personalizadas para cubrir todas las necesidades de tu PYME o negocio autónomo.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-retail",
+  "kind": "producto",
+  "title": "Seguros para el sector retail",
+  "description": "Aseguramos tu tranquilidad y fortalecemos la relación especial con tus clientes.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-servicios-profesionales",
+  "kind": "producto",
+  "title": "Seguros de responsabilidad civil profesional",
+  "description": "Cuidamos tu reputación y respaldamos el valor de tu conocimiento experto",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-tecnologia-y-media",
+  "kind": "producto",
+  "title": "Seguros de riesgos tecnológicos y media",
+  "description": "Soluciones aseguradoras diseñadas para sectores que lideran el progreso global.",
+  "date": null
+ },
+ {
+  "route": "/es/sectores/sector-turismo-y-ocio",
+  "kind": "producto",
+  "title": "Seguros para el sector turismo y hostelería",
+  "description": "Ofrecemos soluciones aseguradoras personalizadas para cada tipo de negocio turístico.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros",
+  "kind": "pagina",
+  "title": "Seguros",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/accidentes",
+  "kind": "producto",
+  "title": "Seguros de accidentes para empresas y autónomos",
+  "description": "Cobertura integral para proteger a personas, empresas y autónomos ante imprevistos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/accidentes-y-dependencia",
+  "kind": "producto",
+  "title": "Seguros de dependencia",
+  "description": "Protege tu futuro y el de los tuyos ante lo inesperado.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/actividades-ludico-deportivas",
+  "kind": "producto",
+  "title": "Seguros de campamentos y actividades de ocio juvenil",
+  "description": "Protección integral para experiencias enriquecedoras de los más pequeños.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/avales-de-desmantelamiento",
+  "kind": "producto",
+  "title": "Avales de desmantelamiento",
+  "description": "Garantías económicas para la correcta restauración de terrenos en proyectos de energías renovables.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/avales-de-la-direccion-general-de-la-policia-para-empresas-de-seguridad",
+  "kind": "producto",
+  "title": "Avales de la dirección general de la policía para empresas de seguridad",
+  "description": "Garantiza tu operación en el sector de la seguridad privada",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/avales-para-reindus",
+  "kind": "producto",
+  "title": "Avales para reindus",
+  "description": "Financia tu reindustrialización con garantías y apoyo del Ministerio de Economía.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/avales-y-seguros-de-caucion-entre-empresas-privadas",
+  "kind": "producto",
+  "title": "Avales y seguros de caución entre empresas privadas",
+  "description": "Asegura el cumplimiento de tus contratos con nuestras soluciones personalizadas",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/avales-y-seguros-de-caucion-para-productores-y-comercializadores-electricos",
+  "kind": "producto",
+  "title": "Avales y seguros de caución para productores y comercializadores eléctricos",
+  "description": "Garantiza el cumplimiento legal y operativo en el mercado eléctrico.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/avales-y-seguros-de-caucion-para-subvenciones",
+  "kind": "producto",
+  "title": "Avales y seguros de caución para subvenciones",
+  "description": "Anticipa tus subvenciones y financia tus proyectos con seguridad",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/avales-y-seguros-de-caucion-para-un-contingente-arancelario",
+  "kind": "producto",
+  "title": "Avales y seguros de caución para un contingente arancelario",
+  "description": "Facilita la importación sin costes arancelarios mediante avales específicos",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/averia-de-maquinaria",
+  "kind": "producto",
+  "title": "Seguro de daños y avería para maquinaria",
+  "description": "Protección integral para tus activos más valiosos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/buques-y-embarcaciones-profesionales",
+  "kind": "producto",
+  "title": "Buques y embarcaciones profesionales",
+  "description": "Soluciones completas de seguros para la protección de buques y embarcaciones profesionales.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/cantidades-entregadas-a-cuenta-promotor",
+  "kind": "producto",
+  "title": "Seguro de Cantidades Entregadas a Cuenta",
+  "description": "Protección para los compradores de viviendas en promoción.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/caucion-para-agencias-de-viajes-avales-y-seguros",
+  "kind": "producto",
+  "title": "Seguros de Caución para Agencias de Viajes y Turismo",
+  "description": "Garantiza las obligaciones contractuales y protege a los consumidores.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/caucion-para-cantidades-entregadas-a-cuenta-en-promociones-de-viviendas",
+  "kind": "producto",
+  "title": "Seguro de Caución y Afianzamiento de Cantidades Entregadas a Cuenta",
+  "description": "Protege los derechos de los compradores y garantiza la seriedad en las promociones de viviendas.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/caucion-para-obra-publica",
+  "kind": "producto",
+  "title": "Seguros de caución para obra pública",
+  "description": "Garantiza el cumplimiento de tus contratos con las Administraciones Públicas.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/colecciones-permanentes",
+  "kind": "producto",
+  "title": "Seguro para colecciones de arte permanentes",
+  "description": "Protección integral para el patrimonio de los museos",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/colecciones-privadas",
+  "kind": "producto",
+  "title": "Seguro para colecciones de arte privadas",
+  "description": "Protección especializada para tu patrimonio artístico.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/contingencias-de-eventos",
+  "kind": "producto",
+  "title": "Contingencias de eventos",
+  "description": "Protege tu inversión ante imprevistos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/dyo",
+  "kind": "producto",
+  "title": "Seguro D&O",
+  "description": "Protege a directivos ante reclamaciones legales por sus decisiones, cubriendo los costes personales.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/empresas-de-transporte-de-arte",
+  "kind": "producto",
+  "title": "Seguro para empresas de transporte de arte",
+  "description": "Soluciones de seguros específicas para el transporte de obras de arte",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/exceso-de-perdidas",
+  "kind": "producto",
+  "title": "Seguro de Exceso de Pérdidas",
+  "description": "Protección financiera ante deudas impagas, diseñada para grandes empresas con riesgo de siniestros significativos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/exposiciones-temporales",
+  "kind": "producto",
+  "title": "Seguro para exposiciones de arte temporales",
+  "description": "Protección especializada para tus exposiciones de arte",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/fianzas-de-la-conexion-a-la-red-electrica",
+  "kind": "producto",
+  "title": "Fianzas de la conexión a la red eléctrica",
+  "description": "Asegura el acceso a la red eléctrica con nuestras fianzas especializadas.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/galerias",
+  "kind": "producto",
+  "title": "Seguro para galerías de arte",
+  "description": "Protección integral para su negocio de arte",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/grandes-patrimonios",
+  "kind": "producto",
+  "title": "Seguros para grandes patrimonios",
+  "description": "Protección integral para su patrimonio.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/hogar",
+  "kind": "producto",
+  "title": "Seguros de hogar",
+  "description": "Protección integral para tu hogar y todo lo que más valoras.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/hogares-premium",
+  "kind": "producto",
+  "title": "Seguro de hogar premium",
+  "description": "Protección exclusiva para residencias de alto valor",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/key-man-insurance",
+  "kind": "producto",
+  "title": "Key man insurance",
+  "description": "Protección esencial para garantizar la continuidad de tu empresa en caso de pérdida de personas clave.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/ma-fusiones-y-adquisiciones",
+  "kind": "producto",
+  "title": "M&A (Fusiones y Adquisiciones)",
+  "description": "Protege tu inversión en cada paso de la transacción.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/multiriesgo-comercio-y-oficina",
+  "kind": "producto",
+  "title": "Seguros Multiriesgo Comercio y Oficina",
+  "description": "Protección integral para tu negocio.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/multiriesgo-industrial",
+  "kind": "producto",
+  "title": "Seguro de multirriesgo industrial",
+  "description": "Protección integral para instalaciones industriales.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/operaciones-single-risk",
+  "kind": "producto",
+  "title": "Operaciones Single Risk",
+  "description": "Protección frente a la cancelación de pedidos y el incumplimiento de pagos en proyectos significativos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/pi",
+  "kind": "producto",
+  "title": "P&I",
+  "description": "Cobertura esencial para proteger la responsabilidad civil de armadores y operadores de embarcaciones.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/poliza-compromiso",
+  "kind": "producto",
+  "title": "Póliza Compromiso",
+  "description": "Protección integral contra cancelaciones injustificadas y riesgos asociados en contratos comerciales.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/prestamos",
+  "kind": "producto",
+  "title": "Seguros préstamos de obras de arte",
+  "description": "Soluciones eficientes para la gestión de préstamos de obras de arte",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/puertos-varaderos-astilleros-y-talleres",
+  "kind": "producto",
+  "title": "Puertos, varaderos, astilleros y talleres",
+  "description": "Protección integral para instalaciones y operaciones marítimas en puertos, varaderos y astilleros.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-agencias-de-viaje",
+  "kind": "producto",
+  "title": "RC Agencias de viaje",
+  "description": "Protege tu agencia ante reclamaciones y cumple con la normativa.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-agro",
+  "kind": "producto",
+  "title": "RC Agro",
+  "description": "Protege tu actividad agrícola y ganadera ante reclamaciones",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-construccion",
+  "kind": "producto",
+  "title": "Seguro de Responsabilidad Civil para la Construcción",
+  "description": "Protección integral para el sector de la construcción.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-drones",
+  "kind": "producto",
+  "title": "RC Drones",
+  "description": "Protección esencial para operadores de drones ante reclamaciones de terceros.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-empresas-de-trabajo-temporal",
+  "kind": "producto",
+  "title": "RC Empresas de trabajo temporal",
+  "description": "Protege tu actividad y tus empleados frente a reclamaciones.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-explotacion",
+  "kind": "producto",
+  "title": "RC Explotación",
+  "description": "Protección ante daños involuntarios en tus actividades comerciales.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-inquilino",
+  "kind": "producto",
+  "title": "Seguro de Responsabilidad Civil para inquilino",
+  "description": "Protección para inquilinos frente a reclamaciones por daños durante el alquiler.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-maquinaria-y-equipos-electronicos",
+  "kind": "producto",
+  "title": "RC Maquinaria y equipos electrónicos",
+  "description": "Protección esencial ante reclamaciones por daños causados por maquinaria y equipos electrónicos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-maritima",
+  "kind": "producto",
+  "title": "RC Marítima",
+  "description": "Cobertura esencial de responsabilidad civil para profesionales y empresas del sector marítimo.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-organizadores-de-eventos",
+  "kind": "producto",
+  "title": "Responsabilidad Civil para organizadores de eventos",
+  "description": "Protección integral para tus eventos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-para-convenciones",
+  "kind": "producto",
+  "title": "Responsabilidad Civil para convenciones",
+  "description": "Protege tu evento con un seguro de Responsabilidad Civil que cubre daños y reclamaciones",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-para-profesionales-inmobiliarios",
+  "kind": "producto",
+  "title": "Responsabilidad civil para profesionales inmobiliarios",
+  "description": "Protección integral frente a riesgos profesionales en el sector inmobiliario.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-patronal",
+  "kind": "producto",
+  "title": "RC Patronal",
+  "description": "Protección esencial para cumplir con tus obligaciones frente a tus empleados",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-profesional",
+  "kind": "producto",
+  "title": "RC Profesional",
+  "description": "Protege tu actividad profesional ante reclamaciones y demandas",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-profesional-sanitaria",
+  "kind": "producto",
+  "title": "Seguro de responsabilidad civil profesional sanitario",
+  "description": "Protección esencial para profesionales de la salud ante reclamaciones y responsabilidades.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-profesional-sector-juridico-y-economico",
+  "kind": "producto",
+  "title": "Seguro de responsabilidad civil para el sector jurídico-económico",
+  "description": "Protección especializada para abogados, economistas y asesores financieros.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-profesional-sector-publicidad-comunicacion-y-marketing",
+  "kind": "producto",
+  "title": "RC Profesional sector publicidad, comunicación y marketing",
+  "description": "Protege tu negocio creativo frente a reclamaciones y errores.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/rc-profesional-sector-tic",
+  "kind": "producto",
+  "title": "Seguro de RC Profesional sector TIC",
+  "description": "Protege tu negocio tecnológico frente a reclamaciones por errores y omisiones.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/responsabilidad-medioambiental",
+  "kind": "producto",
+  "title": "Responsabilidad Medioambiental",
+  "description": "Protección ante riesgos y obligaciones medioambientales.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/salud",
+  "kind": "producto",
+  "title": "Seguros de salud",
+  "description": "Cuida de ti y de los tuyos con la mejor cobertura médica",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/secuestro-y-extorsion",
+  "kind": "producto",
+  "title": "Secuestro y Extorsión",
+  "description": "Cobertura integral para proteger a individuos y organizaciones frente a amenazas de secuestro y extorsión.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-accidente-de-convenio-para-la-construccion",
+  "kind": "producto",
+  "title": "Seguro de accidente de convenio para la construcción",
+  "description": "Protección para tus trabajadores en el sector de la construcción.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-accidente-de-convenio-para-la-construccion-ii",
+  "kind": "producto",
+  "title": "Seguro de accidente de convenio para la construcción II",
+  "description": "Protección esencial para los trabajadores del sector de la construcción.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-accidentes-colectivos",
+  "kind": "producto",
+  "title": "Seguro de accidentes colectivos",
+  "description": "Protege a tus empleados y cumple con las obligaciones legales de tu empresa.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-accidentes-para-autonomos",
+  "kind": "producto",
+  "title": "Seguro de accidentes para autónomos",
+  "description": "Protección integral que garantiza tu estabilidad financiera y bienestar ante imprevistos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-caucion-para-aplazamiento-de-impuestos-iva-irpf-entre-otros",
+  "kind": "producto",
+  "title": "Seguro de Caución para Aplazamiento de Impuestos (IVA, IRPF, entre otros)",
+  "description": "Flexibilidad en tus obligaciones fiscales con nuestra garantía de aplazamiento.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-caucion-para-empresas-de-seguridad",
+  "kind": "producto",
+  "title": "Seguro de Caución para empresas de seguridad",
+  "description": "Garantiza el cumplimiento legal y contractual en el ámbito de la seguridad privada.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-caucion-para-impuestos-especiales-y-avales",
+  "kind": "producto",
+  "title": "Seguro de Caución para Impuestos Especiales y Avales",
+  "description": "Garantiza el cumplimiento de las obligaciones fiscales y mejora la capacidad crediticia",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-caucion-y-avales-para-empresas-de-trabajo-temporal",
+  "kind": "producto",
+  "title": "Seguro de Caución y Avales para Empresas de Trabajo Temporal",
+  "description": "Garantiza el cumplimiento de obligaciones laborales y mejora la capacidad crediticia",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-comunidades-de-propietarios",
+  "kind": "producto",
+  "title": "Seguro de comunidades de propietarios",
+  "description": "Protección integral para comunidades de vecinos ante imprevistos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-credito-especiales",
+  "kind": "producto",
+  "title": "Seguros de crédito especiales",
+  "description": "Cobertura flexible y adaptada para empresas que buscan protegerse de deudas impagas significativas.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-credito-primera-capa",
+  "kind": "producto",
+  "title": "Seguro de crédito primera capa",
+  "description": "Protege tus ventas al por mayor sin preocupaciones",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-credito-segunda-capa",
+  "kind": "producto",
+  "title": "Seguro de crédito segunda capa",
+  "description": "Protección adicional para asegurar las transacciones más complejas y mitigar riesgos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-defensa-juridica",
+  "kind": "producto",
+  "title": "Seguro de defensa jurídica",
+  "description": "Protección y asesoramiento legal para propietarios ante conflictos de alquiler.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-defensa-juridica-ante-ocupacion",
+  "kind": "producto",
+  "title": "Seguro de defensa jurídica ante ocupación",
+  "description": "Protege tu propiedad frente a la ocupación ilegal.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-defensa-juridica-arrendador",
+  "kind": "producto",
+  "title": "Seguro de defensa jurídica arrendador",
+  "description": "Protege tus derechos como propietario frente a conflictos legales.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-impago-de-alquiler",
+  "kind": "producto",
+  "title": "Seguros de impago de alquiler",
+  "description": "Protección financiera integral para propietarios ante el impago de rentas.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-impago-de-local-nave-u-oficina",
+  "kind": "producto",
+  "title": "Seguro de impago de local, nave u oficina",
+  "description": "Protege tus ingresos como propietario de espacios comerciales o industriales.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-manifestaciones-y-garantias-wi",
+  "kind": "producto",
+  "title": "Seguro W&I de manifestaciones y garantías",
+  "description": "Protege tus intereses en cada transacción de M&A.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-proteccion-de-pagos-alquiler-e-inmobiliario",
+  "kind": "producto",
+  "title": "Seguro de protección de pagos (Alquiler e inmobiliario)",
+  "description": "Protección financiera para mantener tu hipoteca al día en situaciones imprevistas.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-proteccion-de-pagos-construccion-e-ingenieria",
+  "kind": "producto",
+  "title": "Seguro de protección de pagos (Construcción e ingeniería)",
+  "description": "La solución integral para promotoras inmobiliarias.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-viajes",
+  "kind": "producto",
+  "title": "Seguros de viajes",
+  "description": "Viaja con confianza y tranquilidad.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-de-vida-riesgo",
+  "kind": "producto",
+  "title": "Seguros de vida riesgo",
+  "description": "Protege el futuro de tus seres queridos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-fiscal-tax-insurance",
+  "kind": "producto",
+  "title": "Seguro fiscal (tax insurance)",
+  "description": "Protección financiera contra riesgos fiscales, impuestos adicionales y sanciones.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-impago-de-vivienda",
+  "kind": "producto",
+  "title": "Seguro de impago de vivienda",
+  "description": "Protege tus ingresos como propietario con la garantía más segura del mercado.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-para-mascotas",
+  "kind": "producto",
+  "title": "Seguros para mascotas",
+  "description": "Cuida de tu mejor amigo con total tranquilidad.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-para-riesgos-contingentes",
+  "kind": "producto",
+  "title": "Seguro para riesgos contingentes",
+  "description": "Protección ante riesgos conocidos pero inciertos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-todo-riesgo-construccion",
+  "kind": "producto",
+  "title": "Seguro de todo riesgo para construcción",
+  "description": "Protección integral para tus proyectos de construcción.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguro-todo-riesgo-montaje",
+  "kind": "producto",
+  "title": "Seguro de todo riesgo para montaje",
+  "description": "Protección integral para tus proyectos de montaje.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-acuicolas",
+  "kind": "producto",
+  "title": "Seguros acuícolas",
+  "description": "Protección especializada para la acuicultura",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-agricolas",
+  "kind": "producto",
+  "title": "Seguros agrícolas",
+  "description": "Protección integral para tus cultivos.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-de-ahorro-e-inversion",
+  "kind": "producto",
+  "title": "Seguros de ahorro e inversión",
+  "description": "Planifica tu futuro financiero con Sabseg.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-de-auto-moto-y-otros-vehiculos",
+  "kind": "producto",
+  "title": "Seguros de coche, moto, y otros vehículos",
+  "description": "Protección adaptada para cada tipo de vehículo y conductor",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-de-caucion-judiciales-y-avales",
+  "kind": "producto",
+  "title": "Seguros de caución judiciales y avales",
+  "description": "Asegura tu operación en el sector de la seguridad privada",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-de-caucion-para-aduanas-e-importaciones",
+  "kind": "producto",
+  "title": "Seguros de Caución para Aduanas e Importaciones",
+  "description": "Asegura tus operaciones aduaneras con nuestras soluciones de caución.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-de-caucion-para-el-sector-del-juego",
+  "kind": "producto",
+  "title": "Seguros de Caución para el Sector del Juego",
+  "description": "Garantiza tus obligaciones legales y asegura la correcta explotación de juegos de suerte y azar.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-de-caucion-para-providencia-de-apremio",
+  "kind": "producto",
+  "title": "Seguros de Caución para Providencia de Apremio",
+  "description": "Garantiza el pago de deudas tributarias en procesos de liquidación ante Hacienda.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-de-caucion-para-reposicion-medioambiental",
+  "kind": "producto",
+  "title": "Seguros de caución para reposición medioambiental",
+  "description": "Protección y garantía para empresas ante posibles contingencias medioambientales",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-de-viajes-para-giras",
+  "kind": "producto",
+  "title": "Seguros de viajes para artistas en giras",
+  "description": "Protección especializada para artistas en giras internacionales.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-forestales",
+  "kind": "producto",
+  "title": "Seguros forestales",
+  "description": "Protección integral para tu patrimonio forestal.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-garantia-decenal-promotor",
+  "kind": "producto",
+  "title": "Seguros garantía decenal promotor",
+  "description": "Protección esencial para tus proyectos de construcción.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-para-embarcaciones-yates-y-megayates",
+  "kind": "producto",
+  "title": "Seguros para embarcaciones, yates y megayates",
+  "description": "Cobertura especializada para proteger tu embarcación, yate o megayate con las mejores condiciones del mercado.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-para-obras-de-arte-y-colecciones",
+  "kind": "producto",
+  "title": "Seguros para obras de arte y colecciones",
+  "description": "Protección integral para lo que más valoras",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-para-tripulaciones",
+  "kind": "producto",
+  "title": "Seguros para tripulaciones",
+  "description": "Coberturas especializadas para la protección integral de tripulaciones a bordo de yates y megayates.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-pecuarios",
+  "kind": "producto",
+  "title": "Seguros pecuarios",
+  "description": "Protección integral para tu ganado.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/seguros-producciones",
+  "kind": "producto",
+  "title": "Seguros para producciones audiovisuales",
+  "description": "Protección integral para tus producciones audiovisuales ante riesgos específicos del sector",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/todo-riesgo",
+  "kind": "producto",
+  "title": "Seguro de Todo Riesgo de Daños Materiales",
+  "description": "Cobertura completa para los bienes de tu empresa.",
+  "date": null
+ },
+ {
+  "route": "/es/seguros/vehiculos-de-alto-valor",
+  "kind": "producto",
+  "title": "Vehículos de alto valor",
+  "description": "Cobertura exclusiva para vehículos contemporáneos y clásicos",
+  "date": null
+ }
+]

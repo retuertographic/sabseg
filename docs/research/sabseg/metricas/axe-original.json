@@ -1,0 +1,235 @@
+{
+ "/es": [
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "n": 1,
+   "help": "<html> element must have a lang attribute",
+   "ex": [
+    "html"
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "n": 2,
+   "help": "Images must have alternative text",
+   "ex": [
+    "div:nth-child(1) > .producto-metrics-graph > div:nth-child(1) > img[loading=\"lazy\"]",
+    "div:nth-child(2) > .producto-metrics-graph > div:nth-child(1) > img[loading=\"lazy\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "n": 2,
+   "help": "Links must have discernible text",
+   "ex": [
+    ".row > .logo > .router-link-active.router-link-exact-active[aria-current=\"page\"]",
+    ".col:nth-child(1) > .logo > .router-link-active.router-link-exact-active[aria-current=\"page\"]"
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Zooming and scaling must not be disabled",
+   "ex": [
+    "meta[name=\"viewport\"]"
+   ]
+  }
+ ],
+ "/es/especialidades/ciberseguridad": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "n": 6,
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "ex": [
+    ".itemc:nth-child(1) > .num",
+    ".itemc:nth-child(1) > h3"
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "n": 1,
+   "help": "<html> element must have a lang attribute",
+   "ex": [
+    "html"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "n": 2,
+   "help": "Links must have discernible text",
+   "ex": [
+    ".row > .logo > a[href=\"/es\"]",
+    ".col:nth-child(1) > .logo > a[href=\"/es\"]"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "n": 1,
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "ex": [
+    ".breadcrumbs"
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Zooming and scaling must not be disabled",
+   "ex": [
+    "meta[name=\"viewport\"]"
+   ]
+  }
+ ],
+ "/es/oficinas": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "n": 1,
+   "help": "Buttons must have discernible text",
+   "ex": [
+    ".busca-ofi > button[type=\"button\"]"
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "n": 1,
+   "help": "<html> element must have a lang attribute",
+   "ex": [
+    "html"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Document should have one main landmark",
+   "ex": [
+    "html"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "ex": [
+    "canvas[width=\"1440\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "n": 2,
+   "help": "Links must have discernible text",
+   "ex": [
+    ".row > .logo > a[href=\"/es\"]",
+    ".col:nth-child(1) > .logo > a[href=\"/es\"]"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "n": 1,
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "ex": [
+    ".breadcrumbs"
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Zooming and scaling must not be disabled",
+   "ex": [
+    "meta[name=\"viewport\"]"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "n": 9,
+   "help": "All page content should be contained by landmarks",
+   "ex": [
+    ".breadcrumbs > li:nth-child(1)",
+    ".breadcrumbs > li:nth-child(3)"
+   ]
+  }
+ ],
+ "/es/contacto": [
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "n": 1,
+   "help": "<html> element must have a lang attribute",
+   "ex": [
+    "html"
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "n": 6,
+   "help": "Form elements must have labels",
+   "ex": [
+    "input[name=\"nombre\"]",
+    "input[name=\"apellidos\"]"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "n": 2,
+   "help": "Links must have discernible text",
+   "ex": [
+    ".row > .logo > a[href=\"/es\"]",
+    ".col:nth-child(1) > .logo > a[href=\"/es\"]"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "n": 1,
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "ex": [
+    ".breadcrumbs"
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Zooming and scaling must not be disabled",
+   "ex": [
+    "meta[name=\"viewport\"]"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "n": 3,
+   "help": "All page content should be contained by landmarks",
+   "ex": [
+    ".breadcrumbs > li:nth-child(1)",
+    ".breadcrumbs > li:nth-child(3)"
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "n": 1,
+   "help": "Select element must have an accessible name",
+   "ex": [
+    "select"
+   ]
+  }
+ ]
+}

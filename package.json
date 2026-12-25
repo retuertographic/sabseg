@@ -1,0 +1,47 @@
+{
+  "name": "sabseg",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web de SABSEG (es)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm run build",
+    "images": "node scripts/build-static-images.mjs"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.3.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "html-react-parser": "^6.1.14",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.83.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "shadcn": "^4.23.1",
+    "tailwind-merge": "^3.7.1",
+    "tw-animate-css": "^1.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cheerio": "^1.2.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "purgecss": "^9.1.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

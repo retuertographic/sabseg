@@ -1,0 +1,39 @@
+{
+ "route": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser/canal-de-informacion-interna",
+ "kind": "pagina",
+ "title": "Canal de Información Interna",
+ "h1": "Canal de Información Interna",
+ "description": "value=schema=dast, document=type=root, children=0=type=paragraph, children=0=type=span, value=Como parte de nuestro compromiso con el Cumplimiento Normativo, contamos con el Sistema Interno de Información (SII), accesible a través de esta Web, en el teléfono 986 485 228 o el correo electrónico canal",
+ "headerClass": "fondo-blanco se-oculta",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/es"
+  },
+  {
+   "name": "Sobre nosotros",
+   "href": "/es/nosotros"
+  },
+  {
+   "name": "Trabajar en Sabseg",
+   "href": "/es/nosotros/trabajar-en-sabseg"
+  },
+  {
+   "name": "Nuestra manera de SER",
+   "href": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser"
+  },
+  {
+   "name": "Canal de Información Interna",
+   "href": "/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser/canal-de-informacion-interna"
+  }
+ ],
+ "toc": [],
+ "faqs": [],
+ "og": null,
+ "date": null,
+ "modal": {
+  "kind": "lead",
+  "title": "Contacta con nuestros especialistas"
+ },
+ "html": "<section class=\"migas\"><div class=\"container\"><ul class=\"breadcrumbs\"><li><a href=\"/es\">Home</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/nosotros\">Sobre nosotros</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/nosotros/trabajar-en-sabseg\">Trabajar en Sabseg</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser\">Nuestra manera de SER</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/nosotros/trabajar-en-sabseg/nuestra-manera-de-ser/canal-de-informacion-interna\" data-current=\"1\">Canal de Información Interna</a></li></ul></div></section><main><div class=\"page-content content-noti\"><div class=\"container-sm\"><h1 class=\"titu-gen-0\">Canal de Información Interna</h1><div class=\"descri\"><div class=\"formato formato-noti\"><p>Como parte de nuestro compromiso con el Cumplimiento Normativo, contamos con el Sistema Interno de Información (SII), accesible a través de esta Web, en el teléfono 986 485 228 o el correo electrónico canaldedenuncias@inade.org</p><p>Este Sistema interno de Información, conocido coloquialmente como Canal de Denuncias hace posible que podamos cooperar en evitar, detectar o informar sobre conductas que puedan suponer un delito o una infracción grave o muy grave de la Ley (para más información, puede consultar nuestra Política del Sistema Interno de Información).</p><p>Concretamente, el SII está integrado por dos canales de comunicación o información:</p><ul><li><p>El <strong>Canal Ético</strong>, a través del cual puedes comunicar cualquier infracción de la normativa de la Unión Europea, infracción de la ley grave o muy grave o delito diferente al acoso que conozcas o de los que tengas sospechas fundadas.</p></li><li><p>El<strong> Canal de Acoso</strong>, a través del cual puedes comunicar sobre posibles supuestos de acoso moral, sexual o cualquier otra modalidad que se pueda dar dentro del ámbito laboral, que conozcas o de los que tengas sospechas fundadas. Las informaciones presentadas a través del Canal de Acoso activarán el procedimiento específico regulado en el Protocolo de Acoso.</p></li></ul><p>A través del Sistema Interno de Información -SII- garantizamos una gestión de las comunicaciones independiente, imparcial y eficaz, asegurando la máxima confidencialidad de las personas implicadas, en caso de que la denuncia sea nominal. Dispones de más información sobre el mismo en Preguntas y Respuestas (SII).</p><p>En caso de tener cualquier duda al respecto no dudes en planteárnosla a través de la siguiente dirección de Correo:&nbsp;<u>compliance@sabseggroup.com</u></p></div></div></div></div></main>"
+}
