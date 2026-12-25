@@ -27,6 +27,12 @@ function onClick(e: MouseEvent) {
   else if ((el = hit(".acordeon-item .sup"))) {
     const item = el.parentElement!; const inf = item.querySelector<HTMLElement>(".inf")!; const on = item.classList.toggle("active");
     inf.style.maxHeight = on ? `${inf.scrollHeight}px` : ""; item.querySelector("button")?.setAttribute("aria-expanded", String(on));
+  } else if ((el = hit(".acitem .anio, .acitem .itemc"))) {
+    const item = el.closest(".acitem")!; const year = el.matches(".anio") ? el.textContent?.trim() : null;
+    $$(".acitem", item.parentElement!).forEach((x) => { x.classList.toggle("active", x === item); x.querySelector(".anio")?.setAttribute("aria-expanded", String(x === item)); });
+    const sw = el.closest("section")?.querySelector<HTMLElement>(".swiper"); const slides = sw ? $$(".swiper-slide", sw) : [];
+    const to = year ? slides.find((x) => x.querySelector("h2")?.textContent === year) : slides[Number(el.dataset.ficha)];
+    if (sw && to) sw.scrollTo({ left: to.offsetLeft - slides[0].offsetLeft, behavior: "smooth" });
   } else if ((el = hit(".web-carousel .abrir"))) el.parentElement?.classList.toggle("abierto");
   else if ((el = hit(".compartir .texto"))) void share(el);
   else if ((el = hit(".titu-tags"))) el.parentElement?.classList.toggle("abierto");

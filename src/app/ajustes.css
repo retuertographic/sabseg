@@ -114,6 +114,22 @@ section.timeline .subtitu-gen-2{color:#a96a00!important}
 .footer-bottom *{opacity:1!important}
 .mapa-tabs li:not(.active){color:#56728a!important}
 main .container-sm a[href^="mailto:"],.formato a[href^="mailto:"],.page-content a[href^="mailto:"]{text-decoration:underline}
+/* Cronología de «Nuestra historia» */
+.acitem :is(.anio,.itemc){background:none;border:0;font:inherit;text-align:left}
+.acitem .anio{min-height:4.4rem;width:100%}
+.acitem .anio{color:#756c5c!important}
+.acitem .anio::after{content:"+";font-size:2rem;font-weight:400}
+.acitem.active .anio::after{content:"−"}
+.acitem .inf{visibility:hidden}
+.acitem.active .inf{max-height:60rem!important;visibility:visible}
+.acitem .itemc{color:var(--c-azul600);padding:.4rem 0}
+section.timeline .cards .timespecial .swiper.swiper{clear:both;margin-left:0;margin-right:0;padding-left:0;padding-right:0}
+section.timeline .cards .timespecial .swiper .swiper-slide.swiper-slide h2{color:var(--c-azul600)}
+section.timeline .cards .timespecial .swiper .swiper-slide>h2~*{background-color:var(--c-blanco);color:var(--c-azul600);height:56rem}
+section.timeline .cards .timespecial .subtitu-gen-2.subtitu-gen-2{color:var(--c-azul600)!important}
+section.timeline .cards .timespecial .swiper .swiper-slide .cards-decripcion.cards-decripcion{color:var(--c-azul500);display:block}
+section.timeline .cards .timespecial .swiper .swiper-slide>h2~* img{display:block;max-height:8rem;max-width:22rem;object-fit:contain;object-position:left;width:auto}
+section.timeline .cards .timespecial .swiper .swiper-slide>h2~* .mas-info{display:block;padding:4rem 0 0}
 
 /* ── Novedades ── */
 :is(.bs-campos,.dic-barra) label{color:var(--c-azul600);display:block;font-size:1.4rem;font-weight:500}

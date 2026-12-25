@@ -89,8 +89,16 @@ for (const route of routes) {
   body.find(".carru-text,.carru-home,.carru-img").each((_, e) => { $(e).children().first().addClass("active"); });
   body.find("#menuNav li").first().addClass("active");
   body.find(".abierto").removeClass("abierto");
-  // «Nuestra historia» tenía un carrusel vacío.
-  body.find(".swiper-wrapper").each((_, e) => { if (!$(e).children().length) $(e).closest("section.timeline").remove(); });
+  // Cronología de «Nuestra historia»: los años pasan a botones y cada nombre lleva a su ficha.
+  body.find(".swiper-wrapper").each((_, e) => { if (!$(e).children().length) { console.warn("carrusel vacío en", route); $(e).closest("section.timeline").remove(); } });
+  body.find(".acitem .itemc").each((i, e) => { $(e).attr("data-ficha", String(i)); e.tagName = "button"; $(e).attr("type", "button"); if (!clean($(e).text())) $(e).closest("li").remove(); });
+  body.find(".acitem").each((i, e) => {
+    const on = $(e).hasClass("active"); $(e).removeAttr("data-ref"); const y = $(e).find(".anio"); y.find("img").remove(); y[0].tagName = "button";
+    y.attr({ type: "button", "aria-expanded": String(on), "aria-controls": `anio-${i}` }); $(e).find(".inf").attr("id", `anio-${i}`).removeAttr("style");
+  });
+  body.find(".timespecial a:not([href]) .mas-info").remove();
+  body.find(".timespecial h3").each((_, e) => { if (!clean($(e).text())) $(e).remove(); });
+  body.find(".timespecial .con-flecha").each((_, e) => { $(e).text("Más información"); });
   body.find(".perso-list").each((_, e) => { if (!clean($(e).text())) $(e).remove(); });
   body.find("p").each((_, e) => { if (!$(e).children("img,br").length && !clean($(e).text())) $(e).remove(); });
 
