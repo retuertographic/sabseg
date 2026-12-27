@@ -1,0 +1,71 @@
+{
+ "cliente": {"nombre":"Sabseg","dominio":"sabseg.com","logo":"assets/cliente-logo.png"},
+ "fecha":"Diciembre 2026",
+ "titulo":["De la web actual","a la nueva Sabseg"],
+ "lead":"Tres estados en un mismo informe: cómo está hoy la web en español de Sabseg, cómo queda después de optimizarla y qué herramientas nuevas se han incorporado.",
+ "estados_portada":["sabseg.com/es","más rápida y accesible","buscador, oficinas y diccionario"],
+ "portada":{"escritorio":"assets/new-inicio-desk.jpg","url":"Sabseg · Inicio","movil":"assets/portada-movil-diapositivas.jpg"},
+ "resumen":{
+  "titulo":"Tres estados de una misma web",
+  "intro":"La web actual tiene una imagen cuidada y mucho contenido, pero pesa demasiado y cuesta encontrar un seguro concreto. La nueva versión <b>mantiene su diseño y sus textos</b>, la hace más ligera y añade <b>formas más rápidas de encontrar y contactar</b>.",
+  "actual":["Hasta 7,2 MB por página en escritorio.","Contacto tarda 4,3 s en mostrar su contenido en escritorio.","105 seguros en una sola lista, sin filtros.","49 incidencias de accesibilidad en 4 páginas."],
+  "optimizada":["75 % menos de peso en las páginas medidas.","Contacto se ve en 0,2 s en escritorio.","Páginas que ya no se mueven al cargar.","0 incidencias de accesibilidad en esas 4 páginas."],
+  "novedades":["Buscador de seguros con filtros.","Oficinas más cercanas, con distancia y ruta.","Barra móvil: Llamar, WhatsApp y Oficinas.","Diccionario con 69 términos.","Formularios que se envían por WhatsApp."],
+  "kpis":[
+   {"valor":"−75 %","texto":"de peso en las cuatro páginas medidas, en escritorio y móvil"},
+   {"valor":"−95 %","texto":"de espera hasta ver Contacto en escritorio: de 4,3 a 0,2 s"},
+   {"valor":"105","texto":"seguros con buscador y filtros por especialidad y sector","novedad":true},
+   {"valor":"69","texto":"términos explicados en el nuevo diccionario de seguros","novedad":true}],
+  "nota_medicion":"Mediciones de laboratorio con Chromium, el 25 de diciembre de 2026 (novedades, el 27): escritorio 1440×900 y móvil 390×844 con red 4G (150 ms, 10 Mbit/s) y procesador 4 veces más lento; mediana de tres pases. Páginas medidas: Inicio, Ciberriesgos, Nuestra red y Contacto."
+ },
+ "comparativas":[
+  {"titulo":"Técnica: velocidad, buscadores y accesibilidad","filas":[
+   ["Peso por página","De 2,0 a 7,2 MB","De 0,3 a 2,8 MB","Buscador y diccionario: 0,3 MB"],
+   ["Velocidad en móvil (LCP)","De 1,0 a 3,1 s","De 0,6 a 1,9 s","Buscador y diccionario: 0,6 s"],
+   ["Vídeo corporativo","66 MB","11,9 MB","—"],
+   ["Estabilidad al cargar (CLS)","Entre 0,03 y 0,09","0 en todas las páginas medidas","0"],
+   ["Direcciones que no existen","Muestran la portada, como si existieran","Página de error propia, con salida al resto de la web","—"],
+   ["Títulos para buscadores","5 páginas sin título (Noticias y 4 legales)","Todas las páginas con título","El diccionario, con datos para buscadores"],
+   ["Idioma de la página","Sin declarar","Declarado como español","—"],
+   ["Accesibilidad (axe-core)","49 incidencias en 4 páginas","0 incidencias","0 incidencias"]]},
+  {"titulo":"Uso: encontrar, entender y contactar","filas":[
+   ["Encontrar un seguro","Lista única de más de 41.000 píxeles de alto","—","Buscador, 13 especialidades y 12 sectores, con «Mostrar más»"],
+   ["Encontrar una oficina","Búsqueda por ciudad o código postal","—","«Usar mi ubicación», distancia en km y «Cómo llegar»"],
+   ["Contacto en el móvil","Sin acceso fijo al teléfono ni a WhatsApp","—","Barra fija con Llamar, WhatsApp y Oficinas"],
+   ["Formularios","Envío desde la web","—","Mensaje ya escrito, por WhatsApp o por email"],
+   ["Entender una póliza","Sin glosario","—","Diccionario con buscador e índice A–Z"],
+   ["Enlaces del pie","Blog y Noticias llevan a la portada, en todas las páginas","Llevan a su sección","Acceso al diccionario"],
+   ["Índice de los artículos","«Table of contents», en inglés","«Tabla de contenidos»","—"]],
+   "nota":"«—» indica que en ese estado no hay cambio respecto al anterior."}],
+ "metricas":{"original":"../metricas/original.json","optimizada":"../metricas/optimizada.json",
+  "paginas":[
+   {"nombre":"Inicio","ruta_original":"/es","ruta_nueva":"/es/"},
+   {"nombre":"Contacto","ruta_original":"/es/contacto","ruta_nueva":"/es/contacto/"},
+   {"nombre":"Nuestra red","ruta_original":"/es/oficinas","ruta_nueva":"/es/oficinas/"},
+   {"nombre":"Ciberriesgos","ruta_original":"/es/especialidades/ciberseguridad","ruta_nueva":"/es/especialidades/ciberseguridad/"}],
+  "tarjetas":[
+   {"titulo":"Imágenes a medida","texto":"Cada foto se descarga al tamaño que pide la pantalla, con su hueco reservado."},
+   {"titulo":"Vídeo más ligero","texto":"El vídeo corporativo pasa de 66 a 11,9 MB."},
+   {"titulo":"Menos código","texto":"En la portada, los programas que se descargan pasan de 1.084 a 162 KB en escritorio."}]},
+ "paginas_nuevas":{"metricas":"../metricas/novedades.json","axe":"../metricas/axe-novedades.json",
+  "lista":[{"ruta":"/es/seguros/","nombre":"Seguros, con buscador"},{"ruta":"/es/oficinas/","nombre":"Nuestra red, con ubicación"},{"ruta":"/es/diccionario-de-seguros/","nombre":"Diccionario de seguros"}],
+  "nota":"El diccionario es una página nueva; las otras dos ya existían y estrenan funciones. Mismo método de medición."},
+ "titulo_hallazgos":"Lo que hoy falla y ya está corregido",
+ "hallazgos":[
+  {"img":"assets/err-404.jpg","url":"sabseg.com/es/blog","texto":"<b>Enlaces que no llevan a su sitio.</b> «Blog» y «Noticias», en el pie de todas las páginas, muestran la portada."},
+  {"img":"assets/err-seguros.jpg","url":"sabseg.com/es/seguros","texto":"<b>Una lista interminable.</b> Los 105 seguros aparecen seguidos, sin buscador ni filtros."},
+  {"img":"assets/err-indice.jpg","url":"sabseg.com · Blog","texto":"<b>Textos en inglés.</b> El índice de los artículos se titula «Table of contents»."},
+  {"img":"assets/err-titulo.jpg","url":"sabseg.com · Aviso legal","texto":"<b>Páginas sin título.</b> Google no recibe el título de Noticias ni de 4 páginas legales."}],
+ "novedades":[
+  {"titulo":"Encontrar el seguro y la oficina","capturas":[
+    {"img":"assets/nov-seguros.jpg","url":"Sabseg · Seguros","texto":"<b>Buscador de seguros.</b> Por nombre, especialidad y sector, con el número de resultados."},
+    {"img":"assets/nov-oficinas.jpg","url":"Sabseg · Nuestra red","texto":"<b>Las 3 oficinas más cercanas.</b> Distancia en kilómetros y ruta en Google Maps."}],
+   "columnas":[
+    {"titulo":"Para compartir","texto":"Al elegir una especialidad o un sector, el filtro queda en la dirección y se puede enviar."},
+    {"titulo":"Con permiso","texto":"La ubicación solo se usa si el visitante la autoriza."},
+    {"titulo":"Mismo estilo","texto":"Todo sigue el diseño de Sabseg."}]},
+  {"titulo":"Entender el seguro y contactar","capturas":[
+    {"img":"assets/nov-diccionario.jpg","url":"Sabseg · Diccionario de seguros","texto":"<b>Diccionario de seguros.</b> 69 términos en palabras sencillas, con enlaces a los seguros."},
+    {"img":"assets/nov-barra-movil.jpg","url":"Sabseg · Móvil","texto":"<b>Barra móvil.</b> Llamar, WhatsApp y Oficinas, siempre a mano."}],
+   "destacado":{"titulo":"Cómo llega una consulta.","texto":"Desde la barra móvil de un seguro, el visitante abre WhatsApp con el mensaje ya escrito:","mensaje":"Hola SABSEG, quiero más información sobre: Seguros de ciberriesgos."}}]
+}
