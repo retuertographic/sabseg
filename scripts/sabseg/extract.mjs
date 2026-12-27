@@ -48,8 +48,10 @@ function fixLink(raw) {
   if (out !== raw) count(report.links, `${raw} → ${out}`);
   return out;
 }
-// Cifras: la portada está actualizada; «Nosotros» y «Propósito» muestran las antiguas (+101k, +141m, +1,314, 18).
-const FIGURES = { "+101k": "+350k", "+141m": "+800m", "+1,314": "+2.000", "+2,000": "+2.000", "18": "75" };
+// Los contadores animados parten de una cifra inicial y suben hasta la real cuando se ven en pantalla.
+// Cifra inicial → cifra real, leídas en pantalla el 27/12/2026. «Propósito» publica 61 oficinas y el resto 75.
+const FIGURES = { "+101k": "+350k", "+141m": "+800m", "+1,314": "+2.000", "+2,000": "+2.000", "18": "75", "180": "801", "21": "70" };
+const FIGURES_BY_ROUTE = { "/es/nosotros/nuestro-proposito-y-valores": { "18": "61" } };
 
 const clean = (s) => s.replace(/\s+/g, " ").trim();
 const index = [];
@@ -69,11 +71,12 @@ for (const route of routes) {
   while (n.length && !n.is("footer")) { const nx = n.next(); if (!n.is(".modal-overlay,script,style")) body.append(n); n = nx; }
 
   // Limpieza de lo que añadían Vue, Swiper y Cal.com.
-  body.find("script,style,template,.swiper-notification").remove();
+  body.find("script,style,template,.swiper-notification,.table-of-contents,.toc-mobile").remove();
+  body.find(".marquee-content").removeAttr("style");
   body.find(".calcom-selector-area").parent().remove();
   body.find("number-flow-vue").each((_, e) => {
     const v = $(e).attr("aria-label");
-    const f = FIGURES[v] || v; if (f !== v) count(report.text, `cifra ${v} → ${f}`);
+    const f = FIGURES_BY_ROUTE[route]?.[v] || FIGURES[v] || v; if (f !== v) count(report.text, `cifra ${v} → ${f}`);
     $(e).replaceWith(`<span>${f}</span>`);
   });
   body.find("*").each((_, e) => {

@@ -1552,5 +1552,152 @@
   "title": "Verobroker Solutions",
   "description": "",
   "date": null
+ },
+ {
+  "route": "/es/igp-banasegur",
+  "kind": "pagina",
+  "title": "Información General Previa (IGP) de Sabseg Correduría de Seguros",
+  "description": "Identidad SABSEG, CORREDURÍA DE SEGUROS S.A. (NIF número A-25.204.611) (en adelante, la CORREDURÍA) Dirección/Teléfono C/ Lluis Companys, 1-325003 - LéridaTeléf",
+  "date": null
+ },
+ {
+  "route": "/es/igp-verobroker",
+  "kind": "pagina",
+  "title": "Información General Previa (IGP) de Verobroker",
+  "description": "Identidad VEROBROKER SOLUTIONS CORREDURÍA DE SEGUROS, S.L. (NIF número B-87.219.903) (en adelante, la CORREDURÍA) Dirección/Teléfono C/Hermosilla 28, 1ª28001 - ",
+  "date": null
+ },
+ {
+  "route": "/es/informacion-general-previa-igp-baigorri",
+  "kind": "pagina",
+  "title": "Información General Previa (IGP) Baigorri",
+  "description": "Identidad: CORREDURÍA DE SEGUROS BAIGORRI, S.A. (NIF número A50383991) (en adelante, la CORREDURÍA) Dirección/Teléfono: C/ Arzobispo Morcillo 21, 1º C 50006 - Z",
+  "date": null
+ },
+ {
+  "route": "/es/informacion-general-previa-igp-de-agrinalcazar",
+  "kind": "pagina",
+  "title": "Información General Previa (IGP) de Agrinalcazar",
+  "description": "Información General Previa (IGP) de AGRINALCAZAR CORREDURIA DE SEGUROS SL Identidad: AGRINALCAZAR CORREDURIA DE SEGUROS SL (NIF número B-05554860) (en adelante,",
+  "date": null
+ },
+ {
+  "route": "/es/informacion-general-previa-igp-de-credito-internacional",
+  "kind": "pagina",
+  "title": "Información General Previa (IGP) de Crédito Internacional",
+  "description": "Identidad INTERNATIONAL CREDIT BROKERS ALLIANCE IBERICA, CORREDURIA DE SEGUROS, S.L. (NIF número B-82.249.269) (en adelante, la CORREDURÍA) Dirección/Teléfono C",
+  "date": null
+ },
+ {
+  "route": "/es/informacion-general-previa-igp-de-sabseg-commercial-risk",
+  "kind": "pagina",
+  "title": "Información General Previa (IGP) de Sabseg Commercial Risk",
+  "description": "Identidad SABSEG COMMERCIAL RISK CORREDURIA DE SEGUROS, S.L.U. (NIF número B-41233388) (en adelante, la CORREDURÍA) Dirección/Teléfono C/Hermosilla, 28, 1ª28001",
+  "date": null
+ },
+ {
+  "route": "/es/politica-de-privacidad-banasegur",
+  "kind": "pagina",
+  "title": "Política de privacidad Sabseg Correduría de Seguros",
+  "description": "POLÍTICA DE PROTECCIÓN DE DATOS De conformidad con lo establecido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, r",
+  "date": null
+ },
+ {
+  "route": "/es/politica-de-privacidad-de-baigorri",
+  "kind": "pagina",
+  "title": "Política de Privacidad de Baigorri",
+  "description": "1. INTRODUCCIÓN Esta Política de Privacidad aplica a todas aquellas personas físicas cuyos datos personales (en adelante, los “datos”) son tratados por CORREDUR",
+  "date": null
+ },
+ {
+  "route": "/es/politica-de-privacidad-de-colaboradores-externos-corredores-colaboradores-proveed",
+  "kind": "pagina",
+  "title": "Política de Privacidad de Colaboradores Externos, Corredores Colaboradores, Proveedores, y Personas de Contacto",
+  "description": "De conformidad con lo dispuesto en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016 (RGPD), y la Ley Orgánica 3/2018, de",
+  "date": null
+ },
+ {
+  "route": "/es/politica-de-privacidad-icba",
+  "kind": "pagina",
+  "title": "Política de privacidad ICBA",
+  "description": "POLÍTICA DE PROTECCIÓN DE DATOS De conformidad con lo establecido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, r",
+  "date": null
+ },
+ {
+  "route": "/es/politica-de-privacidad-sabseg-commercial-risk",
+  "kind": "pagina",
+  "title": "Política de privacidad Sabseg Commercial Risk",
+  "description": "1. INTRODUCCIÓN Esta Política de Privacidad aplica a todas aquellas personas físicas cuyos datos personales (en adelante, los “datos”) son tratados por SABSEG C",
+  "date": null
+ },
+ {
+  "route": "/es/politica-de-privacidad-verobroker",
+  "kind": "pagina",
+  "title": "Política de privacidad Verobroker",
+  "description": "POLÍTICA DE PROTECCIÓN DE DATOS De conformidad con lo establecido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, r",
+  "date": null
+ },
+ {
+  "route": "/es/sac-banasegur",
+  "kind": "pagina",
+  "title": "SAC Sabseg Correduría de Seguros",
+  "description": "ACCEDE A LA PLATAFORMA DEL GESTOR DEL SERVICIO DE ATENCIÓN AL CLIENTE",
+  "date": null
+ },
+ {
+  "route": "/es/sac-brokers-consultores",
+  "kind": "pagina",
+  "title": "SAC Sabseg Commercial Risk",
+  "description": "ACCEDE A LA PLATAFORMA DEL GESTOR DEL SERVICIO DE ATENCIÓN AL CLIENTE",
+  "date": null
+ },
+ {
+  "route": "/es/sac-icba",
+  "kind": "pagina",
+  "title": "SAC ICBA",
+  "description": "ACCEDE A LA PLATAFORMA DEL GESTOR DEL SERVICIO DE ATENCIÓN AL CLIENTE",
+  "date": null
+ },
+ {
+  "route": "/es/sac-verobroker",
+  "kind": "pagina",
+  "title": "SAC Verobroker",
+  "description": "ACCEDE A LA PLATAFORMA DEL GESTOR DEL SERVICIO DE ATENCIÓN AL CLIENTE",
+  "date": null
+ },
+ {
+  "route": "/es/sii-baigorri",
+  "kind": "pagina",
+  "title": "SII Baigorri",
+  "description": "En la empresa CORREDURÍA DE SEGUROS BAIGORRI, S.A. disponemos de un Sistema Interno de Información para cumplir con la Ley 2/2023, de 20 de febrero, reguladora ",
+  "date": null
+ },
+ {
+  "route": "/es/sii-banasegur",
+  "kind": "pagina",
+  "title": "SII Sabseg Correduría de Seguros",
+  "description": "En la empresa NEXT INSURANCE S.L. disponemos de un Sistema Interno de Información para cumplir con la Ley 2/2023, de 20 de febrero, reguladora de la protección ",
+  "date": null
+ },
+ {
+  "route": "/es/sii-icba",
+  "kind": "pagina",
+  "title": "SII ICBA",
+  "description": "En la empresa INTERNATIONAL CREDIT BROKERS ALLIANCE IBÉRICA, CORREDURIA DE SEGUROS, S.L disponemos de un Sistema Interno de Información para cumplir con la Ley ",
+  "date": null
+ },
+ {
+  "route": "/es/sii-sabseg-commercial-risk",
+  "kind": "pagina",
+  "title": "SII Sabseg Commercial Risk",
+  "description": "En la empresa SABSEG COMMERCIAL RISK CORREDURIA DE SEGUROS, S.L.U. disponemos de un Sistema Interno de Información para cumplir con la Ley 2/2023, de 20 de febr",
+  "date": null
+ },
+ {
+  "route": "/es/sii-verobroker",
+  "kind": "pagina",
+  "title": "SII Verobroker",
+  "description": "En la empresa VEROBROKERS SOLUTIONS CORREDURÍA DE SEGUROS, S.L. disponemos de un Sistema Interno de Información para cumplir con la Ley 2/2023, de 20 de febrero",
+  "date": null
  }
 ]

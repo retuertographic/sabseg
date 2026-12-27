@@ -1,0 +1,31 @@
+{
+ "route": "/es/sac-icba",
+ "kind": "pagina",
+ "title": "SAC ICBA",
+ "h1": "SAC ICBA",
+ "description": "Expertos en seguros empresariales en Iberia. Asesoría profesional y soluciones a medida.",
+ "headerClass": "fondo-blanco se-oculta",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/es"
+  },
+  {
+   "name": "Sabseg Crédito Internacional ICBA",
+   "href": "/es/icba"
+  },
+  {
+   "name": "SAC ICBA",
+   "href": "/es/sac-icba"
+  }
+ ],
+ "toc": [],
+ "faqs": [],
+ "og": null,
+ "date": null,
+ "modal": {
+  "kind": "lead",
+  "title": "Contacta con nuestros especialistas"
+ },
+ "html": "<section class=\"hero more-hero-about fondo-blanco\"><div class=\"block\"><div class=\"container\"><nav aria-label=\"breadcrumb\"><ul class=\"breadcrumbs\"><li><a href=\"/es\">Home</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/icba\">Sabseg Crédito Internacional ICBA</a></li><li class=\"sep\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M6.42191 14.3297C6.31397 14.3027 6.23247 14.2435 6.17741 14.1519C6.12236 14.0602 6.10789 13.9598 6.13401 13.8505L9.09913 1.95806C9.12737 1.84931 9.18731 1.76741 9.27893 1.71236C9.37055 1.6573 9.47034 1.64323 9.57828 1.67015C9.68623 1.69706 9.76773 1.75633 9.82278 1.84795C9.87783 1.93957 9.8923 2.04003 9.86619 2.14931L6.90107 14.0418C6.87282 14.1505 6.81289 14.2324 6.72127 14.2875C6.62964 14.3425 6.52986 14.3566 6.42191 14.3297Z\"></path></svg></li><li><a href=\"/es/sac-icba\" data-current=\"1\">SAC ICBA</a></li></ul></nav></div></div></section><main><div class=\"page-content content-noti\"><div class=\"container-sm\"><h1 class=\"titu-gen-0\">SAC ICBA</h1><div class=\"descri\"><div class=\"formato formato-noti\"><p><a href=\"https://sac.inade.org/correduria/international-credit-brokers-alliance-iberica-correduria-de-seguros-s-l/\" target=\"_blank\" rel=\"noopener noreferrer\">ACCEDE A LA PLATAFORMA DEL GESTOR DEL SERVICIO DE ATENCIÓN AL CLIENTE</a></p></div></div></div></div></main>"
+}
