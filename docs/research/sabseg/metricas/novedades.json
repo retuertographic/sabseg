@@ -1,0 +1,116 @@
+{
+ "/es/seguros/ · desktop": {
+  "kb": 287,
+  "requests": 16,
+  "ttfb": 34,
+  "lcp": 144,
+  "cls": 0,
+  "types": {
+   "Document": 18,
+   "Stylesheet": 23,
+   "Font": 77,
+   "Script": 170,
+   "Image": 0
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/oficinas/ · desktop": {
+  "kb": 809,
+  "requests": 46,
+  "ttfb": 101,
+  "lcp": 544,
+  "cls": 0,
+  "types": {
+   "Document": 16,
+   "Stylesheet": 26,
+   "Font": 77,
+   "Script": 215,
+   "Image": 475
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   "tile.openstreetmap.org"
+  ],
+  "cookies": []
+ },
+ "/es/diccionario-de-seguros/ · desktop": {
+  "kb": 284,
+  "requests": 15,
+  "ttfb": 33,
+  "lcp": 180,
+  "cls": 0,
+  "types": {
+   "Document": 31,
+   "Stylesheet": 23,
+   "Image": 0,
+   "Font": 77,
+   "Script": 154
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/seguros/ · mobile": {
+  "kb": 289,
+  "requests": 17,
+  "ttfb": 169,
+  "lcp": 616,
+  "cls": 0,
+  "types": {
+   "Document": 18,
+   "Stylesheet": 23,
+   "Script": 170,
+   "Image": 1,
+   "Font": 77
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ },
+ "/es/oficinas/ · mobile": {
+  "kb": 508,
+  "requests": 28,
+  "ttfb": 169,
+  "lcp": 1768,
+  "cls": 0,
+  "types": {
+   "Document": 16,
+   "Stylesheet": 26,
+   "Font": 77,
+   "Script": 215,
+   "Image": 175
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   "tile.openstreetmap.org"
+  ],
+  "cookies": []
+ },
+ "/es/diccionario-de-seguros/ · mobile": {
+  "kb": 285,
+  "requests": 16,
+  "ttfb": 167,
+  "lcp": 568,
+  "cls": 0,
+  "types": {
+   "Document": 31,
+   "Stylesheet": 23,
+   "Script": 154,
+   "Image": 1,
+   "Font": 77
+  },
+  "hosts": [
+   "retuertographic.github.io",
+   ""
+  ],
+  "cookies": []
+ }
+}
