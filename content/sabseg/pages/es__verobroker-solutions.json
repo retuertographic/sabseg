@@ -1,0 +1,18 @@
+{
+ "route": "/es/verobroker-solutions",
+ "kind": "pagina",
+ "title": "Verobroker Solutions",
+ "h1": "Verobroker Solutions",
+ "description": "Expertos en seguros empresariales en Iberia. Asesoría profesional y soluciones a medida.",
+ "headerClass": "noes-fijo",
+ "crumbs": [],
+ "toc": [],
+ "faqs": [],
+ "og": null,
+ "date": null,
+ "modal": {
+  "kind": "lead",
+  "title": "Contacta con Verobroker Solutions"
+ },
+ "html": "<main><section class=\"hero paramo mini\"><figure></figure><div class=\"block\"><div class=\"container\"><nav aria-label=\"breadcrumb\"></nav><h1>Verobroker Solutions</h1><div class=\"mas-info\"><button class=\"con-flecha abrir-widget\" type=\"button\">Contactar</button></div></div></div></section><section class=\"page-body\"><div class=\"mas-landing mini\"><div class=\"page-content\" id=\"desc\"><div class=\"container-sm\"><div class=\"formato\"></div></div></div><div class=\"page-content\" id=\"UoV0ySDlSmWHBcwUVBMwoA\"><div class=\"container-sm produ-block\"><div class=\"block\"><h2 class=\"subtitu-gen-1\">Contacta con nosotros</h2><div class=\"formato\"><p><strong>Email: </strong>info.verobroker@sabseg.com </p><p><strong>Oficinas:</strong></p><ul><li><p><strong>Madrid:</strong> Calle Hermosilla 28, planta 1. 28001.</p></li></ul></div></div></div></div></div><div class=\"page-content\"><div class=\"container-sm\"><div class=\"legales\"><div class=\"row\"><div class=\"col\"> Avisos legales </div><div class=\"col\"><div class=\"legales-links\"><a href=\"/es\">Información General Previa (IGP) de Verobroker</a><a href=\"/es\">SAC Verobroker</a><a href=\"/es\">Política de privacidad Verobroker</a><a href=\"/es\">SII Verobroker</a></div></div></div></div></div></div></section></main>"
+}

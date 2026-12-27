@@ -131,6 +131,10 @@ section.timeline .cards .timespecial .swiper .swiper-slide .cards-decripcion.car
 section.timeline .cards .timespecial .swiper .swiper-slide>h2~* img{display:block;max-height:8rem;max-width:22rem;object-fit:contain;object-position:left;width:auto}
 section.timeline .cards .timespecial .swiper .swiper-slide>h2~* .mas-info{display:block;padding:4rem 0 0}
 
+/* Portadas de correduría sin foto: azul de la marca en vez de gris */
+.hero.paramo:has(>figure:empty){background:var(--c-azul600)}
+.hero.paramo>figure:empty{display:none}
+
 /* ── Novedades ── */
 :is(.bs-campos,.dic-barra) label{color:var(--c-azul600);display:block;font-size:1.4rem;font-weight:500}
 :is(.bs-campos,.dic-barra) label span{display:block;margin-bottom:.8rem}

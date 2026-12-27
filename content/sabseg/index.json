@@ -1503,5 +1503,54 @@
   "title": "Vehículos de alto valor",
   "description": "Cobertura exclusiva para vehículos contemporáneos y clásicos",
   "date": null
+ },
+ {
+  "route": "/es/agrinalcazar",
+  "kind": "pagina",
+  "title": "Agrinalcázar",
+  "description": "En Agrinalcazar contamos con más de 30 años de experiencia. Estamos especializados en la gestión de seguros agrarios y agroindustriales, atendiendo tanto a expl",
+  "date": null
+ },
+ {
+  "route": "/es/baigorri",
+  "kind": "pagina",
+  "title": "Baigorri",
+  "description": "Baigorri, más de 35 años ofreciendo soluciones diferentes para proteger lo que más importa",
+  "date": null
+ },
+ {
+  "route": "/es/icba",
+  "kind": "pagina",
+  "title": "Sabseg Crédito Internacional ICBA",
+  "description": "Fundada en el año 2000, ICBA es el segundo grupo independiente más grande de corredores de seguros de crédito comercial en el mundo.",
+  "date": null
+ },
+ {
+  "route": "/es/sabseg-commercial-risk",
+  "kind": "pagina",
+  "title": "Sabseg Commercial Risk",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/sabseg-correduria-de-seguros",
+  "kind": "pagina",
+  "title": "Sabseg Correduría de Seguros",
+  "description": "Correduría de seguros con una consolidada reputación gracias a su compromiso con la calidad y la atención personalizada. Pionera en incorporarse al grupo Sabseg",
+  "date": null
+ },
+ {
+  "route": "/es/sanchez-valencia",
+  "kind": "pagina",
+  "title": "Sánchez-Valencia",
+  "description": "",
+  "date": null
+ },
+ {
+  "route": "/es/verobroker-solutions",
+  "kind": "pagina",
+  "title": "Verobroker Solutions",
+  "description": "",
+  "date": null
  }
 ]

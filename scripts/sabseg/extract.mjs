@@ -162,6 +162,7 @@ for (const route of routes) {
   let last = 1; // Saltos de nivel: se corrige el nivel que anuncian los lectores de pantalla sin tocar el diseño.
   body.find("h1,h2,h3,h4,h5").each((_, h) => { const n = Number(h.tagName[1]); if (n > last + 1) { $(h).attr("aria-level", String(last + 1)); last += 1; } else last = n; });
   body.find('a[href=""],a:not([href])').each((_, a) => $(a).replaceWith($(a).contents()));
+  body.find(".legales").each((_, l) => { if (!$(l).find("a").length) $(l).closest(".page-content").remove(); });
   // Bloques «Tags» sin ninguna etiqueta dentro.
   body.find(".tags,.tags2").each((_, t) => { if ($(t).find(".titu-tags").length && !$(t).children().not(".titu-tags").text().trim()) $(t).remove(); });
   body.find("p").each((_, p) => { const h = $(p).html(); if (/especialistas en (Blog|Eventos)\b/.test(h)) $(p).html(h.replace(/especialistas en (Blog|Eventos)\b/, "especialistas")); });
