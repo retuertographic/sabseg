@@ -195,3 +195,4 @@ section.produ-sec-wrapper .produ-sec-lista a[hidden]{display:none}
   footer{padding-bottom:7rem}
   html:has(.modal-overlay.active) .barra-movil,html:has(header.openMenu) .barra-movil{display:none}
 }
+.legales > .row > .col:first-child{color:#6b675f!important}
